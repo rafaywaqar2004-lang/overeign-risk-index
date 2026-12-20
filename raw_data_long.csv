@@ -1,4 +1,116 @@
 country_code,country,indicator,year,value
+DZA,Algeria,current_account_pct_gdp,2025,-8.80983882122852
+DZA,Algeria,current_account_pct_gdp,2024,-1.08149213030868
+DZA,Algeria,current_account_pct_gdp,2023,2.61474537095623
+DZA,Algeria,current_account_pct_gdp,2022,8.62297009518779
+DZA,Algeria,current_account_pct_gdp,2021,-2.42326388144805
+DZA,Algeria,current_account_pct_gdp,2020,-11.0309095376358
+DZA,Algeria,current_account_pct_gdp,2019,-8.76373598794007
+DZA,Algeria,current_account_pct_gdp,2018,-8.68941296193565
+DZA,Algeria,current_account_pct_gdp,2017,-11.6217683736912
+DZA,Algeria,current_account_pct_gdp,2016,-14.4962877563746
+DZA,Algeria,current_account_pct_gdp,2015,-14.4205446442815
+DZA,Algeria,current_account_pct_gdp,2014,-3.8772158836163
+DZA,Algeria,current_account_pct_gdp,2013,0.517147116303438
+DZA,Algeria,current_account_pct_gdp,2012,5.32371106942359
+DZA,Algeria,current_account_pct_gdp,2011,8.09495300569717
+DZA,Algeria,current_account_pct_gdp,2010,6.8736192928034
+DZA,Algeria,reserves_months_imports,2025,11.6210963574709
+DZA,Algeria,reserves_months_imports,2024,16.5353742968697
+DZA,Algeria,reserves_months_imports,2023,17.0515871121068
+DZA,Algeria,reserves_months_imports,2022,16.336474497122
+DZA,Algeria,reserves_months_imports,2021,13.7665681887564
+DZA,Algeria,reserves_months_imports,2020,15.4414562891347
+DZA,Algeria,reserves_months_imports,2019,14.4665752336272
+DZA,Algeria,reserves_months_imports,2018,15.926933826264
+DZA,Algeria,reserves_months_imports,2017,19.3716083235172
+DZA,Algeria,reserves_months_imports,2016,22.5792566104523
+DZA,Algeria,reserves_months_imports,2015,25.8569065523584
+DZA,Algeria,reserves_months_imports,2014,28.1922504423475
+DZA,Algeria,reserves_months_imports,2013,32.7812904978346
+DZA,Algeria,reserves_months_imports,2012,34.3073971199894
+DZA,Algeria,reserves_months_imports,2011,34.8238177143753
+DZA,Algeria,reserves_months_imports,2010,36.7819414773253
+DZA,Algeria,gdp_growth,2025,3.81554371887785
+DZA,Algeria,gdp_growth,2024,3.69999999907979
+DZA,Algeria,gdp_growth,2023,4.10000000005964
+DZA,Algeria,gdp_growth,2022,3.60000000094915
+DZA,Algeria,gdp_growth,2021,3.79999999900707
+DZA,Algeria,gdp_growth,2020,-4.99999999908597
+DZA,Algeria,gdp_growth,2019,0.899999999219148
+DZA,Algeria,gdp_growth,2018,1.40000000088281
+DZA,Algeria,gdp_growth,2017,1.49999999895587
+DZA,Algeria,gdp_growth,2016,3.90000000017621
+DZA,Algeria,gdp_growth,2015,3.20000000089023
+DZA,Algeria,gdp_growth,2014,4.09999999866501
+DZA,Algeria,gdp_growth,2013,2.60000000061164
+DZA,Algeria,gdp_growth,2012,2.40000000034432
+DZA,Algeria,gdp_growth,2011,2.99999999941909
+DZA,Algeria,gdp_growth,2010,4.80000000093564
+DZA,Algeria,inflation,2025,1.41835151429016
+DZA,Algeria,inflation,2024,4.04611455313434
+DZA,Algeria,inflation,2023,9.32217375928322
+DZA,Algeria,inflation,2022,9.26551551551552
+DZA,Algeria,inflation,2021,7.22606307415477
+DZA,Algeria,inflation,2020,2.41513094083413
+DZA,Algeria,inflation,2019,1.95176821052891
+DZA,Algeria,inflation,2018,4.26999020467083
+DZA,Algeria,inflation,2017,5.59111590961663
+DZA,Algeria,inflation,2016,6.39769480268756
+DZA,Algeria,inflation,2015,4.78444700693889
+DZA,Algeria,inflation,2014,2.91692692067458
+DZA,Algeria,inflation,2013,3.25423910998847
+DZA,Algeria,inflation,2012,8.89145091062317
+DZA,Algeria,inflation,2011,4.5242115050527
+DZA,Algeria,inflation,2010,3.91106195534028
+DZA,Algeria,political_stability,2025,-0.6627361
+DZA,Algeria,political_stability,2024,-0.6734924
+DZA,Algeria,political_stability,2023,-0.7587739
+DZA,Algeria,political_stability,2022,-0.8203027
+DZA,Algeria,political_stability,2021,-0.9042696
+DZA,Algeria,political_stability,2020,-0.8852519
+DZA,Algeria,political_stability,2019,-1.0481506
+DZA,Algeria,political_stability,2018,-0.6227951
+DZA,Algeria,political_stability,2017,-0.9096673
+DZA,Algeria,political_stability,2016,-1.1073349
+DZA,Algeria,political_stability,2015,-1.0451594
+DZA,Algeria,political_stability,2014,-1.1704616
+DZA,Algeria,political_stability,2013,-1.3328531
+DZA,Algeria,political_stability,2012,-1.282581
+DZA,Algeria,political_stability,2011,-1.4437748
+DZA,Algeria,political_stability,2010,-1.3153527
+DZA,Algeria,government_effectiveness,2025,-0.1931638
+DZA,Algeria,government_effectiveness,2024,-0.2141856
+DZA,Algeria,government_effectiveness,2023,-0.3355386
+DZA,Algeria,government_effectiveness,2022,-0.331612
+DZA,Algeria,government_effectiveness,2021,-0.4508428
+DZA,Algeria,government_effectiveness,2020,-0.3186999
+DZA,Algeria,government_effectiveness,2019,-0.3482937
+DZA,Algeria,government_effectiveness,2018,-0.3494497
+DZA,Algeria,government_effectiveness,2017,-0.5690754
+DZA,Algeria,government_effectiveness,2016,-0.4665027
+DZA,Algeria,government_effectiveness,2015,-0.3499881
+DZA,Algeria,government_effectiveness,2014,-0.3138885
+DZA,Algeria,government_effectiveness,2013,-0.5332693
+DZA,Algeria,government_effectiveness,2012,-0.6356516
+DZA,Algeria,government_effectiveness,2011,-0.7011605
+DZA,Algeria,government_effectiveness,2010,-0.6015702
+DZA,Algeria,rule_of_law,2025,-0.6523622
+DZA,Algeria,rule_of_law,2024,-0.6987303
+DZA,Algeria,rule_of_law,2023,-0.771769
+DZA,Algeria,rule_of_law,2022,-0.81123
+DZA,Algeria,rule_of_law,2021,-0.7754522
+DZA,Algeria,rule_of_law,2020,-0.7904048
+DZA,Algeria,rule_of_law,2019,-0.8527886
+DZA,Algeria,rule_of_law,2018,-0.8587955
+DZA,Algeria,rule_of_law,2017,-0.8685729
+DZA,Algeria,rule_of_law,2016,-0.8551875
+DZA,Algeria,rule_of_law,2015,-0.8675151
+DZA,Algeria,rule_of_law,2014,-0.846677
+DZA,Algeria,rule_of_law,2013,-0.6961405
+DZA,Algeria,rule_of_law,2012,-0.8030214
+DZA,Algeria,rule_of_law,2011,-0.818808
+DZA,Algeria,rule_of_law,2010,-0.7611434
 DZA,Algeria,regulatory_quality,2025,-0.7890922
 DZA,Algeria,regulatory_quality,2024,-0.8029055
 DZA,Algeria,regulatory_quality,2023,-0.8527341
@@ -2874,9 +2986,9 @@ MAR,Morocco,control_of_corruption,2013,-0.4295165
 MAR,Morocco,control_of_corruption,2012,-0.5169486
 MAR,Morocco,control_of_corruption,2011,-0.5127307
 MAR,Morocco,control_of_corruption,2010,-0.3010548
-MAR,Morocco,fdi_net_inflows_pct_gdp,2025,1.81954513887835
-MAR,Morocco,fdi_net_inflows_pct_gdp,2024,1.08850441035779
-MAR,Morocco,fdi_net_inflows_pct_gdp,2023,0.725864122672683
+MAR,Morocco,fdi_net_inflows_pct_gdp,2025,1.80373488056518
+MAR,Morocco,fdi_net_inflows_pct_gdp,2024,1.07652429469097
+MAR,Morocco,fdi_net_inflows_pct_gdp,2023,0.722995131212241
 MAR,Morocco,fdi_net_inflows_pct_gdp,2022,1.74814323662076
 MAR,Morocco,fdi_net_inflows_pct_gdp,2021,1.59422321445366
 MAR,Morocco,fdi_net_inflows_pct_gdp,2020,1.16907334587558
@@ -2890,9 +3002,9 @@ MAR,Morocco,fdi_net_inflows_pct_gdp,2013,2.9038626404404
 MAR,Morocco,fdi_net_inflows_pct_gdp,2012,2.65758712641507
 MAR,Morocco,fdi_net_inflows_pct_gdp,2011,2.29046840496639
 MAR,Morocco,fdi_net_inflows_pct_gdp,2010,1.2299824583835
-MAR,Morocco,exports_pct_gdp,2025,41.9692139163022
-MAR,Morocco,exports_pct_gdp,2024,41.9985232956684
-MAR,Morocco,exports_pct_gdp,2023,42.4176033594569
+MAR,Morocco,exports_pct_gdp,2025,41.941959108267
+MAR,Morocco,exports_pct_gdp,2024,41.6364367208834
+MAR,Morocco,exports_pct_gdp,2023,42.2499469923635
 MAR,Morocco,exports_pct_gdp,2022,44.7116282313453
 MAR,Morocco,exports_pct_gdp,2021,33.1360849405787
 MAR,Morocco,exports_pct_gdp,2020,30.7941069539783
@@ -2906,9 +3018,9 @@ MAR,Morocco,exports_pct_gdp,2013,30.2532656391617
 MAR,Morocco,exports_pct_gdp,2012,32.0970961451136
 MAR,Morocco,exports_pct_gdp,2011,31.9544842646976
 MAR,Morocco,exports_pct_gdp,2010,29.7889486802284
-MAR,Morocco,imports_pct_gdp,2025,51.1324428826402
-MAR,Morocco,imports_pct_gdp,2024,50.188721310572
-MAR,Morocco,imports_pct_gdp,2023,50.7002810585209
+MAR,Morocco,imports_pct_gdp,2025,50.8283043667571
+MAR,Morocco,imports_pct_gdp,2024,49.6425361814825
+MAR,Morocco,imports_pct_gdp,2023,50.502310459837
 MAR,Morocco,imports_pct_gdp,2022,56.1946819703061
 MAR,Morocco,imports_pct_gdp,2021,42.3873322350718
 MAR,Morocco,imports_pct_gdp,2020,38.0496964364582
@@ -2938,9 +3050,9 @@ MAR,Morocco,official_exchange_rate_lcu_usd,2013,8.4055039167443
 MAR,Morocco,official_exchange_rate_lcu_usd,2012,8.62844458333333
 MAR,Morocco,official_exchange_rate_lcu_usd,2011,8.089875
 MAR,Morocco,official_exchange_rate_lcu_usd,2010,8.41715833333333
-MAR,Morocco,gdp_current_usd,2025,182374250612.28
-MAR,Morocco,gdp_current_usd,2024,160610994054.734
-MAR,Morocco,gdp_current_usd,2023,146036093666.762
+MAR,Morocco,gdp_current_usd,2025,183972813706.512
+MAR,Morocco,gdp_current_usd,2024,162398355747.942
+MAR,Morocco,gdp_current_usd,2023,146615594534.138
 MAR,Morocco,gdp_current_usd,2022,131245312804.483
 MAR,Morocco,gdp_current_usd,2021,142022058447.231
 MAR,Morocco,gdp_current_usd,2020,121353645057.144
@@ -2954,9 +3066,9 @@ MAR,Morocco,gdp_current_usd,2013,115739287305.08
 MAR,Morocco,gdp_current_usd,2012,106937392311.129
 MAR,Morocco,gdp_current_usd,2011,110080631332.375
 MAR,Morocco,gdp_current_usd,2010,100865329473.44
-MAR,Morocco,gdp_per_capita_usd,2025,4672.46826171875
-MAR,Morocco,gdp_per_capita_usd,2024,4153.1943359375
-MAR,Morocco,gdp_per_capita_usd,2023,3813.72607421875
+MAR,Morocco,gdp_per_capita_usd,2025,4713.423828125
+MAR,Morocco,gdp_per_capita_usd,2024,4199.4130859375
+MAR,Morocco,gdp_per_capita_usd,2023,3828.85986328125
 MAR,Morocco,gdp_per_capita_usd,2022,3463.1376953125
 MAR,Morocco,gdp_per_capita_usd,2021,3785.93627929688
 MAR,Morocco,gdp_per_capita_usd,2020,3268.0302734375
@@ -2986,6 +3098,22 @@ MAR,Morocco,total_reserves_usd,2013,18797794939.8508
 MAR,Morocco,total_reserves_usd,2012,17138210439.2506
 MAR,Morocco,total_reserves_usd,2011,20167412691.7065
 MAR,Morocco,total_reserves_usd,2010,23709466593.9931
+MAR,Morocco,unemployment_rate,2025,9.0
+MAR,Morocco,unemployment_rate,2024,9.103
+MAR,Morocco,unemployment_rate,2023,8.896
+MAR,Morocco,unemployment_rate,2022,9.413
+MAR,Morocco,unemployment_rate,2021,10.551
+MAR,Morocco,unemployment_rate,2020,11.189
+MAR,Morocco,unemployment_rate,2019,9.191
+MAR,Morocco,unemployment_rate,2018,9.272
+MAR,Morocco,unemployment_rate,2017,9.22
+MAR,Morocco,unemployment_rate,2016,9.3
+MAR,Morocco,unemployment_rate,2015,9.46
+MAR,Morocco,unemployment_rate,2014,9.7
+MAR,Morocco,unemployment_rate,2013,9.23
+MAR,Morocco,unemployment_rate,2012,8.99
+MAR,Morocco,unemployment_rate,2011,8.91
+MAR,Morocco,unemployment_rate,2010,9.09
 MAR,Morocco,youth_unemployment_rate,2025,21.882
 MAR,Morocco,youth_unemployment_rate,2024,22.372
 MAR,Morocco,youth_unemployment_rate,2023,21.974
@@ -3003,8 +3131,8 @@ MAR,Morocco,youth_unemployment_rate,2012,18.642
 MAR,Morocco,youth_unemployment_rate,2011,17.931
 MAR,Morocco,youth_unemployment_rate,2010,17.621
 MAR,Morocco,gini_index,2013,39.5
-OMN,Oman,current_account_pct_gdp,2025,-1.09295839165433
-OMN,Oman,current_account_pct_gdp,2024,3.57023894433876
+OMN,Oman,current_account_pct_gdp,2025,-1.09174115709356
+OMN,Oman,current_account_pct_gdp,2024,3.5720604316313
 OMN,Oman,current_account_pct_gdp,2023,2.03071139267248
 OMN,Oman,current_account_pct_gdp,2022,3.65021452080102
 OMN,Oman,current_account_pct_gdp,2021,-5.53764911438897
@@ -3034,8 +3162,8 @@ OMN,Oman,reserves_months_imports,2013,4.07750628970271
 OMN,Oman,reserves_months_imports,2012,4.36417390706346
 OMN,Oman,reserves_months_imports,2011,5.05999040118842
 OMN,Oman,reserves_months_imports,2010,5.47673202539588
-OMN,Oman,gdp_growth,2025,2.39787382295398
-OMN,Oman,gdp_growth,2024,1.63163231397978
+OMN,Oman,gdp_growth,2025,2.31567708450471
+OMN,Oman,gdp_growth,2024,1.60005772871703
 OMN,Oman,gdp_growth,2023,1.41401383200161
 OMN,Oman,gdp_growth,2022,7.98570728354278
 OMN,Oman,gdp_growth,2021,2.5821749892893
@@ -3082,6 +3210,22 @@ OMN,Oman,political_stability,2013,0.3279538
 OMN,Oman,political_stability,2012,0.3860959
 OMN,Oman,political_stability,2011,0.3055747
 OMN,Oman,political_stability,2010,0.5940596
+OMN,Oman,government_effectiveness,2025,0.3804683
+OMN,Oman,government_effectiveness,2024,0.4485897
+OMN,Oman,government_effectiveness,2023,0.2458947
+OMN,Oman,government_effectiveness,2022,0.2659053
+OMN,Oman,government_effectiveness,2021,0.0525382
+OMN,Oman,government_effectiveness,2020,0.052149
+OMN,Oman,government_effectiveness,2019,0.1508997
+OMN,Oman,government_effectiveness,2018,0.0724876
+OMN,Oman,government_effectiveness,2017,0.0721091
+OMN,Oman,government_effectiveness,2016,0.1165778
+OMN,Oman,government_effectiveness,2015,0.0521853
+OMN,Oman,government_effectiveness,2014,0.1010682
+OMN,Oman,government_effectiveness,2013,-0.0373496
+OMN,Oman,government_effectiveness,2012,0.0187683
+OMN,Oman,government_effectiveness,2011,0.0581984
+OMN,Oman,government_effectiveness,2010,0.1904385
 OMN,Oman,rule_of_law,2025,0.5018684
 OMN,Oman,rule_of_law,2024,0.4763055
 OMN,Oman,rule_of_law,2023,0.3756839
@@ -3098,6 +3242,22 @@ OMN,Oman,rule_of_law,2013,0.3038503
 OMN,Oman,rule_of_law,2012,0.3352666
 OMN,Oman,rule_of_law,2011,0.2717872
 OMN,Oman,rule_of_law,2010,0.4307648
+OMN,Oman,regulatory_quality,2025,0.6926743
+OMN,Oman,regulatory_quality,2024,0.6538909
+OMN,Oman,regulatory_quality,2023,0.4842317
+OMN,Oman,regulatory_quality,2022,0.5023853
+OMN,Oman,regulatory_quality,2021,0.4364416
+OMN,Oman,regulatory_quality,2020,0.4907479
+OMN,Oman,regulatory_quality,2019,0.5170524
+OMN,Oman,regulatory_quality,2018,0.5314406
+OMN,Oman,regulatory_quality,2017,0.7002393
+OMN,Oman,regulatory_quality,2016,0.6883425
+OMN,Oman,regulatory_quality,2015,0.645213
+OMN,Oman,regulatory_quality,2014,0.7416696
+OMN,Oman,regulatory_quality,2013,0.7684799
+OMN,Oman,regulatory_quality,2012,0.7896318
+OMN,Oman,regulatory_quality,2011,0.7138522
+OMN,Oman,regulatory_quality,2010,0.8191963
 OMN,Oman,control_of_corruption,2025,0.5029936
 OMN,Oman,control_of_corruption,2024,0.5064127
 OMN,Oman,control_of_corruption,2023,0.2237572
@@ -3114,8 +3274,8 @@ OMN,Oman,control_of_corruption,2013,-0.0676927
 OMN,Oman,control_of_corruption,2012,-0.0284755
 OMN,Oman,control_of_corruption,2011,-0.0382416
 OMN,Oman,control_of_corruption,2010,0.2720039
-OMN,Oman,fdi_net_inflows_pct_gdp,2025,6.15593965736605
-OMN,Oman,fdi_net_inflows_pct_gdp,2024,8.7089818298416
+OMN,Oman,fdi_net_inflows_pct_gdp,2025,6.14908374906967
+OMN,Oman,fdi_net_inflows_pct_gdp,2024,8.71342503377876
 OMN,Oman,fdi_net_inflows_pct_gdp,2023,11.8157929128229
 OMN,Oman,fdi_net_inflows_pct_gdp,2022,6.25544528201825
 OMN,Oman,fdi_net_inflows_pct_gdp,2021,10.015189421015
@@ -3130,7 +3290,8 @@ OMN,Oman,fdi_net_inflows_pct_gdp,2013,1.79286446946825
 OMN,Oman,fdi_net_inflows_pct_gdp,2012,1.5612029028198
 OMN,Oman,fdi_net_inflows_pct_gdp,2011,2.10218875218974
 OMN,Oman,fdi_net_inflows_pct_gdp,2010,1.91196478591436
-OMN,Oman,exports_pct_gdp,2024,66.072566156431
+OMN,Oman,exports_pct_gdp,2025,60.3754574593492
+OMN,Oman,exports_pct_gdp,2024,66.1083402630718
 OMN,Oman,exports_pct_gdp,2023,61.5843427989208
 OMN,Oman,exports_pct_gdp,2022,63.2505019129513
 OMN,Oman,exports_pct_gdp,2021,53.329759351918
@@ -3145,7 +3306,8 @@ OMN,Oman,exports_pct_gdp,2013,66.0316248510717
 OMN,Oman,exports_pct_gdp,2012,62.7218547578454
 OMN,Oman,exports_pct_gdp,2011,63.9174704172791
 OMN,Oman,exports_pct_gdp,2010,59.0956382553021
-OMN,Oman,imports_pct_gdp,2024,48.7801054403878
+OMN,Oman,imports_pct_gdp,2025,48.4893861482555
+OMN,Oman,imports_pct_gdp,2024,48.5729249566911
 OMN,Oman,imports_pct_gdp,2023,44.8623883036834
 OMN,Oman,imports_pct_gdp,2022,42.4945073677033
 OMN,Oman,imports_pct_gdp,2021,42.6197283774124
@@ -3176,8 +3338,8 @@ OMN,Oman,official_exchange_rate_lcu_usd,2013,0.3845
 OMN,Oman,official_exchange_rate_lcu_usd,2012,0.3845
 OMN,Oman,official_exchange_rate_lcu_usd,2011,0.3845
 OMN,Oman,official_exchange_rate_lcu_usd,2010,0.3845
-OMN,Oman,gdp_current_usd,2025,109604780696.23
-OMN,Oman,gdp_current_usd,2024,107137198699.61
+OMN,Oman,gdp_current_usd,2025,109726984321.35
+OMN,Oman,gdp_current_usd,2024,107082566632.285
 OMN,Oman,gdp_current_usd,2023,106174707932.38
 OMN,Oman,gdp_current_usd,2022,109852795838.752
 OMN,Oman,gdp_current_usd,2021,87323797139.1417
@@ -3192,8 +3354,8 @@ OMN,Oman,gdp_current_usd,2013,89936020806.2419
 OMN,Oman,gdp_current_usd,2012,87408842652.7958
 OMN,Oman,gdp_current_usd,2011,77497529258.7776
 OMN,Oman,gdp_current_usd,2010,64993498049.4148
-OMN,Oman,gdp_per_capita_usd,2025,19947.3966227092
-OMN,Oman,gdp_per_capita_usd,2024,20285.2272765262
+OMN,Oman,gdp_per_capita_usd,2025,19969.6369316036
+OMN,Oman,gdp_per_capita_usd,2024,20274.8833071512
 OMN,Oman,gdp_per_capita_usd,2023,21027.7384572657
 OMN,Oman,gdp_per_capita_usd,2022,23223.5829405935
 OMN,Oman,gdp_per_capita_usd,2021,19403.4600160211
@@ -3431,6 +3593,22 @@ PSE,Palestine,exports_pct_gdp,2013,15.6198438829492
 PSE,Palestine,exports_pct_gdp,2012,15.3263326889683
 PSE,Palestine,exports_pct_gdp,2011,16.0860353474401
 PSE,Palestine,exports_pct_gdp,2010,14.1228115477973
+PSE,Palestine,imports_pct_gdp,2025,53.5326292734358
+PSE,Palestine,imports_pct_gdp,2024,52.7355480773433
+PSE,Palestine,imports_pct_gdp,2023,59.1775735037644
+PSE,Palestine,imports_pct_gdp,2022,63.9586757454802
+PSE,Palestine,imports_pct_gdp,2021,55.7424485062676
+PSE,Palestine,imports_pct_gdp,2020,51.9305678064861
+PSE,Palestine,imports_pct_gdp,2019,53.4724370385502
+PSE,Palestine,imports_pct_gdp,2018,55.439710996154
+PSE,Palestine,imports_pct_gdp,2017,52.7244543650794
+PSE,Palestine,imports_pct_gdp,2016,51.0957196827087
+PSE,Palestine,imports_pct_gdp,2015,54.7185880736309
+PSE,Palestine,imports_pct_gdp,2014,51.9167673359686
+PSE,Palestine,imports_pct_gdp,2013,50.6514742332877
+PSE,Palestine,imports_pct_gdp,2012,51.6029946594148
+PSE,Palestine,imports_pct_gdp,2011,51.1634975550013
+PSE,Palestine,imports_pct_gdp,2010,54.3748386097196
 PSE,Palestine,gdp_current_usd,2025,17167100000.0
 PSE,Palestine,gdp_current_usd,2024,16016900000.0
 PSE,Palestine,gdp_current_usd,2023,18635100000.0
@@ -3509,20 +3687,20 @@ PSE,Palestine,gini_index,2023,36.4
 PSE,Palestine,gini_index,2016,33.7
 PSE,Palestine,gini_index,2011,34.4
 PSE,Palestine,gini_index,2010,35.3
-QAT,Qatar,current_account_pct_gdp,2025,14.8111802018003
-QAT,Qatar,current_account_pct_gdp,2024,17.5152925396793
-QAT,Qatar,current_account_pct_gdp,2023,17.1136863378173
-QAT,Qatar,current_account_pct_gdp,2022,26.7778361978623
-QAT,Qatar,current_account_pct_gdp,2021,14.6435967825643
-QAT,Qatar,current_account_pct_gdp,2020,-2.06750647346492
-QAT,Qatar,current_account_pct_gdp,2019,2.41529709778
-QAT,Qatar,current_account_pct_gdp,2018,9.08293669883969
-QAT,Qatar,current_account_pct_gdp,2017,3.98856887721847
-QAT,Qatar,current_account_pct_gdp,2016,-5.45006694867961
-QAT,Qatar,current_account_pct_gdp,2015,8.50181028353519
-QAT,Qatar,current_account_pct_gdp,2014,23.9592611415734
-QAT,Qatar,current_account_pct_gdp,2013,30.4240457483909
-QAT,Qatar,current_account_pct_gdp,2012,33.1847245628586
+QAT,Qatar,current_account_pct_gdp,2025,14.8111818827965
+QAT,Qatar,current_account_pct_gdp,2024,17.3425972853026
+QAT,Qatar,current_account_pct_gdp,2023,16.6588462928748
+QAT,Qatar,current_account_pct_gdp,2022,26.5455326203266
+QAT,Qatar,current_account_pct_gdp,2021,14.5133827047318
+QAT,Qatar,current_account_pct_gdp,2020,-2.04736046257238
+QAT,Qatar,current_account_pct_gdp,2019,2.41529711433366
+QAT,Qatar,current_account_pct_gdp,2018,9.08293669911081
+QAT,Qatar,current_account_pct_gdp,2017,3.98856887746526
+QAT,Qatar,current_account_pct_gdp,2016,-5.45006694907538
+QAT,Qatar,current_account_pct_gdp,2015,8.50181028349184
+QAT,Qatar,current_account_pct_gdp,2014,23.959261142364
+QAT,Qatar,current_account_pct_gdp,2013,30.4240457465134
+QAT,Qatar,current_account_pct_gdp,2012,33.184724562949
 QAT,Qatar,current_account_pct_gdp,2011,31.0675107947676
 QAT,Qatar,reserves_months_imports,2025,7.4525876467388
 QAT,Qatar,reserves_months_imports,2024,6.69567627121725
@@ -3539,22 +3717,22 @@ QAT,Qatar,reserves_months_imports,2014,6.42598128516766
 QAT,Qatar,reserves_months_imports,2013,6.67015979671203
 QAT,Qatar,reserves_months_imports,2012,5.43006082958834
 QAT,Qatar,reserves_months_imports,2011,3.19016206908008
-QAT,Qatar,gdp_growth,2025,2.90166036660493
-QAT,Qatar,gdp_growth,2024,3.10963283242745
-QAT,Qatar,gdp_growth,2023,1.18715991623776
-QAT,Qatar,gdp_growth,2022,4.18500970982862
-QAT,Qatar,gdp_growth,2021,1.62684671918775
-QAT,Qatar,gdp_growth,2020,-3.5576039896784
-QAT,Qatar,gdp_growth,2019,0.688240954592672
-QAT,Qatar,gdp_growth,2018,1.23487220191065
-QAT,Qatar,gdp_growth,2017,-1.49760470227838
-QAT,Qatar,gdp_growth,2016,3.06419188430156
-QAT,Qatar,gdp_growth,2015,4.75334572438737
-QAT,Qatar,gdp_growth,2014,4.11911527912761
-QAT,Qatar,gdp_growth,2013,4.43070196521455
-QAT,Qatar,gdp_growth,2012,4.62623675511804
-QAT,Qatar,gdp_growth,2011,13.0214050496923
-QAT,Qatar,gdp_growth,2010,16.7315558489187
+QAT,Qatar,gdp_growth,2025,1.86780938974356
+QAT,Qatar,gdp_growth,2024,2.94937695589019
+QAT,Qatar,gdp_growth,2023,1.48460528322015
+QAT,Qatar,gdp_growth,2022,4.21565549434992
+QAT,Qatar,gdp_growth,2021,1.68407572001932
+QAT,Qatar,gdp_growth,2020,-2.7397504963085
+QAT,Qatar,gdp_growth,2019,0.68824096258713
+QAT,Qatar,gdp_growth,2018,1.23487219150009
+QAT,Qatar,gdp_growth,2017,-1.49760468956656
+QAT,Qatar,gdp_growth,2016,3.06419188299694
+QAT,Qatar,gdp_growth,2015,4.75334572116411
+QAT,Qatar,gdp_growth,2014,5.33432329930233
+QAT,Qatar,gdp_growth,2013,4.41027378983181
+QAT,Qatar,gdp_growth,2012,4.68720507892422
+QAT,Qatar,gdp_growth,2011,13.0214050493965
+QAT,Qatar,gdp_growth,2010,16.7315558622049
 QAT,Qatar,inflation,2024,1.26734310292375
 QAT,Qatar,inflation,2023,3.02764899198901
 QAT,Qatar,inflation,2022,4.9952755374076
@@ -3650,46 +3828,46 @@ QAT,Qatar,control_of_corruption,2013,1.1711652
 QAT,Qatar,control_of_corruption,2012,1.151551
 QAT,Qatar,control_of_corruption,2011,1.1458013
 QAT,Qatar,control_of_corruption,2010,1.3411821
-QAT,Qatar,fdi_net_inflows_pct_gdp,2025,1.40702006150615
-QAT,Qatar,fdi_net_inflows_pct_gdp,2024,0.212749202349259
-QAT,Qatar,fdi_net_inflows_pct_gdp,2023,-0.222614821674707
-QAT,Qatar,fdi_net_inflows_pct_gdp,2022,0.0322850616403459
-QAT,Qatar,fdi_net_inflows_pct_gdp,2021,-0.608353846418717
-QAT,Qatar,fdi_net_inflows_pct_gdp,2020,-1.68550858988767
-QAT,Qatar,fdi_net_inflows_pct_gdp,2019,-1.59472537643955
-QAT,Qatar,fdi_net_inflows_pct_gdp,2018,-1.19249695201383
-QAT,Qatar,fdi_net_inflows_pct_gdp,2017,0.612038723345893
-QAT,Qatar,fdi_net_inflows_pct_gdp,2016,0.510044137883475
-QAT,Qatar,fdi_net_inflows_pct_gdp,2015,0.662099304441699
-QAT,Qatar,fdi_net_inflows_pct_gdp,2014,0.504491036758769
-QAT,Qatar,fdi_net_inflows_pct_gdp,2013,-0.422882595917482
-QAT,Qatar,fdi_net_inflows_pct_gdp,2012,0.21188872224358
+QAT,Qatar,fdi_net_inflows_pct_gdp,2025,1.40702022119601
+QAT,Qatar,fdi_net_inflows_pct_gdp,2024,0.21065156238493
+QAT,Qatar,fdi_net_inflows_pct_gdp,2023,-0.216698262641388
+QAT,Qatar,fdi_net_inflows_pct_gdp,2022,0.0320049816792693
+QAT,Qatar,fdi_net_inflows_pct_gdp,2021,-0.602944230442294
+QAT,Qatar,fdi_net_inflows_pct_gdp,2020,-1.66908480846441
+QAT,Qatar,fdi_net_inflows_pct_gdp,2019,-1.59472538736928
+QAT,Qatar,fdi_net_inflows_pct_gdp,2018,-1.19249695204942
+QAT,Qatar,fdi_net_inflows_pct_gdp,2017,0.612038723383763
+QAT,Qatar,fdi_net_inflows_pct_gdp,2016,0.510044137920513
+QAT,Qatar,fdi_net_inflows_pct_gdp,2015,0.662099304438323
+QAT,Qatar,fdi_net_inflows_pct_gdp,2014,0.504491036775416
+QAT,Qatar,fdi_net_inflows_pct_gdp,2013,-0.422882595891386
+QAT,Qatar,fdi_net_inflows_pct_gdp,2012,0.211888722244157
 QAT,Qatar,fdi_net_inflows_pct_gdp,2011,0.559389030984015
 QAT,Qatar,fdi_net_inflows_pct_gdp,2010,3.73261315829573
-QAT,Qatar,exports_pct_gdp,2022,68.5984131738821
-QAT,Qatar,exports_pct_gdp,2021,58.7260170336864
-QAT,Qatar,exports_pct_gdp,2020,49.118878259958
-QAT,Qatar,exports_pct_gdp,2019,52.1888599262863
-QAT,Qatar,exports_pct_gdp,2018,55.9418631716143
-QAT,Qatar,exports_pct_gdp,2017,52.889422628417
-QAT,Qatar,exports_pct_gdp,2016,47.7138414909054
-QAT,Qatar,exports_pct_gdp,2015,57.061477766584
-QAT,Qatar,exports_pct_gdp,2014,67.9981181320016
-QAT,Qatar,exports_pct_gdp,2013,72.7178350242963
-QAT,Qatar,exports_pct_gdp,2012,76.4724190759864
+QAT,Qatar,exports_pct_gdp,2022,68.003306957091
+QAT,Qatar,exports_pct_gdp,2021,58.2038123959624
+QAT,Qatar,exports_pct_gdp,2020,48.6402584978654
+QAT,Qatar,exports_pct_gdp,2019,52.1888602839717
+QAT,Qatar,exports_pct_gdp,2018,55.9418631732842
+QAT,Qatar,exports_pct_gdp,2017,52.8894226316896
+QAT,Qatar,exports_pct_gdp,2016,47.7138414943703
+QAT,Qatar,exports_pct_gdp,2015,57.061477766293
+QAT,Qatar,exports_pct_gdp,2014,67.9981181342453
+QAT,Qatar,exports_pct_gdp,2013,72.7178350198088
+QAT,Qatar,exports_pct_gdp,2012,76.4724190761947
 QAT,Qatar,exports_pct_gdp,2011,72.619706501698
 QAT,Qatar,exports_pct_gdp,2010,62.3197092953046
-QAT,Qatar,imports_pct_gdp,2022,31.6152340257357
-QAT,Qatar,imports_pct_gdp,2021,34.0531415378261
-QAT,Qatar,imports_pct_gdp,2020,40.9002166233522
-QAT,Qatar,imports_pct_gdp,2019,37.8575156222525
-QAT,Qatar,imports_pct_gdp,2018,35.8965858065867
-QAT,Qatar,imports_pct_gdp,2017,38.6051652911024
-QAT,Qatar,imports_pct_gdp,2016,41.8337586290298
-QAT,Qatar,imports_pct_gdp,2015,36.6461264070517
-QAT,Qatar,imports_pct_gdp,2014,31.0362566094301
-QAT,Qatar,imports_pct_gdp,2013,29.6653730820309
-QAT,Qatar,imports_pct_gdp,2012,29.2739243592311
+QAT,Qatar,imports_pct_gdp,2022,31.3409649655122
+QAT,Qatar,imports_pct_gdp,2021,33.7503335263459
+QAT,Qatar,imports_pct_gdp,2020,40.5016804058473
+QAT,Qatar,imports_pct_gdp,2019,37.8575158817156
+QAT,Qatar,imports_pct_gdp,2018,35.8965858076582
+QAT,Qatar,imports_pct_gdp,2017,38.6051652934911
+QAT,Qatar,imports_pct_gdp,2016,41.8337586320676
+QAT,Qatar,imports_pct_gdp,2015,36.6461264068649
+QAT,Qatar,imports_pct_gdp,2014,31.0362566104541
+QAT,Qatar,imports_pct_gdp,2013,29.6653730802002
+QAT,Qatar,imports_pct_gdp,2012,29.2739243642122
 QAT,Qatar,imports_pct_gdp,2011,26.1019286002011
 QAT,Qatar,imports_pct_gdp,2010,23.7506175279123
 QAT,Qatar,official_exchange_rate_lcu_usd,2025,3.64
@@ -3708,38 +3886,38 @@ QAT,Qatar,official_exchange_rate_lcu_usd,2013,3.64
 QAT,Qatar,official_exchange_rate_lcu_usd,2012,3.64
 QAT,Qatar,official_exchange_rate_lcu_usd,2011,3.64
 QAT,Qatar,official_exchange_rate_lcu_usd,2010,3.64
-QAT,Qatar,gdp_current_usd,2025,215559615384.615
-QAT,Qatar,gdp_current_usd,2024,216294505494.505
-QAT,Qatar,gdp_current_usd,2023,213002809340.659
-QAT,Qatar,gdp_current_usd,2022,235709325714.286
-QAT,Qatar,gdp_current_usd,2021,179732009560.44
-QAT,Qatar,gdp_current_usd,2020,144411363351.648
-QAT,Qatar,gdp_current_usd,2019,176371267692.308
-QAT,Qatar,gdp_current_usd,2018,183334953818.681
-QAT,Qatar,gdp_current_usd,2017,161099122225.275
-QAT,Qatar,gdp_current_usd,2016,151732181868.132
-QAT,Qatar,gdp_current_usd,2015,161739955576.923
-QAT,Qatar,gdp_current_usd,2014,206224598571.429
-QAT,Qatar,gdp_current_usd,2013,198727642967.033
-QAT,Qatar,gdp_current_usd,2012,186833502362.637
+QAT,Qatar,gdp_current_usd,2025,215559590919.661
+QAT,Qatar,gdp_current_usd,2024,218448337128.382
+QAT,Qatar,gdp_current_usd,2023,218818470621.767
+QAT,Qatar,gdp_current_usd,2022,237772050181.152
+QAT,Qatar,gdp_current_usd,2021,181344565251.833
+QAT,Qatar,gdp_current_usd,2020,145832370034.289
+QAT,Qatar,gdp_current_usd,2019,176371266483.516
+QAT,Qatar,gdp_current_usd,2018,183334953813.209
+QAT,Qatar,gdp_current_usd,2017,161099122215.307
+QAT,Qatar,gdp_current_usd,2016,151732181857.113
+QAT,Qatar,gdp_current_usd,2015,161739955577.748
+QAT,Qatar,gdp_current_usd,2014,206224598564.624
+QAT,Qatar,gdp_current_usd,2013,198727642979.297
+QAT,Qatar,gdp_current_usd,2012,186833502362.128
 QAT,Qatar,gdp_current_usd,2011,167775274725.275
 QAT,Qatar,gdp_current_usd,2010,125122252747.253
-QAT,Qatar,gdp_per_capita_usd,2025,72524.9066385222
-QAT,Qatar,gdp_per_capita_usd,2024,75685.0865779973
-QAT,Qatar,gdp_per_capita_usd,2023,80195.8746508549
-QAT,Qatar,gdp_per_capita_usd,2022,88701.463352273
-QAT,Qatar,gdp_per_capita_usd,2021,71751.8831257169
-QAT,Qatar,gdp_per_capita_usd,2020,51683.5054376677
-QAT,Qatar,gdp_per_capita_usd,2019,66841.3013484919
-QAT,Qatar,gdp_per_capita_usd,2018,71039.8490579352
-QAT,Qatar,gdp_per_capita_usd,2017,63279.8556949332
-QAT,Qatar,gdp_per_capita_usd,2016,61253.6375482797
-QAT,Qatar,gdp_per_capita_usd,2015,68985.2946961507
-QAT,Qatar,gdp_per_capita_usd,2014,95840.6310094498
-QAT,Qatar,gdp_per_capita_usd,2013,103697.008372373
-QAT,Qatar,gdp_per_capita_usd,2012,108470.378825036
-QAT,Qatar,gdp_per_capita_usd,2011,103261.510293068
-QAT,Qatar,gdp_per_capita_usd,2010,77387.2936379616
+QAT,Qatar,gdp_per_capita_usd,2025,75018.9726110839
+QAT,Qatar,gdp_per_capita_usd,2024,69492.2737581821
+QAT,Qatar,gdp_per_capita_usd,2023,71439.1490127396
+QAT,Qatar,gdp_per_capita_usd,2022,81088.8498527754
+QAT,Qatar,gdp_per_capita_usd,2021,65987.5819736366
+QAT,Qatar,gdp_per_capita_usd,2020,51463.9696430997
+QAT,Qatar,gdp_per_capita_usd,2019,63007.6952229659
+QAT,Qatar,gdp_per_capita_usd,2018,66421.6167167996
+QAT,Qatar,gdp_per_capita_usd,2017,59127.4930082759
+QAT,Qatar,gdp_per_capita_usd,2016,57965.3923570344
+QAT,Qatar,gdp_per_capita_usd,2015,66346.9599833242
+QAT,Qatar,gdp_per_capita_usd,2014,93054.083406864
+QAT,Qatar,gdp_per_capita_usd,2013,99180.3378645988
+QAT,Qatar,gdp_per_capita_usd,2012,101933.109587429
+QAT,Qatar,gdp_per_capita_usd,2011,96827.8574777501
+QAT,Qatar,gdp_per_capita_usd,2010,72953.413010366
 QAT,Qatar,total_reserves_usd,2025,55847316824.2017
 QAT,Qatar,total_reserves_usd,2024,53987415590.4033
 QAT,Qatar,total_reserves_usd,2023,51538727785.6389
@@ -3789,7 +3967,7 @@ QAT,Qatar,youth_unemployment_rate,2012,1.475
 QAT,Qatar,youth_unemployment_rate,2011,1.306
 QAT,Qatar,youth_unemployment_rate,2010,1.296
 QAT,Qatar,gini_index,2017,35.1
-SAU,Saudi Arabia,current_account_pct_gdp,2025,-2.56365940191401
+SAU,Saudi Arabia,current_account_pct_gdp,2025,-2.57047996637311
 SAU,Saudi Arabia,current_account_pct_gdp,2024,-1.29603148573183
 SAU,Saudi Arabia,current_account_pct_gdp,2023,2.12936729495784
 SAU,Saudi Arabia,current_account_pct_gdp,2022,11.7294510759776
@@ -3805,7 +3983,23 @@ SAU,Saudi Arabia,current_account_pct_gdp,2013,18.3253067776542
 SAU,Saudi Arabia,current_account_pct_gdp,2012,22.8484723061974
 SAU,Saudi Arabia,current_account_pct_gdp,2011,23.8816335912651
 SAU,Saudi Arabia,current_account_pct_gdp,2010,13.5423706949188
-SAU,Saudi Arabia,gdp_growth,2025,4.50246560191663
+SAU,Saudi Arabia,reserves_months_imports,2025,15.5945460088131
+SAU,Saudi Arabia,reserves_months_imports,2024,15.0571337423468
+SAU,Saudi Arabia,reserves_months_imports,2023,16.5690894253073
+SAU,Saudi Arabia,reserves_months_imports,2022,20.0230345579448
+SAU,Saudi Arabia,reserves_months_imports,2021,25.1183969265183
+SAU,Saudi Arabia,reserves_months_imports,2020,27.83499765841
+SAU,Saudi Arabia,reserves_months_imports,2019,25.5992015113689
+SAU,Saudi Arabia,reserves_months_imports,2018,27.2537617937105
+SAU,Saudi Arabia,reserves_months_imports,2017,28.7798542698354
+SAU,Saudi Arabia,reserves_months_imports,2016,31.6961891139936
+SAU,Saudi Arabia,reserves_months_imports,2015,29.523607332364
+SAU,Saudi Arabia,reserves_months_imports,2014,33.5078337240262
+SAU,Saudi Arabia,reserves_months_imports,2013,37.373716349245
+SAU,Saudi Arabia,reserves_months_imports,2012,36.4747145801621
+SAU,Saudi Arabia,reserves_months_imports,2011,32.6137729985208
+SAU,Saudi Arabia,reserves_months_imports,2010,30.5395328882405
+SAU,Saudi Arabia,gdp_growth,2025,4.59460456247744
 SAU,Saudi Arabia,gdp_growth,2024,2.64893068308965
 SAU,Saudi Arabia,gdp_growth,2023,0.542592439393161
 SAU,Saudi Arabia,gdp_growth,2022,12.0005874752929
@@ -3853,6 +4047,54 @@ SAU,Saudi Arabia,political_stability,2013,-0.638108
 SAU,Saudi Arabia,political_stability,2012,-0.5683714
 SAU,Saudi Arabia,political_stability,2011,-0.4904342
 SAU,Saudi Arabia,political_stability,2010,-0.2854611
+SAU,Saudi Arabia,government_effectiveness,2025,0.739527
+SAU,Saudi Arabia,government_effectiveness,2024,0.6467366
+SAU,Saudi Arabia,government_effectiveness,2023,0.605606
+SAU,Saudi Arabia,government_effectiveness,2022,0.4323815
+SAU,Saudi Arabia,government_effectiveness,2021,0.2772241
+SAU,Saudi Arabia,government_effectiveness,2020,0.0280841
+SAU,Saudi Arabia,government_effectiveness,2019,0.1405598
+SAU,Saudi Arabia,government_effectiveness,2018,0.1515551
+SAU,Saudi Arabia,government_effectiveness,2017,0.0773243
+SAU,Saudi Arabia,government_effectiveness,2016,0.162969
+SAU,Saudi Arabia,government_effectiveness,2015,0.0038444
+SAU,Saudi Arabia,government_effectiveness,2014,-0.005161
+SAU,Saudi Arabia,government_effectiveness,2013,-0.143682
+SAU,Saudi Arabia,government_effectiveness,2012,-0.0839278
+SAU,Saudi Arabia,government_effectiveness,2011,-0.0708499
+SAU,Saudi Arabia,government_effectiveness,2010,-0.0051789
+SAU,Saudi Arabia,rule_of_law,2025,0.2737498
+SAU,Saudi Arabia,rule_of_law,2024,0.2811129
+SAU,Saudi Arabia,rule_of_law,2023,0.1674146
+SAU,Saudi Arabia,rule_of_law,2022,0.0921253
+SAU,Saudi Arabia,rule_of_law,2021,-0.1741499
+SAU,Saudi Arabia,rule_of_law,2020,-0.2064911
+SAU,Saudi Arabia,rule_of_law,2019,-0.1863906
+SAU,Saudi Arabia,rule_of_law,2018,-0.2421556
+SAU,Saudi Arabia,rule_of_law,2017,-0.3246127
+SAU,Saudi Arabia,rule_of_law,2016,-0.1791671
+SAU,Saudi Arabia,rule_of_law,2015,-0.2629958
+SAU,Saudi Arabia,rule_of_law,2014,-0.3197473
+SAU,Saudi Arabia,rule_of_law,2013,-0.0546245
+SAU,Saudi Arabia,rule_of_law,2012,-0.0401019
+SAU,Saudi Arabia,rule_of_law,2011,-0.1287021
+SAU,Saudi Arabia,rule_of_law,2010,-0.1470251
+SAU,Saudi Arabia,regulatory_quality,2025,0.6694526
+SAU,Saudi Arabia,regulatory_quality,2024,0.6285589
+SAU,Saudi Arabia,regulatory_quality,2023,0.530087
+SAU,Saudi Arabia,regulatory_quality,2022,0.4840547
+SAU,Saudi Arabia,regulatory_quality,2021,0.3305062
+SAU,Saudi Arabia,regulatory_quality,2020,0.1358
+SAU,Saudi Arabia,regulatory_quality,2019,0.142719
+SAU,Saudi Arabia,regulatory_quality,2018,0.0640959
+SAU,Saudi Arabia,regulatory_quality,2017,0.0892115
+SAU,Saudi Arabia,regulatory_quality,2016,0.1503529
+SAU,Saudi Arabia,regulatory_quality,2015,0.199974
+SAU,Saudi Arabia,regulatory_quality,2014,0.1626065
+SAU,Saudi Arabia,regulatory_quality,2013,0.2244651
+SAU,Saudi Arabia,regulatory_quality,2012,0.1799844
+SAU,Saudi Arabia,regulatory_quality,2011,0.3203122
+SAU,Saudi Arabia,regulatory_quality,2010,0.2659382
 SAU,Saudi Arabia,control_of_corruption,2025,0.8055716
 SAU,Saudi Arabia,control_of_corruption,2024,0.7475804
 SAU,Saudi Arabia,control_of_corruption,2023,0.4697294
@@ -3869,7 +4111,7 @@ SAU,Saudi Arabia,control_of_corruption,2013,-0.1026
 SAU,Saudi Arabia,control_of_corruption,2012,-0.1204938
 SAU,Saudi Arabia,control_of_corruption,2011,-0.2156545
 SAU,Saudi Arabia,control_of_corruption,2010,-0.1240335
-SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2025,2.55517254024168
+SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2025,2.56197052557539
 SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2024,1.70136894275871
 SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2023,1.87130991298946
 SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2022,2.1556449627378
@@ -3885,7 +4127,23 @@ SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2013,0.437984195574321
 SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2012,0.669626013751334
 SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2011,0.688133631504519
 SAU,Saudi Arabia,fdi_net_inflows_pct_gdp,2010,0.923670092367435
-SAU,Saudi Arabia,imports_pct_gdp,2025,28.1733498505598
+SAU,Saudi Arabia,exports_pct_gdp,2025,29.8667875531583
+SAU,Saudi Arabia,exports_pct_gdp,2024,29.3880027930942
+SAU,Saudi Arabia,exports_pct_gdp,2023,30.7559610678442
+SAU,Saudi Arabia,exports_pct_gdp,2022,35.9850098955522
+SAU,Saudi Arabia,exports_pct_gdp,2021,29.1556614026837
+SAU,Saudi Arabia,exports_pct_gdp,2020,23.8098115262185
+SAU,Saudi Arabia,exports_pct_gdp,2019,32.159204977113
+SAU,Saudi Arabia,exports_pct_gdp,2018,35.5209831625769
+SAU,Saudi Arabia,exports_pct_gdp,2017,32.3625378991189
+SAU,Saudi Arabia,exports_pct_gdp,2016,29.1430897114591
+SAU,Saudi Arabia,exports_pct_gdp,2015,31.4401316153804
+SAU,Saudi Arabia,exports_pct_gdp,2014,45.0958458227862
+SAU,Saudi Arabia,exports_pct_gdp,2013,50.3725164415794
+SAU,Saudi Arabia,exports_pct_gdp,2012,53.1198476436365
+SAU,Saudi Arabia,exports_pct_gdp,2011,55.2733461365779
+SAU,Saudi Arabia,exports_pct_gdp,2010,49.5697145263124
+SAU,Saudi Arabia,imports_pct_gdp,2025,28.1265664816377
 SAU,Saudi Arabia,imports_pct_gdp,2024,27.0169346216948
 SAU,Saudi Arabia,imports_pct_gdp,2023,25.0415071647045
 SAU,Saudi Arabia,imports_pct_gdp,2022,20.839154879381
@@ -3917,7 +4175,7 @@ SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2013,3.75
 SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2012,3.75
 SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2011,3.75
 SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2010,3.75
-SAU,Saudi Arabia,gdp_current_usd,2025,1276942933333.33
+SAU,Saudi Arabia,gdp_current_usd,2025,1273554666666.67
 SAU,Saudi Arabia,gdp_current_usd,2024,1254140800000.0
 SAU,Saudi Arabia,gdp_current_usd,2023,1218584800000.0
 SAU,Saudi Arabia,gdp_current_usd,2022,1239075200000.0
@@ -3933,7 +4191,7 @@ SAU,Saudi Arabia,gdp_current_usd,2013,769755733333.333
 SAU,Saudi Arabia,gdp_current_usd,2012,751921333333.333
 SAU,Saudi Arabia,gdp_current_usd,2011,680660800000.0
 SAU,Saudi Arabia,gdp_current_usd,2010,528207466666.667
-SAU,Saudi Arabia,gdp_per_capita_usd,2025,34536.6555456551
+SAU,Saudi Arabia,gdp_per_capita_usd,2025,34445.0152728529
 SAU,Saudi Arabia,gdp_per_capita_usd,2024,35527.786181866
 SAU,Saudi Arabia,gdp_per_capita_usd,2023,36156.8562500172
 SAU,Saudi Arabia,gdp_per_capita_usd,2022,38510.2276211037
@@ -3997,21 +4255,21 @@ SAU,Saudi Arabia,youth_unemployment_rate,2013,26.946
 SAU,Saudi Arabia,youth_unemployment_rate,2012,24.843
 SAU,Saudi Arabia,youth_unemployment_rate,2011,25.11
 SAU,Saudi Arabia,youth_unemployment_rate,2010,24.738
-SYR,Syria,current_account_pct_gdp,2010,-0.598441906450217
+SYR,Syria,current_account_pct_gdp,2010,-0.598441906601844
 SYR,Syria,reserves_months_imports,2010,11.659017145464
-SYR,Syria,gdp_growth,2022,-0.20247264200475
-SYR,Syria,gdp_growth,2021,1.7896919997567
-SYR,Syria,gdp_growth,2020,0.954914586675713
-SYR,Syria,gdp_growth,2019,1.22072818348491
-SYR,Syria,gdp_growth,2018,1.39323324059961
-SYR,Syria,gdp_growth,2017,-0.723346297115341
-SYR,Syria,gdp_growth,2016,-6.40568496867387
-SYR,Syria,gdp_growth,2015,-4.17969204561759
-SYR,Syria,gdp_growth,2014,-10.3103412087823
-SYR,Syria,gdp_growth,2013,-26.3002577493205
-SYR,Syria,gdp_growth,2012,-26.338904668983
-SYR,Syria,gdp_growth,2011,2.8502205980333
-SYR,Syria,gdp_growth,2010,5.19150915015936
+SYR,Syria,gdp_growth,2022,-0.202472898404949
+SYR,Syria,gdp_growth,2021,1.78969135819544
+SYR,Syria,gdp_growth,2020,0.954915562404949
+SYR,Syria,gdp_growth,2019,1.22072754866988
+SYR,Syria,gdp_growth,2018,1.39317641744148
+SYR,Syria,gdp_growth,2017,-0.723281246696899
+SYR,Syria,gdp_growth,2016,-6.40572136058698
+SYR,Syria,gdp_growth,2015,-4.17978525299547
+SYR,Syria,gdp_growth,2014,-10.3103409636697
+SYR,Syria,gdp_growth,2013,-26.3002577300582
+SYR,Syria,gdp_growth,2012,-26.3389044474867
+SYR,Syria,gdp_growth,2011,2.85022003615258
+SYR,Syria,gdp_growth,2010,5.19150954588193
 SYR,Syria,inflation,2019,13.417565322857
 SYR,Syria,inflation,2018,0.940983843906768
 SYR,Syria,inflation,2017,18.0752696281771
@@ -4102,34 +4360,34 @@ SYR,Syria,control_of_corruption,2013,-1.211806
 SYR,Syria,control_of_corruption,2012,-1.1934094
 SYR,Syria,control_of_corruption,2011,-1.1086448
 SYR,Syria,control_of_corruption,2010,-1.0921439
-SYR,Syria,fdi_net_inflows_pct_gdp,2011,1.19065646956077
-SYR,Syria,fdi_net_inflows_pct_gdp,2010,2.39318605915641
+SYR,Syria,fdi_net_inflows_pct_gdp,2011,1.19065656449079
+SYR,Syria,fdi_net_inflows_pct_gdp,2010,2.39318605976277
 SYR,Syria,exports_pct_gdp,2022,6.7771895571266
 SYR,Syria,exports_pct_gdp,2021,14.9508204374067
 SYR,Syria,exports_pct_gdp,2020,13.1892633653515
-SYR,Syria,exports_pct_gdp,2019,13.0100655511925
-SYR,Syria,exports_pct_gdp,2018,14.9170302242434
-SYR,Syria,exports_pct_gdp,2017,19.3396763257828
-SYR,Syria,exports_pct_gdp,2016,21.6801002606147
-SYR,Syria,exports_pct_gdp,2015,14.2911061178655
-SYR,Syria,exports_pct_gdp,2014,7.01577957143612
-SYR,Syria,exports_pct_gdp,2013,7.77801797227006
+SYR,Syria,exports_pct_gdp,2019,12.6938729291338
+SYR,Syria,exports_pct_gdp,2018,14.9054558603328
+SYR,Syria,exports_pct_gdp,2017,8.98382070640821
+SYR,Syria,exports_pct_gdp,2016,9.29970461169655
+SYR,Syria,exports_pct_gdp,2015,7.08363337626905
+SYR,Syria,exports_pct_gdp,2014,7.01577928109379
+SYR,Syria,exports_pct_gdp,2013,7.77801720542995
 SYR,Syria,exports_pct_gdp,2012,7.71461782136059
-SYR,Syria,exports_pct_gdp,2011,19.3693262797983
-SYR,Syria,exports_pct_gdp,2010,32.1667841253209
+SYR,Syria,exports_pct_gdp,2011,19.369327824098
+SYR,Syria,exports_pct_gdp,2010,32.166784133471
 SYR,Syria,imports_pct_gdp,2022,28.6600525880316
 SYR,Syria,imports_pct_gdp,2021,44.0511918088493
 SYR,Syria,imports_pct_gdp,2020,30.0023561798712
-SYR,Syria,imports_pct_gdp,2019,28.9894026254051
-SYR,Syria,imports_pct_gdp,2018,35.7420774198957
-SYR,Syria,imports_pct_gdp,2017,41.7111781840868
-SYR,Syria,imports_pct_gdp,2016,45.4318404760268
-SYR,Syria,imports_pct_gdp,2015,36.7951069230783
-SYR,Syria,imports_pct_gdp,2014,47.2486429493624
-SYR,Syria,imports_pct_gdp,2013,36.9272368113289
+SYR,Syria,imports_pct_gdp,2019,28.2830230173623
+SYR,Syria,imports_pct_gdp,2018,35.7143445665892
+SYR,Syria,imports_pct_gdp,2017,41.8718305039668
+SYR,Syria,imports_pct_gdp,2016,45.5131597295617
+SYR,Syria,imports_pct_gdp,2015,36.9140288244064
+SYR,Syria,imports_pct_gdp,2014,47.2486409940158
+SYR,Syria,imports_pct_gdp,2013,36.9272331706473
 SYR,Syria,imports_pct_gdp,2012,27.6540725102336
-SYR,Syria,imports_pct_gdp,2011,31.3267640239015
-SYR,Syria,imports_pct_gdp,2010,31.843378069124
+SYR,Syria,imports_pct_gdp,2011,31.3267665215573
+SYR,Syria,imports_pct_gdp,2010,31.8433780771921
 SYR,Syria,official_exchange_rate_lcu_usd,2022,2505.74691085873
 SYR,Syria,official_exchange_rate_lcu_usd,2021,1256.0
 SYR,Syria,official_exchange_rate_lcu_usd,2020,877.945250896057
@@ -4146,16 +4404,29 @@ SYR,Syria,official_exchange_rate_lcu_usd,2010,11.225
 SYR,Syria,gdp_current_usd,2022,23737634644.3994
 SYR,Syria,gdp_current_usd,2021,14892885528.1402
 SYR,Syria,gdp_current_usd,2020,12501503673.2425
-SYR,Syria,gdp_current_usd,2019,22583046644.6891
-SYR,Syria,gdp_current_usd,2018,21497779247.9835
-SYR,Syria,gdp_current_usd,2017,16369842725.4718
-SYR,Syria,gdp_current_usd,2016,12597854088.3602
-SYR,Syria,gdp_current_usd,2015,16466861435.0236
-SYR,Syria,gdp_current_usd,2014,21502061466.067
-SYR,Syria,gdp_current_usd,2013,21361254634.9336
+SYR,Syria,gdp_current_usd,2019,23133888576.3945
+SYR,Syria,gdp_current_usd,2018,21514472673.7074
+SYR,Syria,gdp_current_usd,2017,16309124166.979
+SYR,Syria,gdp_current_usd,2016,12575218783.4197
+SYR,Syria,gdp_current_usd,2015,16291287892.6523
+SYR,Syria,gdp_current_usd,2014,21502062355.9124
+SYR,Syria,gdp_current_usd,2013,21361256740.9545
 SYR,Syria,gdp_current_usd,2012,43190318032.5627
-SYR,Syria,gdp_current_usd,2011,67539433544.3077
-SYR,Syria,gdp_current_usd,2010,61390833272.6687
+SYR,Syria,gdp_current_usd,2011,67539428159.4474
+SYR,Syria,gdp_current_usd,2010,61390833257.1142
+SYR,Syria,gdp_per_capita_usd,2022,1056.78264718197
+SYR,Syria,gdp_per_capita_usd,2021,688.566109726934
+SYR,Syria,gdp_per_capita_usd,2020,593.911771822527
+SYR,Syria,gdp_per_capita_usd,2019,1136.60303789969
+SYR,Syria,gdp_per_capita_usd,2018,1098.91934856504
+SYR,Syria,gdp_per_capita_usd,2017,848.343605568583
+SYR,Syria,gdp_per_capita_usd,2016,655.169716661075
+SYR,Syria,gdp_per_capita_usd,2015,838.692832603057
+SYR,Syria,gdp_per_capita_usd,2014,1060.59110276603
+SYR,Syria,gdp_per_capita_usd,2013,985.892766421477
+SYR,Syria,gdp_per_capita_usd,2012,1897.66115018696
+SYR,Syria,gdp_per_capita_usd,2011,2952.14349372257
+SYR,Syria,gdp_per_capita_usd,2010,2730.61487715732
 SYR,Syria,total_reserves_usd,2010,20631907296.8694
 SYR,Syria,unemployment_rate,2025,13.569
 SYR,Syria,unemployment_rate,2024,13.359
@@ -4193,6 +4464,23 @@ SYR,Syria,gini_index,2022,26.4
 TUN,Tunisia,debt_to_gdp,2012,42.5197543010178
 TUN,Tunisia,debt_to_gdp,2011,42.4807224505219
 TUN,Tunisia,debt_to_gdp,2010,38.7660002963438
+TUN,Tunisia,current_account_pct_gdp,2025,-2.32693408842742
+TUN,Tunisia,current_account_pct_gdp,2024,-1.60167924110681
+TUN,Tunisia,current_account_pct_gdp,2023,-2.33622767923155
+TUN,Tunisia,current_account_pct_gdp,2022,-8.83429553808935
+TUN,Tunisia,current_account_pct_gdp,2021,-5.88456562547467
+TUN,Tunisia,current_account_pct_gdp,2020,-6.01234016088557
+TUN,Tunisia,current_account_pct_gdp,2019,-8.04912453318916
+TUN,Tunisia,current_account_pct_gdp,2018,-10.7946228980082
+TUN,Tunisia,current_account_pct_gdp,2017,-10.0143611259515
+TUN,Tunisia,current_account_pct_gdp,2016,-8.52887305480806
+TUN,Tunisia,current_account_pct_gdp,2015,-8.57094815049073
+TUN,Tunisia,current_account_pct_gdp,2014,-8.87794509825976
+TUN,Tunisia,current_account_pct_gdp,2013,-7.96677847902678
+TUN,Tunisia,current_account_pct_gdp,2012,-7.86572520912914
+TUN,Tunisia,current_account_pct_gdp,2011,-7.03556585573608
+TUN,Tunisia,current_account_pct_gdp,2010,-4.55447131361941
+TUN,Tunisia,reserves_months_imports,2025,4.34150747001806
 TUN,Tunisia,reserves_months_imports,2024,4.50360120517322
 TUN,Tunisia,reserves_months_imports,2023,4.5946125949108
 TUN,Tunisia,reserves_months_imports,2022,3.99923371559348
@@ -4320,9 +4608,9 @@ TUN,Tunisia,control_of_corruption,2013,-0.0702403
 TUN,Tunisia,control_of_corruption,2012,-0.0481232
 TUN,Tunisia,control_of_corruption,2011,0.0024613
 TUN,Tunisia,control_of_corruption,2010,-0.1970628
-TUN,Tunisia,fdi_net_inflows_pct_gdp,2025,1.98444302104666
-TUN,Tunisia,fdi_net_inflows_pct_gdp,2024,1.47135263721394
-TUN,Tunisia,fdi_net_inflows_pct_gdp,2023,1.46272015563274
+TUN,Tunisia,fdi_net_inflows_pct_gdp,2025,1.99219964266118
+TUN,Tunisia,fdi_net_inflows_pct_gdp,2024,1.47050490941273
+TUN,Tunisia,fdi_net_inflows_pct_gdp,2023,1.46213621436084
 TUN,Tunisia,fdi_net_inflows_pct_gdp,2022,1.43159199894021
 TUN,Tunisia,fdi_net_inflows_pct_gdp,2021,1.16289301361367
 TUN,Tunisia,fdi_net_inflows_pct_gdp,2020,1.46634304906862
@@ -4336,9 +4624,9 @@ TUN,Tunisia,fdi_net_inflows_pct_gdp,2013,2.1744128074392
 TUN,Tunisia,fdi_net_inflows_pct_gdp,2012,3.28518933963283
 TUN,Tunisia,fdi_net_inflows_pct_gdp,2011,0.899077534980037
 TUN,Tunisia,fdi_net_inflows_pct_gdp,2010,2.88814231758981
-TUN,Tunisia,exports_pct_gdp,2025,46.6517326028796
-TUN,Tunisia,exports_pct_gdp,2024,50.0016900287054
-TUN,Tunisia,exports_pct_gdp,2023,53.0393939110608
+TUN,Tunisia,exports_pct_gdp,2025,47.4945249446377
+TUN,Tunisia,exports_pct_gdp,2024,49.9675013309128
+TUN,Tunisia,exports_pct_gdp,2023,53.0182197370248
 TUN,Tunisia,exports_pct_gdp,2022,51.325939710781
 TUN,Tunisia,exports_pct_gdp,2021,41.7802023040094
 TUN,Tunisia,exports_pct_gdp,2020,37.9918009809033
@@ -4352,9 +4640,9 @@ TUN,Tunisia,exports_pct_gdp,2013,44.889705324588
 TUN,Tunisia,exports_pct_gdp,2012,45.9128477724564
 TUN,Tunisia,exports_pct_gdp,2011,46.0546537716688
 TUN,Tunisia,exports_pct_gdp,2010,47.9597286942428
-TUN,Tunisia,imports_pct_gdp,2025,54.7944728488274
-TUN,Tunisia,imports_pct_gdp,2024,56.2968591755414
-TUN,Tunisia,imports_pct_gdp,2023,59.0894641022935
+TUN,Tunisia,imports_pct_gdp,2025,55.1210338256174
+TUN,Tunisia,imports_pct_gdp,2024,56.3396802181008
+TUN,Tunisia,imports_pct_gdp,2023,59.0658746435095
 TUN,Tunisia,imports_pct_gdp,2022,64.7698546733647
 TUN,Tunisia,imports_pct_gdp,2021,51.8532117623985
 TUN,Tunisia,imports_pct_gdp,2020,46.3415287262734
@@ -4384,9 +4672,9 @@ TUN,Tunisia,official_exchange_rate_lcu_usd,2013,1.62465833333333
 TUN,Tunisia,official_exchange_rate_lcu_usd,2012,1.56189166666666
 TUN,Tunisia,official_exchange_rate_lcu_usd,2011,1.40778333333333
 TUN,Tunisia,official_exchange_rate_lcu_usd,2010,1.4314
-TUN,Tunisia,gdp_current_usd,2025,57502836548.0878
-TUN,Tunisia,gdp_current_usd,2024,51412122479.8468
-TUN,Tunisia,gdp_current_usd,2023,48205328303.3398
+TUN,Tunisia,gdp_current_usd,2025,57278949476.0729
+TUN,Tunisia,gdp_current_usd,2024,51441760929.3794
+TUN,Tunisia,gdp_current_usd,2023,48224580326.8144
 TUN,Tunisia,gdp_current_usd,2022,44929920092.7955
 TUN,Tunisia,gdp_current_usd,2021,47073234359.1819
 TUN,Tunisia,gdp_current_usd,2020,42491780918.361
@@ -4400,9 +4688,9 @@ TUN,Tunisia,gdp_current_usd,2013,48685446413.953
 TUN,Tunisia,gdp_current_usd,2012,47311401812.6733
 TUN,Tunisia,gdp_current_usd,2011,48123325825.0739
 TUN,Tunisia,gdp_current_usd,2010,46206091937.9628
-TUN,Tunisia,gdp_per_capita_usd,2025,4656.63818386852
-TUN,Tunisia,gdp_per_capita_usd,2024,4187.64079392362
-TUN,Tunisia,gdp_per_capita_usd,2023,3951.11683376921
+TUN,Tunisia,gdp_per_capita_usd,2025,4638.5075810843
+TUN,Tunisia,gdp_per_capita_usd,2024,4190.05491678696
+TUN,Tunisia,gdp_per_capita_usd,2023,3952.69481273361
 TUN,Tunisia,gdp_per_capita_usd,2022,3707.29283414381
 TUN,Tunisia,gdp_per_capita_usd,2021,3906.93926319391
 TUN,Tunisia,gdp_per_capita_usd,2020,3548.65363663803
@@ -4416,6 +4704,7 @@ TUN,Tunisia,gdp_per_capita_usd,2013,4369.79345826358
 TUN,Tunisia,gdp_per_capita_usd,2012,4297.26782454273
 TUN,Tunisia,gdp_per_capita_usd,2011,4420.64772206537
 TUN,Tunisia,gdp_per_capita_usd,2010,4291.86120891575
+TUN,Tunisia,total_reserves_usd,2025,9760024942.39323
 TUN,Tunisia,total_reserves_usd,2024,9343597097.75793
 TUN,Tunisia,total_reserves_usd,2023,9239745488.47505
 TUN,Tunisia,total_reserves_usd,2022,8094326708.95378
@@ -4463,13 +4752,18 @@ TUN,Tunisia,youth_unemployment_rate,2013,34.828
 TUN,Tunisia,youth_unemployment_rate,2012,38.444
 TUN,Tunisia,youth_unemployment_rate,2011,42.639
 TUN,Tunisia,youth_unemployment_rate,2010,29.573
-ARE,UAE,debt_to_gdp,2013,1.80326819075483
-ARE,UAE,current_account_pct_gdp,2024,15.7260704928542
+TUN,Tunisia,gini_index,2021,33.7
+TUN,Tunisia,gini_index,2015,32.8
+TUN,Tunisia,gini_index,2010,38.5
+ARE,UAE,debt_to_gdp,2013,1.80326823875765
+ARE,UAE,current_account_pct_gdp,2025,13.3054701455205
+ARE,UAE,current_account_pct_gdp,2024,14.9509659613699
 ARE,UAE,current_account_pct_gdp,2023,13.929197214669
 ARE,UAE,reserves_months_imports,2025,5.23408197432696
 ARE,UAE,reserves_months_imports,2024,5.17639589297629
 ARE,UAE,reserves_months_imports,2023,4.61390786747963
-ARE,UAE,gdp_growth,2024,3.99181200361831
+ARE,UAE,gdp_growth,2025,6.23429997860796
+ARE,UAE,gdp_growth,2024,6.56106408596433
 ARE,UAE,gdp_growth,2023,4.30113648499413
 ARE,UAE,gdp_growth,2022,7.51452414254605
 ARE,UAE,gdp_growth,2021,4.55280140106356
@@ -4484,6 +4778,22 @@ ARE,UAE,gdp_growth,2013,4.9184505919085
 ARE,UAE,gdp_growth,2012,4.68325642918792
 ARE,UAE,gdp_growth,2011,6.73651167897515
 ARE,UAE,gdp_growth,2010,1.60285004336325
+ARE,UAE,inflation,2025,1.250865245598
+ARE,UAE,inflation,2024,1.66336510224894
+ARE,UAE,inflation,2023,1.62670837213248
+ARE,UAE,inflation,2022,5.29122604376849
+ARE,UAE,inflation,2021,0.179935336174431
+ARE,UAE,inflation,2020,-2.07940317940943
+ARE,UAE,inflation,2019,-1.93108114782172
+ARE,UAE,inflation,2018,3.06863379251996
+ARE,UAE,inflation,2017,1.96682557818842
+ARE,UAE,inflation,2016,1.61748808904197
+ARE,UAE,inflation,2015,4.06996608361593
+ARE,UAE,inflation,2014,2.34626865671642
+ARE,UAE,inflation,2013,1.1011183637571
+ARE,UAE,inflation,2012,0.662268900269008
+ARE,UAE,inflation,2011,0.87734659568512
+ARE,UAE,inflation,2010,0.877983288285867
 ARE,UAE,political_stability,2025,0.825539
 ARE,UAE,political_stability,2024,0.7887342
 ARE,UAE,political_stability,2023,0.788504
@@ -4548,49 +4858,70 @@ ARE,UAE,regulatory_quality,2013,0.8980655
 ARE,UAE,regulatory_quality,2012,0.7762081
 ARE,UAE,regulatory_quality,2011,0.8184804
 ARE,UAE,regulatory_quality,2010,0.7036058
-ARE,UAE,fdi_net_inflows_pct_gdp,2024,8.26177302526361
+ARE,UAE,control_of_corruption,2025,1.1522607
+ARE,UAE,control_of_corruption,2024,1.1743732
+ARE,UAE,control_of_corruption,2023,0.9865181
+ARE,UAE,control_of_corruption,2022,1.0215335
+ARE,UAE,control_of_corruption,2021,1.0353532
+ARE,UAE,control_of_corruption,2020,1.0605961
+ARE,UAE,control_of_corruption,2019,1.0864672
+ARE,UAE,control_of_corruption,2018,1.0931321
+ARE,UAE,control_of_corruption,2017,1.0739109
+ARE,UAE,control_of_corruption,2016,1.1051618
+ARE,UAE,control_of_corruption,2015,0.9193919
+ARE,UAE,control_of_corruption,2014,0.984486
+ARE,UAE,control_of_corruption,2013,1.149383
+ARE,UAE,control_of_corruption,2012,1.0886547
+ARE,UAE,control_of_corruption,2011,1.1333503
+ARE,UAE,control_of_corruption,2010,0.9108541
+ARE,UAE,fdi_net_inflows_pct_gdp,2025,7.85214182573226
+ARE,UAE,fdi_net_inflows_pct_gdp,2024,7.85456782337378
 ARE,UAE,fdi_net_inflows_pct_gdp,2023,5.87422608466826
-ARE,UAE,fdi_net_inflows_pct_gdp,2022,4.44591398367961
-ARE,UAE,fdi_net_inflows_pct_gdp,2021,4.89230595097426
-ARE,UAE,fdi_net_inflows_pct_gdp,2020,5.56735667729859
-ARE,UAE,fdi_net_inflows_pct_gdp,2019,4.11928554446951
-ARE,UAE,fdi_net_inflows_pct_gdp,2018,2.35729206588897
-ARE,UAE,fdi_net_inflows_pct_gdp,2017,2.5669608321193
-ARE,UAE,fdi_net_inflows_pct_gdp,2016,2.51620120421066
-ARE,UAE,fdi_net_inflows_pct_gdp,2015,2.23861341335287
-ARE,UAE,fdi_net_inflows_pct_gdp,2014,2.60546090290076
-ARE,UAE,fdi_net_inflows_pct_gdp,2013,2.38382275483993
-ARE,UAE,fdi_net_inflows_pct_gdp,2012,2.4355418083022
-ARE,UAE,fdi_net_inflows_pct_gdp,2011,1.93886244276948
-ARE,UAE,fdi_net_inflows_pct_gdp,2010,2.85854098259659
-ARE,UAE,exports_pct_gdp,2023,106.846123390953
-ARE,UAE,exports_pct_gdp,2022,102.051988781325
-ARE,UAE,exports_pct_gdp,2021,100.642599583908
-ARE,UAE,exports_pct_gdp,2020,98.0724956970145
-ARE,UAE,exports_pct_gdp,2019,93.3023068879995
-ARE,UAE,exports_pct_gdp,2018,90.8429799324319
-ARE,UAE,exports_pct_gdp,2017,94.737385589121
-ARE,UAE,exports_pct_gdp,2016,94.4747232332881
-ARE,UAE,exports_pct_gdp,2015,93.8625203312699
-ARE,UAE,exports_pct_gdp,2014,94.7738651442525
-ARE,UAE,exports_pct_gdp,2013,95.755207057533
-ARE,UAE,exports_pct_gdp,2012,95.6008433485867
-ARE,UAE,exports_pct_gdp,2011,85.6286738245297
-ARE,UAE,exports_pct_gdp,2010,77.4455521760851
-ARE,UAE,imports_pct_gdp,2023,92.1988267361531
-ARE,UAE,imports_pct_gdp,2022,83.689671850569
-ARE,UAE,imports_pct_gdp,2021,82.2668014928681
-ARE,UAE,imports_pct_gdp,2020,83.2194445309836
-ARE,UAE,imports_pct_gdp,2019,70.5198421376147
-ARE,UAE,imports_pct_gdp,2018,63.9040622338676
-ARE,UAE,imports_pct_gdp,2017,70.7391380638734
-ARE,UAE,imports_pct_gdp,2016,70.9202430070485
-ARE,UAE,imports_pct_gdp,2015,70.4236225679817
-ARE,UAE,imports_pct_gdp,2014,64.7417651694601
-ARE,UAE,imports_pct_gdp,2013,61.6429155817142
-ARE,UAE,imports_pct_gdp,2012,61.036813624374
-ARE,UAE,imports_pct_gdp,2011,58.5481559098621
-ARE,UAE,imports_pct_gdp,2010,58.040188125584
+ARE,UAE,fdi_net_inflows_pct_gdp,2022,4.44591408762251
+ARE,UAE,fdi_net_inflows_pct_gdp,2021,4.89230606522255
+ARE,UAE,fdi_net_inflows_pct_gdp,2020,5.56735677785851
+ARE,UAE,fdi_net_inflows_pct_gdp,2019,4.119285573024
+ARE,UAE,fdi_net_inflows_pct_gdp,2018,2.35729212268153
+ARE,UAE,fdi_net_inflows_pct_gdp,2017,2.5669608044573
+ARE,UAE,fdi_net_inflows_pct_gdp,2016,2.51620121695062
+ARE,UAE,fdi_net_inflows_pct_gdp,2015,2.2386133732286
+ARE,UAE,fdi_net_inflows_pct_gdp,2014,2.60546093632921
+ARE,UAE,fdi_net_inflows_pct_gdp,2013,2.38382281829706
+ARE,UAE,fdi_net_inflows_pct_gdp,2012,2.43554175960026
+ARE,UAE,fdi_net_inflows_pct_gdp,2011,1.93886240151619
+ARE,UAE,fdi_net_inflows_pct_gdp,2010,2.85854100411248
+ARE,UAE,exports_pct_gdp,2025,122.437867608265
+ARE,UAE,exports_pct_gdp,2024,111.5221878988
+ARE,UAE,exports_pct_gdp,2023,111.010235236794
+ARE,UAE,exports_pct_gdp,2022,113.159235156043
+ARE,UAE,exports_pct_gdp,2021,108.333411851409
+ARE,UAE,exports_pct_gdp,2020,104.734852261144
+ARE,UAE,exports_pct_gdp,2019,93.3023075347621
+ARE,UAE,exports_pct_gdp,2018,90.8429821210473
+ARE,UAE,exports_pct_gdp,2017,94.7373845682153
+ARE,UAE,exports_pct_gdp,2016,94.4747237116299
+ARE,UAE,exports_pct_gdp,2015,93.862518648905
+ARE,UAE,exports_pct_gdp,2014,94.7738663602151
+ARE,UAE,exports_pct_gdp,2013,95.7552096065272
+ARE,UAE,exports_pct_gdp,2012,95.6008414369189
+ARE,UAE,exports_pct_gdp,2011,85.6286720026037
+ARE,UAE,exports_pct_gdp,2010,77.4455527590084
+ARE,UAE,imports_pct_gdp,2025,102.058698006203
+ARE,UAE,imports_pct_gdp,2024,88.9650137962085
+ARE,UAE,imports_pct_gdp,2023,88.8071931593399
+ARE,UAE,imports_pct_gdp,2022,77.2151450281078
+ARE,UAE,imports_pct_gdp,2021,75.8423548861248
+ARE,UAE,imports_pct_gdp,2020,76.6294428635571
+ARE,UAE,imports_pct_gdp,2019,74.0966815992539
+ARE,UAE,imports_pct_gdp,2018,69.8399462084237
+ARE,UAE,imports_pct_gdp,2017,78.8735642935035
+ARE,UAE,imports_pct_gdp,2016,81.3207377161417
+ARE,UAE,imports_pct_gdp,2015,80.0543847821982
+ARE,UAE,imports_pct_gdp,2014,75.1388830664029
+ARE,UAE,imports_pct_gdp,2013,71.5509482314125
+ARE,UAE,imports_pct_gdp,2012,70.8330434332221
+ARE,UAE,imports_pct_gdp,2011,67.898013598668
+ARE,UAE,imports_pct_gdp,2010,68.3320520456491
 ARE,UAE,official_exchange_rate_lcu_usd,2025,3.6725
 ARE,UAE,official_exchange_rate_lcu_usd,2024,3.6725
 ARE,UAE,official_exchange_rate_lcu_usd,2023,3.6725
@@ -4607,36 +4938,38 @@ ARE,UAE,official_exchange_rate_lcu_usd,2013,3.6725
 ARE,UAE,official_exchange_rate_lcu_usd,2012,3.6725
 ARE,UAE,official_exchange_rate_lcu_usd,2011,3.6725
 ARE,UAE,official_exchange_rate_lcu_usd,2010,3.6725
-ARE,UAE,gdp_current_usd,2024,552324919095.872
+ARE,UAE,gdp_current_usd,2025,614398363861.427
+ARE,UAE,gdp_current_usd,2024,580959159100.768
 ARE,UAE,gdp_current_usd,2023,522622268401.125
-ARE,UAE,gdp_current_usd,2022,511403404642.173
-ARE,UAE,gdp_current_usd,2021,422441282436.237
-ARE,UAE,gdp_current_usd,2020,357161776271.328
-ARE,UAE,gdp_current_usd,2019,433926218686.108
-ARE,UAE,gdp_current_usd,2018,440560003161.236
-ARE,UAE,gdp_current_usd,2017,403365056078.846
-ARE,UAE,gdp_current_usd,2016,381717208620.964
-ARE,UAE,gdp_current_usd,2015,381973135513.065
-ARE,UAE,gdp_current_usd,2014,424935834104.193
-ARE,UAE,gdp_current_usd,2013,409632574702.715
-ARE,UAE,gdp_current_usd,2012,392793559050.783
-ARE,UAE,gdp_current_usd,2011,368881033962.57
-ARE,UAE,gdp_current_usd,2010,307736348527.33
-ARE,UAE,gdp_per_capita_usd,2024,50273.5126243239
+ARE,UAE,gdp_current_usd,2022,511403392685.857
+ARE,UAE,gdp_current_usd,2021,422441272571.115
+ARE,UAE,gdp_current_usd,2020,357161769820.123
+ARE,UAE,gdp_current_usd,2019,433926215678.173
+ARE,UAE,gdp_current_usd,2018,440559992547.137
+ARE,UAE,gdp_current_usd,2017,403365060425.574
+ARE,UAE,gdp_current_usd,2016,381717206688.264
+ARE,UAE,gdp_current_usd,2015,381973142359.442
+ARE,UAE,gdp_current_usd,2014,424935828652.204
+ARE,UAE,gdp_current_usd,2013,409632563798.336
+ARE,UAE,gdp_current_usd,2012,392793566905.22
+ARE,UAE,gdp_current_usd,2011,368881041811.273
+ARE,UAE,gdp_current_usd,2010,307736346211.036
+ARE,UAE,gdp_per_capita_usd,2025,53364.9276893252
+ARE,UAE,gdp_per_capita_usd,2024,52879.8477299905
 ARE,UAE,gdp_per_capita_usd,2023,49850.6945082084
-ARE,UAE,gdp_per_capita_usd,2022,50759.7590190204
-ARE,UAE,gdp_per_capita_usd,2021,44118.4936214315
-ARE,UAE,gdp_per_capita_usd,2020,37991.738387966
-ARE,UAE,gdp_per_capita_usd,2019,45938.6084572227
-ARE,UAE,gdp_per_capita_usd,2018,47135.3478795605
-ARE,UAE,gdp_per_capita_usd,2017,43733.6242018215
-ARE,UAE,gdp_per_capita_usd,2016,42721.1136110991
-ARE,UAE,gdp_per_capita_usd,2015,44910.3458860776
-ARE,UAE,gdp_per_capita_usd,2014,52725.2307981936
-ARE,UAE,gdp_per_capita_usd,2013,53247.2278745159
-ARE,UAE,gdp_per_capita_usd,2012,53141.6251661086
-ARE,UAE,gdp_per_capita_usd,2011,51921.8890746408
-ARE,UAE,gdp_per_capita_usd,2010,44795.2846234991
+ARE,UAE,gdp_per_capita_usd,2022,50759.7578322866
+ARE,UAE,gdp_per_capita_usd,2021,44118.4925911479
+ARE,UAE,gdp_per_capita_usd,2020,37991.7377017434
+ARE,UAE,gdp_per_capita_usd,2019,45938.6081387807
+ARE,UAE,gdp_per_capita_usd,2018,47135.3467439621
+ARE,UAE,gdp_per_capita_usd,2017,43733.6246731023
+ARE,UAE,gdp_per_capita_usd,2016,42721.1133947948
+ARE,UAE,gdp_per_capita_usd,2015,44910.3466910377
+ARE,UAE,gdp_per_capita_usd,2014,52725.2301217211
+ARE,UAE,gdp_per_capita_usd,2013,53247.22645708
+ARE,UAE,gdp_per_capita_usd,2012,53141.626228747
+ARE,UAE,gdp_per_capita_usd,2011,51921.8901793858
+ARE,UAE,gdp_per_capita_usd,2010,44795.2842863305
 ARE,UAE,total_reserves_usd,2025,292319262021.321
 ARE,UAE,total_reserves_usd,2024,237931339945.396
 ARE,UAE,total_reserves_usd,2023,189490945175.27
@@ -4883,6 +5216,23 @@ YEM,Yemen,unemployment_rate,2013,13.673
 YEM,Yemen,unemployment_rate,2012,13.473
 YEM,Yemen,unemployment_rate,2011,13.311
 YEM,Yemen,unemployment_rate,2010,12.777
+YEM,Yemen,youth_unemployment_rate,2025,32.598
+YEM,Yemen,youth_unemployment_rate,2024,32.172
+YEM,Yemen,youth_unemployment_rate,2023,32.104
+YEM,Yemen,youth_unemployment_rate,2022,32.454
+YEM,Yemen,youth_unemployment_rate,2021,34.097
+YEM,Yemen,youth_unemployment_rate,2020,34.531
+YEM,Yemen,youth_unemployment_rate,2019,32.347
+YEM,Yemen,youth_unemployment_rate,2018,32.72
+YEM,Yemen,youth_unemployment_rate,2017,33.899
+YEM,Yemen,youth_unemployment_rate,2016,33.511
+YEM,Yemen,youth_unemployment_rate,2015,32.7
+YEM,Yemen,youth_unemployment_rate,2014,24.761
+YEM,Yemen,youth_unemployment_rate,2013,24.56
+YEM,Yemen,youth_unemployment_rate,2012,23.83
+YEM,Yemen,youth_unemployment_rate,2011,23.161
+YEM,Yemen,youth_unemployment_rate,2010,22.036
+YEM,Yemen,gini_index,2014,36.7
 AFG,Afghanistan,current_account_pct_gdp,2020,-15.7183027911684
 AFG,Afghanistan,current_account_pct_gdp,2019,-20.1704643881064
 AFG,Afghanistan,current_account_pct_gdp,2018,-21.5852741164653
@@ -4905,6 +5255,21 @@ AFG,Afghanistan,reserves_months_imports,2013,8.58813766628176
 AFG,Afghanistan,reserves_months_imports,2012,8.67720885361815
 AFG,Afghanistan,reserves_months_imports,2011,10.3439728750425
 AFG,Afghanistan,reserves_months_imports,2010,10.4573872731044
+AFG,Afghanistan,gdp_growth,2024,1.87319280045979
+AFG,Afghanistan,gdp_growth,2023,2.26694373649188
+AFG,Afghanistan,gdp_growth,2022,-6.24017199240269
+AFG,Afghanistan,gdp_growth,2021,-20.7388393676343
+AFG,Afghanistan,gdp_growth,2020,-2.35110067203466
+AFG,Afghanistan,gdp_growth,2019,3.91160341625552
+AFG,Afghanistan,gdp_growth,2018,1.18922812944517
+AFG,Afghanistan,gdp_growth,2017,2.6470032027451
+AFG,Afghanistan,gdp_growth,2016,2.26031420279821
+AFG,Afghanistan,gdp_growth,2015,1.45131466066431
+AFG,Afghanistan,gdp_growth,2014,2.72454336219565
+AFG,Afghanistan,gdp_growth,2013,5.60074465863221
+AFG,Afghanistan,gdp_growth,2012,12.7522870926697
+AFG,Afghanistan,gdp_growth,2011,0.426354776777345
+AFG,Afghanistan,gdp_growth,2010,14.3624414710737
 AFG,Afghanistan,inflation,2024,-6.60118564073725
 AFG,Afghanistan,inflation,2023,-4.64470870797774
 AFG,Afghanistan,inflation,2022,13.7121023720064
@@ -4936,6 +5301,22 @@ AFG,Afghanistan,political_stability,2013,-2.6865653
 AFG,Afghanistan,political_stability,2012,-2.4931146
 AFG,Afghanistan,political_stability,2011,-2.5410346
 AFG,Afghanistan,political_stability,2010,-2.5212323
+AFG,Afghanistan,government_effectiveness,2025,-1.9693812
+AFG,Afghanistan,government_effectiveness,2024,-1.9735826
+AFG,Afghanistan,government_effectiveness,2023,-2.1047003
+AFG,Afghanistan,government_effectiveness,2022,-1.9896936
+AFG,Afghanistan,government_effectiveness,2021,-1.7347695
+AFG,Afghanistan,government_effectiveness,2020,-1.7150769
+AFG,Afghanistan,government_effectiveness,2019,-1.6555552
+AFG,Afghanistan,government_effectiveness,2018,-1.6078255
+AFG,Afghanistan,government_effectiveness,2017,-1.422414
+AFG,Afghanistan,government_effectiveness,2016,-1.4009323
+AFG,Afghanistan,government_effectiveness,2015,-1.4528942
+AFG,Afghanistan,government_effectiveness,2014,-1.5067937
+AFG,Afghanistan,government_effectiveness,2013,-1.5130029
+AFG,Afghanistan,government_effectiveness,2012,-1.5137641
+AFG,Afghanistan,government_effectiveness,2011,-1.6094285
+AFG,Afghanistan,government_effectiveness,2010,-1.5938191
 AFG,Afghanistan,rule_of_law,2025,-1.8509911
 AFG,Afghanistan,rule_of_law,2024,-1.9306898
 AFG,Afghanistan,rule_of_law,2023,-1.8973195
@@ -4952,6 +5333,22 @@ AFG,Afghanistan,rule_of_law,2013,-1.7376814
 AFG,Afghanistan,rule_of_law,2012,-1.8922332
 AFG,Afghanistan,rule_of_law,2011,-1.9321454
 AFG,Afghanistan,rule_of_law,2010,-1.8534615
+AFG,Afghanistan,regulatory_quality,2025,-1.4368826
+AFG,Afghanistan,regulatory_quality,2024,-1.5542299
+AFG,Afghanistan,regulatory_quality,2023,-1.4252907
+AFG,Afghanistan,regulatory_quality,2022,-1.4190498
+AFG,Afghanistan,regulatory_quality,2021,-1.4472426
+AFG,Afghanistan,regulatory_quality,2020,-1.3399532
+AFG,Afghanistan,regulatory_quality,2019,-1.3150215
+AFG,Afghanistan,regulatory_quality,2018,-1.3374635
+AFG,Afghanistan,regulatory_quality,2017,-1.4515507
+AFG,Afghanistan,regulatory_quality,2016,-1.4090961
+AFG,Afghanistan,regulatory_quality,2015,-1.0908923
+AFG,Afghanistan,regulatory_quality,2014,-1.21386
+AFG,Afghanistan,regulatory_quality,2013,-1.2958743
+AFG,Afghanistan,regulatory_quality,2012,-1.2742499
+AFG,Afghanistan,regulatory_quality,2011,-1.4698916
+AFG,Afghanistan,regulatory_quality,2010,-1.460423
 AFG,Afghanistan,control_of_corruption,2025,-1.3058016
 AFG,Afghanistan,control_of_corruption,2024,-1.3030852
 AFG,Afghanistan,control_of_corruption,2023,-1.1930687
@@ -5001,6 +5398,21 @@ AFG,Afghanistan,official_exchange_rate_lcu_usd,2013,55.3775
 AFG,Afghanistan,official_exchange_rate_lcu_usd,2012,50.9214
 AFG,Afghanistan,official_exchange_rate_lcu_usd,2011,46.747007738581
 AFG,Afghanistan,official_exchange_rate_lcu_usd,2010,46.4524610013175
+AFG,Afghanistan,gdp_current_usd,2024,17778508875.7396
+AFG,Afghanistan,gdp_current_usd,2023,17152234636.8715
+AFG,Afghanistan,gdp_current_usd,2022,14497243872.1337
+AFG,Afghanistan,gdp_current_usd,2021,14259995441.0759
+AFG,Afghanistan,gdp_current_usd,2020,19955929052.1496
+AFG,Afghanistan,gdp_current_usd,2019,18799444490.1128
+AFG,Afghanistan,gdp_current_usd,2018,18053222687.4126
+AFG,Afghanistan,gdp_current_usd,2017,18753456497.8159
+AFG,Afghanistan,gdp_current_usd,2016,18116572395.0772
+AFG,Afghanistan,gdp_current_usd,2015,19134221644.7325
+AFG,Afghanistan,gdp_current_usd,2014,20497128555.6972
+AFG,Afghanistan,gdp_current_usd,2013,20146416757.5987
+AFG,Afghanistan,gdp_current_usd,2012,19907329777.5872
+AFG,Afghanistan,gdp_current_usd,2011,17805098206.3141
+AFG,Afghanistan,gdp_current_usd,2010,15856668555.8336
 AFG,Afghanistan,gdp_per_capita_usd,2024,416.871146273728
 AFG,Afghanistan,gdp_per_capita_usd,2023,413.757894705303
 AFG,Afghanistan,gdp_per_capita_usd,2022,357.261152798144
@@ -5016,6 +5428,17 @@ AFG,Afghanistan,gdp_per_capita_usd,2013,637.087099117099
 AFG,Afghanistan,gdp_per_capita_usd,2012,651.417134470046
 AFG,Afghanistan,gdp_per_capita_usd,2011,606.694676337726
 AFG,Afghanistan,gdp_per_capita_usd,2010,560.621505463146
+AFG,Afghanistan,total_reserves_usd,2020,9748946326.71795
+AFG,Afghanistan,total_reserves_usd,2019,8497655795.34729
+AFG,Afghanistan,total_reserves_usd,2018,8206682106.31945
+AFG,Afghanistan,total_reserves_usd,2017,8097280955.90196
+AFG,Afghanistan,total_reserves_usd,2016,7281910524.1067
+AFG,Afghanistan,total_reserves_usd,2015,6976966153.82053
+AFG,Afghanistan,total_reserves_usd,2014,7528549879.63682
+AFG,Afghanistan,total_reserves_usd,2013,7288702710.90528
+AFG,Afghanistan,total_reserves_usd,2012,7152304397.72645
+AFG,Afghanistan,total_reserves_usd,2011,6344641959.56007
+AFG,Afghanistan,total_reserves_usd,2010,5162440806.75156
 AFG,Afghanistan,unemployment_rate,2025,13.351
 AFG,Afghanistan,unemployment_rate,2024,13.687
 AFG,Afghanistan,unemployment_rate,2023,14.008
@@ -5032,8 +5455,24 @@ AFG,Afghanistan,unemployment_rate,2013,7.921
 AFG,Afghanistan,unemployment_rate,2012,7.875
 AFG,Afghanistan,unemployment_rate,2011,7.83
 AFG,Afghanistan,unemployment_rate,2010,7.809
-BGD,Bangladesh,current_account_pct_gdp,2025,-0.0445219313220335
-BGD,Bangladesh,current_account_pct_gdp,2024,-0.669466607987832
+AFG,Afghanistan,youth_unemployment_rate,2025,16.785
+AFG,Afghanistan,youth_unemployment_rate,2024,17.235
+AFG,Afghanistan,youth_unemployment_rate,2023,17.494
+AFG,Afghanistan,youth_unemployment_rate,2022,17.539
+AFG,Afghanistan,youth_unemployment_rate,2021,16.013
+AFG,Afghanistan,youth_unemployment_rate,2020,16.053
+AFG,Afghanistan,youth_unemployment_rate,2019,15.52
+AFG,Afghanistan,youth_unemployment_rate,2018,16.402
+AFG,Afghanistan,youth_unemployment_rate,2017,17.31
+AFG,Afghanistan,youth_unemployment_rate,2016,14.932
+AFG,Afghanistan,youth_unemployment_rate,2015,12.534
+AFG,Afghanistan,youth_unemployment_rate,2014,10.094
+AFG,Afghanistan,youth_unemployment_rate,2013,10.104
+AFG,Afghanistan,youth_unemployment_rate,2012,10.071
+AFG,Afghanistan,youth_unemployment_rate,2011,10.044
+AFG,Afghanistan,youth_unemployment_rate,2010,10.041
+BGD,Bangladesh,current_account_pct_gdp,2025,-0.0476883410802916
+BGD,Bangladesh,current_account_pct_gdp,2024,-0.669427813750077
 BGD,Bangladesh,current_account_pct_gdp,2023,-1.64602823544154
 BGD,Bangladesh,current_account_pct_gdp,2022,-3.81010813041235
 BGD,Bangladesh,current_account_pct_gdp,2021,-3.78969259910934
@@ -5048,8 +5487,8 @@ BGD,Bangladesh,current_account_pct_gdp,2013,1.3723251518825
 BGD,Bangladesh,current_account_pct_gdp,2012,1.93195276968292
 BGD,Bangladesh,current_account_pct_gdp,2011,-0.125842241657654
 BGD,Bangladesh,current_account_pct_gdp,2010,1.82909794723497
-BGD,Bangladesh,reserves_months_imports,2025,3.91206738611618
-BGD,Bangladesh,reserves_months_imports,2024,3.07374348965567
+BGD,Bangladesh,reserves_months_imports,2025,3.91175376659698
+BGD,Bangladesh,reserves_months_imports,2024,3.07374303898692
 BGD,Bangladesh,reserves_months_imports,2023,3.35581218289289
 BGD,Bangladesh,reserves_months_imports,2022,4.18907976493715
 BGD,Bangladesh,reserves_months_imports,2021,6.29023985723134
@@ -5080,6 +5519,38 @@ BGD,Bangladesh,gdp_growth,2013,6.01360565834344
 BGD,Bangladesh,gdp_growth,2012,6.52145877906443
 BGD,Bangladesh,gdp_growth,2011,6.46437912497728
 BGD,Bangladesh,gdp_growth,2010,5.57178818533122
+BGD,Bangladesh,inflation,2025,8.7687628116114
+BGD,Bangladesh,inflation,2024,10.4657482763412
+BGD,Bangladesh,inflation,2023,9.8835030377921
+BGD,Bangladesh,inflation,2022,7.69695437176898
+BGD,Bangladesh,inflation,2021,5.54565430773473
+BGD,Bangladesh,inflation,2020,5.69107474746211
+BGD,Bangladesh,inflation,2019,5.59199639930629
+BGD,Bangladesh,inflation,2018,5.54362139486476
+BGD,Bangladesh,inflation,2017,5.70207015717238
+BGD,Bangladesh,inflation,2016,5.51352572692995
+BGD,Bangladesh,inflation,2015,6.19428022984983
+BGD,Bangladesh,inflation,2014,6.99163889220848
+BGD,Bangladesh,inflation,2013,7.53040640913172
+BGD,Bangladesh,inflation,2012,6.21750422069283
+BGD,Bangladesh,inflation,2011,11.3951651552399
+BGD,Bangladesh,inflation,2010,8.12667639169917
+BGD,Bangladesh,political_stability,2025,-0.9414349
+BGD,Bangladesh,political_stability,2024,-1.4175461
+BGD,Bangladesh,political_stability,2023,-1.076963
+BGD,Bangladesh,political_stability,2022,-1.0851055
+BGD,Bangladesh,political_stability,2021,-1.0859122
+BGD,Bangladesh,political_stability,2020,-1.0370163
+BGD,Bangladesh,political_stability,2019,-1.0200599
+BGD,Bangladesh,political_stability,2018,-1.0538998
+BGD,Bangladesh,political_stability,2017,-1.3371156
+BGD,Bangladesh,political_stability,2016,-1.3505972
+BGD,Bangladesh,political_stability,2015,-1.3454807
+BGD,Bangladesh,political_stability,2014,-1.072297
+BGD,Bangladesh,political_stability,2013,-1.7641998
+BGD,Bangladesh,political_stability,2012,-1.4441633
+BGD,Bangladesh,political_stability,2011,-1.4283503
+BGD,Bangladesh,political_stability,2010,-1.4196558
 BGD,Bangladesh,government_effectiveness,2025,-0.4446676
 BGD,Bangladesh,government_effectiveness,2024,-0.5747472
 BGD,Bangladesh,government_effectiveness,2023,-0.4504976
@@ -5096,6 +5567,38 @@ BGD,Bangladesh,government_effectiveness,2013,-0.6409138
 BGD,Bangladesh,government_effectiveness,2012,-0.6620754
 BGD,Bangladesh,government_effectiveness,2011,-0.6987434
 BGD,Bangladesh,government_effectiveness,2010,-0.6700386
+BGD,Bangladesh,rule_of_law,2025,-0.9097061
+BGD,Bangladesh,rule_of_law,2024,-0.9499898
+BGD,Bangladesh,rule_of_law,2023,-0.8971789
+BGD,Bangladesh,rule_of_law,2022,-0.9182447
+BGD,Bangladesh,rule_of_law,2021,-0.9456395
+BGD,Bangladesh,rule_of_law,2020,-0.8637359
+BGD,Bangladesh,rule_of_law,2019,-0.905562
+BGD,Bangladesh,rule_of_law,2018,-0.8778741
+BGD,Bangladesh,rule_of_law,2017,-0.8901869
+BGD,Bangladesh,rule_of_law,2016,-0.8675921
+BGD,Bangladesh,rule_of_law,2015,-0.8117711
+BGD,Bangladesh,rule_of_law,2014,-0.8119139
+BGD,Bangladesh,rule_of_law,2013,-0.947112
+BGD,Bangladesh,rule_of_law,2012,-0.9708184
+BGD,Bangladesh,rule_of_law,2011,-0.7112683
+BGD,Bangladesh,rule_of_law,2010,-0.8340468
+BGD,Bangladesh,regulatory_quality,2025,-0.9378502
+BGD,Bangladesh,regulatory_quality,2024,-0.9562646
+BGD,Bangladesh,regulatory_quality,2023,-0.9124984
+BGD,Bangladesh,regulatory_quality,2022,-0.8979595
+BGD,Bangladesh,regulatory_quality,2021,-0.8509744
+BGD,Bangladesh,regulatory_quality,2020,-0.8887157
+BGD,Bangladesh,regulatory_quality,2019,-0.8832624
+BGD,Bangladesh,regulatory_quality,2018,-0.7921536
+BGD,Bangladesh,regulatory_quality,2017,-0.7648264
+BGD,Bangladesh,regulatory_quality,2016,-0.7770939
+BGD,Bangladesh,regulatory_quality,2015,-0.7889472
+BGD,Bangladesh,regulatory_quality,2014,-0.8922894
+BGD,Bangladesh,regulatory_quality,2013,-0.9437445
+BGD,Bangladesh,regulatory_quality,2012,-0.973843
+BGD,Bangladesh,regulatory_quality,2011,-0.8427506
+BGD,Bangladesh,regulatory_quality,2010,-0.8473194
 BGD,Bangladesh,control_of_corruption,2025,-0.9836417
 BGD,Bangladesh,control_of_corruption,2024,-1.0974924
 BGD,Bangladesh,control_of_corruption,2023,-1.1950519
@@ -5112,8 +5615,8 @@ BGD,Bangladesh,control_of_corruption,2013,-1.1304914
 BGD,Bangladesh,control_of_corruption,2012,-1.1187914
 BGD,Bangladesh,control_of_corruption,2011,-1.0493929
 BGD,Bangladesh,control_of_corruption,2010,-1.0202424
-BGD,Bangladesh,fdi_net_inflows_pct_gdp,2025,0.391072629131908
-BGD,Bangladesh,fdi_net_inflows_pct_gdp,2024,0.283870773350074
+BGD,Bangladesh,fdi_net_inflows_pct_gdp,2025,0.394718973299097
+BGD,Bangladesh,fdi_net_inflows_pct_gdp,2024,0.294008815379656
 BGD,Bangladesh,fdi_net_inflows_pct_gdp,2023,0.335721505298968
 BGD,Bangladesh,fdi_net_inflows_pct_gdp,2022,0.347960024540439
 BGD,Bangladesh,fdi_net_inflows_pct_gdp,2021,0.414118154040593
@@ -5240,6 +5743,22 @@ BGD,Bangladesh,unemployment_rate,2013,4.426
 BGD,Bangladesh,unemployment_rate,2012,4.07
 BGD,Bangladesh,unemployment_rate,2011,3.737
 BGD,Bangladesh,unemployment_rate,2010,3.379
+BGD,Bangladesh,youth_unemployment_rate,2025,9.385
+BGD,Bangladesh,youth_unemployment_rate,2024,9.097
+BGD,Bangladesh,youth_unemployment_rate,2023,7.905
+BGD,Bangladesh,youth_unemployment_rate,2022,10.985
+BGD,Bangladesh,youth_unemployment_rate,2021,12.72
+BGD,Bangladesh,youth_unemployment_rate,2020,13.473
+BGD,Bangladesh,youth_unemployment_rate,2019,11.742
+BGD,Bangladesh,youth_unemployment_rate,2018,11.907
+BGD,Bangladesh,youth_unemployment_rate,2017,12.101
+BGD,Bangladesh,youth_unemployment_rate,2016,10.956
+BGD,Bangladesh,youth_unemployment_rate,2015,10.561
+BGD,Bangladesh,youth_unemployment_rate,2014,10.122
+BGD,Bangladesh,youth_unemployment_rate,2013,9.674
+BGD,Bangladesh,youth_unemployment_rate,2012,8.538
+BGD,Bangladesh,youth_unemployment_rate,2011,7.429
+BGD,Bangladesh,youth_unemployment_rate,2010,6.289
 BGD,Bangladesh,gini_index,2022,30.9
 BGD,Bangladesh,gini_index,2016,32.4
 BGD,Bangladesh,gini_index,2010,32.1
@@ -5254,9 +5773,10 @@ BTN,Bhutan,debt_to_gdp,2013,88.9492144824279
 BTN,Bhutan,debt_to_gdp,2012,67.0148156229242
 BTN,Bhutan,debt_to_gdp,2011,57.5496480907902
 BTN,Bhutan,debt_to_gdp,2010,50.9195301727763
-BTN,Bhutan,current_account_pct_gdp,2024,-19.4017852146799
-BTN,Bhutan,current_account_pct_gdp,2023,-33.9073870683129
-BTN,Bhutan,current_account_pct_gdp,2022,-27.8005472490936
+BTN,Bhutan,current_account_pct_gdp,2025,-14.8846902349703
+BTN,Bhutan,current_account_pct_gdp,2024,-19.5714484860709
+BTN,Bhutan,current_account_pct_gdp,2023,-34.095916839121
+BTN,Bhutan,current_account_pct_gdp,2022,-28.1753537162104
 BTN,Bhutan,current_account_pct_gdp,2021,-11.5313120542653
 BTN,Bhutan,current_account_pct_gdp,2020,-15.5091108691023
 BTN,Bhutan,current_account_pct_gdp,2019,-18.3062679862316
@@ -5269,9 +5789,10 @@ BTN,Bhutan,current_account_pct_gdp,2013,-24.293493248344
 BTN,Bhutan,current_account_pct_gdp,2012,-19.1060720878636
 BTN,Bhutan,current_account_pct_gdp,2011,-26.6070202039628
 BTN,Bhutan,current_account_pct_gdp,2010,-18.9069431459851
-BTN,Bhutan,reserves_months_imports,2024,6.61474201389785
-BTN,Bhutan,reserves_months_imports,2023,4.01324933324282
-BTN,Bhutan,reserves_months_imports,2022,5.60738875203104
+BTN,Bhutan,reserves_months_imports,2025,7.08819134787661
+BTN,Bhutan,reserves_months_imports,2024,6.58585617709239
+BTN,Bhutan,reserves_months_imports,2023,4.00965513407969
+BTN,Bhutan,reserves_months_imports,2022,5.72262982833741
 BTN,Bhutan,reserves_months_imports,2021,10.4684791731149
 BTN,Bhutan,reserves_months_imports,2020,12.5303950802888
 BTN,Bhutan,reserves_months_imports,2019,9.98564557325311
@@ -5284,8 +5805,8 @@ BTN,Bhutan,reserves_months_imports,2013,9.26353916294241
 BTN,Bhutan,reserves_months_imports,2012,8.55745154197412
 BTN,Bhutan,reserves_months_imports,2011,6.64779532318255
 BTN,Bhutan,reserves_months_imports,2010,11.7469724513219
-BTN,Bhutan,gdp_growth,2025,8.00502716233098
-BTN,Bhutan,gdp_growth,2024,7.49856206754038
+BTN,Bhutan,gdp_growth,2025,8.52117285834342
+BTN,Bhutan,gdp_growth,2024,7.84382374602264
 BTN,Bhutan,gdp_growth,2023,4.63215702969933
 BTN,Bhutan,gdp_growth,2022,5.21386783786224
 BTN,Bhutan,gdp_growth,2021,4.42136738945015
@@ -5380,7 +5901,40 @@ BTN,Bhutan,regulatory_quality,2013,-0.9194578
 BTN,Bhutan,regulatory_quality,2012,-0.9049799
 BTN,Bhutan,regulatory_quality,2011,-0.9299335
 BTN,Bhutan,regulatory_quality,2010,-0.9325022
-BTN,Bhutan,exports_pct_gdp,2024,31.4948602422141
+BTN,Bhutan,control_of_corruption,2025,1.4734256
+BTN,Bhutan,control_of_corruption,2024,1.4697587
+BTN,Bhutan,control_of_corruption,2023,1.3526293
+BTN,Bhutan,control_of_corruption,2022,1.3523215
+BTN,Bhutan,control_of_corruption,2021,1.3178625
+BTN,Bhutan,control_of_corruption,2020,1.3397472
+BTN,Bhutan,control_of_corruption,2019,1.4626027
+BTN,Bhutan,control_of_corruption,2018,1.4499203
+BTN,Bhutan,control_of_corruption,2017,1.4491751
+BTN,Bhutan,control_of_corruption,2016,1.1682121
+BTN,Bhutan,control_of_corruption,2015,1.0782548
+BTN,Bhutan,control_of_corruption,2014,1.0894793
+BTN,Bhutan,control_of_corruption,2013,0.7856654
+BTN,Bhutan,control_of_corruption,2012,0.8138593
+BTN,Bhutan,control_of_corruption,2011,0.7179035
+BTN,Bhutan,control_of_corruption,2010,0.7761186
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2025,2.99480058209951
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2024,0.0839662487738242
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2023,0.345120028185319
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2022,0.289904655137253
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2021,0.244983575408047
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2020,-0.113401528947433
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2019,0.475617042344246
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2018,0.10255942689779
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2017,-0.638806366922729
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2016,0.504099187674602
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2015,0.294858179551153
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2014,1.12656942719562
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2013,1.05127659163372
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2012,1.2354733641673
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2011,1.57461513860453
+BTN,Bhutan,fdi_net_inflows_pct_gdp,2010,4.40487201345335
+BTN,Bhutan,exports_pct_gdp,2025,37.0565381272118
+BTN,Bhutan,exports_pct_gdp,2024,31.408085920156
 BTN,Bhutan,exports_pct_gdp,2023,28.3881078975658
 BTN,Bhutan,exports_pct_gdp,2022,25.4988399587876
 BTN,Bhutan,exports_pct_gdp,2021,29.1987406924537
@@ -5395,6 +5949,22 @@ BTN,Bhutan,exports_pct_gdp,2013,37.4343659431634
 BTN,Bhutan,exports_pct_gdp,2012,35.7881097866179
 BTN,Bhutan,exports_pct_gdp,2011,37.9232018736818
 BTN,Bhutan,exports_pct_gdp,2010,39.3870452376357
+BTN,Bhutan,imports_pct_gdp,2025,67.5699471856658
+BTN,Bhutan,imports_pct_gdp,2024,47.7357969985172
+BTN,Bhutan,imports_pct_gdp,2023,53.3485199564153
+BTN,Bhutan,imports_pct_gdp,2022,60.0723765638263
+BTN,Bhutan,imports_pct_gdp,2021,48.3837075785288
+BTN,Bhutan,imports_pct_gdp,2020,43.7647155250135
+BTN,Bhutan,imports_pct_gdp,2019,44.6660134423907
+BTN,Bhutan,imports_pct_gdp,2018,50.550001136535
+BTN,Bhutan,imports_pct_gdp,2017,48.3419936617844
+BTN,Bhutan,imports_pct_gdp,2016,49.2619189365981
+BTN,Bhutan,imports_pct_gdp,2015,58.1030694550492
+BTN,Bhutan,imports_pct_gdp,2014,53.7449147944863
+BTN,Bhutan,imports_pct_gdp,2013,57.618172334879
+BTN,Bhutan,imports_pct_gdp,2012,58.2569173603391
+BTN,Bhutan,imports_pct_gdp,2011,64.8723983474244
+BTN,Bhutan,imports_pct_gdp,2010,65.623621455957
 BTN,Bhutan,official_exchange_rate_lcu_usd,2025,87.1584483507393
 BTN,Bhutan,official_exchange_rate_lcu_usd,2024,83.669281580941
 BTN,Bhutan,official_exchange_rate_lcu_usd,2023,82.5992764460784
@@ -5411,8 +5981,8 @@ BTN,Bhutan,official_exchange_rate_lcu_usd,2013,58.5978454166666
 BTN,Bhutan,official_exchange_rate_lcu_usd,2012,53.4372333333333
 BTN,Bhutan,official_exchange_rate_lcu_usd,2011,46.6704666666666
 BTN,Bhutan,official_exchange_rate_lcu_usd,2010,45.7258121212121
-BTN,Bhutan,gdp_current_usd,2025,3579320145.13077
-BTN,Bhutan,gdp_current_usd,2024,3346603858.7495
+BTN,Bhutan,gdp_current_usd,2025,3654054510.01147
+BTN,Bhutan,gdp_current_usd,2024,3355849862.52631
 BTN,Bhutan,gdp_current_usd,2023,3012896789.79753
 BTN,Bhutan,gdp_current_usd,2022,2898227743.75576
 BTN,Bhutan,gdp_current_usd,2021,2768802960.11204
@@ -5427,8 +5997,8 @@ BTN,Bhutan,gdp_current_usd,2013,1943696951.65411
 BTN,Bhutan,gdp_current_usd,2012,1973387227.96519
 BTN,Bhutan,gdp_current_usd,2011,1977728658.68259
 BTN,Bhutan,gdp_current_usd,2010,1708880730.20989
-BTN,Bhutan,gdp_per_capita_usd,2025,4492.78400306618
-BTN,Bhutan,gdp_per_capita_usd,2024,4228.05102403654
+BTN,Bhutan,gdp_per_capita_usd,2025,4586.59102378549
+BTN,Bhutan,gdp_per_capita_usd,2024,4239.7322917894
 BTN,Bhutan,gdp_per_capita_usd,2023,3831.32535564326
 BTN,Bhutan,gdp_per_capita_usd,2022,3711.32767981591
 BTN,Bhutan,gdp_per_capita_usd,2021,3570.61257980872
@@ -5494,10 +6064,19 @@ BTN,Bhutan,youth_unemployment_rate,2010,8.784
 BTN,Bhutan,gini_index,2022,28.5
 BTN,Bhutan,gini_index,2017,37.4
 BTN,Bhutan,gini_index,2012,38.8
-IND,India,current_account_pct_gdp,2025,-0.511308076227287
-IND,India,current_account_pct_gdp,2024,-0.851289719084461
-IND,India,current_account_pct_gdp,2023,-0.912777939495826
-IND,India,current_account_pct_gdp,2022,-2.43238270956779
+IND,India,debt_to_gdp,2018,46.5224986659322
+IND,India,debt_to_gdp,2017,47.5836093800197
+IND,India,debt_to_gdp,2016,47.6337555915272
+IND,India,debt_to_gdp,2015,49.9647183856551
+IND,India,debt_to_gdp,2014,49.9009248748319
+IND,India,debt_to_gdp,2013,50.3118273627008
+IND,India,debt_to_gdp,2012,50.6780305618952
+IND,India,debt_to_gdp,2011,51.5565536600977
+IND,India,debt_to_gdp,2010,51.5919103003897
+IND,India,current_account_pct_gdp,2025,-0.517469460281285
+IND,India,current_account_pct_gdp,2024,-0.851524892313243
+IND,India,current_account_pct_gdp,2023,-0.909971867176464
+IND,India,current_account_pct_gdp,2022,-2.42686559585652
 IND,India,current_account_pct_gdp,2021,-1.05524166809383
 IND,India,current_account_pct_gdp,2020,1.22362111042791
 IND,India,current_account_pct_gdp,2019,-1.04961203910072
@@ -5510,7 +6089,7 @@ IND,India,current_account_pct_gdp,2013,-2.64566711733892
 IND,India,current_account_pct_gdp,2012,-5.00488971805303
 IND,India,current_account_pct_gdp,2011,-3.42928468606061
 IND,India,current_account_pct_gdp,2010,-3.25348368945179
-IND,India,reserves_months_imports,2025,7.85087469673437
+IND,India,reserves_months_imports,2025,7.85087469673438
 IND,India,reserves_months_imports,2024,7.52136088188696
 IND,India,reserves_months_imports,2023,7.97237314389747
 IND,India,reserves_months_imports,2022,7.00951210544359
@@ -5526,6 +6105,22 @@ IND,India,reserves_months_imports,2013,6.02774649537523
 IND,India,reserves_months_imports,2012,5.90371509588661
 IND,India,reserves_months_imports,2011,6.18879010347658
 IND,India,reserves_months_imports,2010,7.76063411026838
+IND,India,gdp_growth,2025,7.81882437165595
+IND,India,gdp_growth,2024,7.19386279098725
+IND,India,gdp_growth,2023,7.32458491438675
+IND,India,gdp_growth,2022,7.85399867475213
+IND,India,gdp_growth,2021,9.68959249191741
+IND,India,gdp_growth,2020,-5.77772470687303
+IND,India,gdp_growth,2019,3.87143694070524
+IND,India,gdp_growth,2018,6.45385134495295
+IND,India,gdp_growth,2017,6.79538341902422
+IND,India,gdp_growth,2016,8.25630550176662
+IND,India,gdp_growth,2015,7.99625378567987
+IND,India,gdp_growth,2014,7.41022760516977
+IND,India,gdp_growth,2013,6.38610640091713
+IND,India,gdp_growth,2012,5.45638755164772
+IND,India,gdp_growth,2011,5.24131620024293
+IND,India,gdp_growth,2010,8.49758470165625
 IND,India,inflation,2025,2.39884954182294
 IND,India,inflation,2024,4.9530355097366
 IND,India,inflation,2023,5.64914318907925
@@ -5622,6 +6217,54 @@ IND,India,control_of_corruption,2013,-0.4705032
 IND,India,control_of_corruption,2012,-0.5033606
 IND,India,control_of_corruption,2011,-0.4898141
 IND,India,control_of_corruption,2010,-0.3618983
+IND,India,fdi_net_inflows_pct_gdp,2025,1.0435425329215
+IND,India,fdi_net_inflows_pct_gdp,2024,0.721847842687487
+IND,India,fdi_net_inflows_pct_gdp,2023,0.799788694407374
+IND,India,fdi_net_inflows_pct_gdp,2022,1.53316699305273
+IND,India,fdi_net_inflows_pct_gdp,2021,1.41217101040888
+IND,India,fdi_net_inflows_pct_gdp,2020,2.40620322673636
+IND,India,fdi_net_inflows_pct_gdp,2019,1.78482633957161
+IND,India,fdi_net_inflows_pct_gdp,2018,1.55821483801456
+IND,India,fdi_net_inflows_pct_gdp,2017,1.50731583255894
+IND,India,fdi_net_inflows_pct_gdp,2016,1.9373641224439
+IND,India,fdi_net_inflows_pct_gdp,2015,2.09211521443253
+IND,India,fdi_net_inflows_pct_gdp,2014,1.69565958990806
+IND,India,fdi_net_inflows_pct_gdp,2013,1.5162764665975
+IND,India,fdi_net_inflows_pct_gdp,2012,1.31293453035323
+IND,India,fdi_net_inflows_pct_gdp,2011,2.0020634629993
+IND,India,fdi_net_inflows_pct_gdp,2010,1.6350340943491
+IND,India,exports_pct_gdp,2025,22.2061915674267
+IND,India,exports_pct_gdp,2024,22.0777871635234
+IND,India,exports_pct_gdp,2023,22.2860785803656
+IND,India,exports_pct_gdp,2022,23.9856438848418
+IND,India,exports_pct_gdp,2021,21.3991583305515
+IND,India,exports_pct_gdp,2020,18.6824769296756
+IND,India,exports_pct_gdp,2019,18.664264897257
+IND,India,exports_pct_gdp,2018,19.9278285988562
+IND,India,exports_pct_gdp,2017,18.7917648392982
+IND,India,exports_pct_gdp,2016,19.1582349105946
+IND,India,exports_pct_gdp,2015,19.8131891564045
+IND,India,exports_pct_gdp,2014,22.9679630081172
+IND,India,exports_pct_gdp,2013,25.430861300519
+IND,India,exports_pct_gdp,2012,24.534430661418
+IND,India,exports_pct_gdp,2011,24.5404113195713
+IND,India,exports_pct_gdp,2010,22.4009332487945
+IND,India,imports_pct_gdp,2025,24.4609370007594
+IND,India,imports_pct_gdp,2024,23.8596921905198
+IND,India,imports_pct_gdp,2023,23.8944648185332
+IND,India,imports_pct_gdp,2022,26.5973039175471
+IND,India,imports_pct_gdp,2021,24.0239304534931
+IND,India,imports_pct_gdp,2020,19.0756283996012
+IND,India,imports_pct_gdp,2019,21.2411386333872
+IND,India,imports_pct_gdp,2018,23.6891407335327
+IND,India,imports_pct_gdp,2017,21.9507321152243
+IND,India,imports_pct_gdp,2016,20.9242508026814
+IND,India,imports_pct_gdp,2015,22.1097247094602
+IND,India,imports_pct_gdp,2014,25.9542227389497
+IND,India,imports_pct_gdp,2013,28.4132706461587
+IND,India,imports_pct_gdp,2012,31.2592910673332
+IND,India,imports_pct_gdp,2011,31.0834686939585
+IND,India,imports_pct_gdp,2010,26.8542732486216
 IND,India,official_exchange_rate_lcu_usd,2025,87.1584483507393
 IND,India,official_exchange_rate_lcu_usd,2024,83.669281580941
 IND,India,official_exchange_rate_lcu_usd,2023,82.5992764460784
@@ -5638,10 +6281,10 @@ IND,India,official_exchange_rate_lcu_usd,2013,58.5978454166666
 IND,India,official_exchange_rate_lcu_usd,2012,53.4372333333333
 IND,India,official_exchange_rate_lcu_usd,2011,46.6704666666666
 IND,India,official_exchange_rate_lcu_usd,2010,45.7258121212121
-IND,India,gdp_current_usd,2025,3956067115771.63
-IND,India,gdp_current_usd,2024,3760813470500.86
-IND,India,gdp_current_usd,2023,3500906030644.76
-IND,India,gdp_current_usd,2022,3249938492013.47
+IND,India,gdp_current_usd,2025,3908963178796.46
+IND,India,gdp_current_usd,2024,3759774813082.04
+IND,India,gdp_current_usd,2023,3511701744072.44
+IND,India,gdp_current_usd,2022,3257326738089.27
 IND,India,gdp_current_usd,2021,3167270623260.47
 IND,India,gdp_current_usd,2020,2674851578587.27
 IND,India,gdp_current_usd,2019,2835606256558.19
@@ -5654,10 +6297,10 @@ IND,India,gdp_current_usd,2013,1856721507621.58
 IND,India,gdp_current_usd,2012,1827637590410.41
 IND,India,gdp_current_usd,2011,1823051829894.55
 IND,India,gdp_current_usd,2010,1675615519484.96
-IND,India,gdp_per_capita_usd,2025,2702.47987141553
-IND,India,gdp_per_capita_usd,2024,2591.9916607122
-IND,India,gdp_per_capita_usd,2023,2434.44826340989
-IND,India,gdp_per_capita_usd,2022,2279.98145719369
+IND,India,gdp_per_capita_usd,2025,2670.30209540351
+IND,India,gdp_per_capita_usd,2024,2591.27580724352
+IND,India,gdp_per_capita_usd,2023,2441.95535031146
+IND,India,gdp_per_capita_usd,2022,2285.16465192042
 IND,India,gdp_per_capita_usd,2021,2239.61384367482
 IND,India,gdp_per_capita_usd,2020,1907.04251637669
 IND,India,gdp_per_capita_usd,2019,2041.42863698585
@@ -5723,9 +6366,9 @@ IND,India,gini_index,2022,25.5
 IND,India,gini_index,2011,28.8
 MDV,Maldives,debt_to_gdp,2011,57.2981206101706
 MDV,Maldives,debt_to_gdp,2010,54.8854181471638
-MDV,Maldives,current_account_pct_gdp,2025,-6.15203695001533
-MDV,Maldives,current_account_pct_gdp,2024,-18.5306914932865
-MDV,Maldives,current_account_pct_gdp,2023,-21.1388087335441
+MDV,Maldives,current_account_pct_gdp,2025,-6.15107681192566
+MDV,Maldives,current_account_pct_gdp,2024,-18.5832015693916
+MDV,Maldives,current_account_pct_gdp,2023,-21.1418830753284
 MDV,Maldives,current_account_pct_gdp,2022,-16.868196658323
 MDV,Maldives,current_account_pct_gdp,2021,-8.63308174559145
 MDV,Maldives,current_account_pct_gdp,2020,-35.7483018974442
@@ -5755,6 +6398,22 @@ MDV,Maldives,reserves_months_imports,2013,1.59704253211411
 MDV,Maldives,reserves_months_imports,2012,1.50822865704089
 MDV,Maldives,reserves_months_imports,2011,1.54809073830575
 MDV,Maldives,reserves_months_imports,2010,2.09173932917729
+MDV,Maldives,gdp_growth,2025,6.31673233997515
+MDV,Maldives,gdp_growth,2024,3.42206844260309
+MDV,Maldives,gdp_growth,2023,5.3122058375193
+MDV,Maldives,gdp_growth,2022,13.8260895184139
+MDV,Maldives,gdp_growth,2021,37.507870124321
+MDV,Maldives,gdp_growth,2020,-32.9088287752921
+MDV,Maldives,gdp_growth,2019,6.92305989050099
+MDV,Maldives,gdp_growth,2018,8.5689555834747
+MDV,Maldives,gdp_growth,2017,7.07442863215275
+MDV,Maldives,gdp_growth,2016,6.37528306716864
+MDV,Maldives,gdp_growth,2015,3.86813536494475
+MDV,Maldives,gdp_growth,2014,7.86068643108074
+MDV,Maldives,gdp_growth,2013,6.97496226412528
+MDV,Maldives,gdp_growth,2012,2.38928797963442
+MDV,Maldives,gdp_growth,2011,8.84342600490342
+MDV,Maldives,gdp_growth,2010,6.7854678229144
 MDV,Maldives,inflation,2025,4.00578494118751
 MDV,Maldives,inflation,2024,1.41093527910134
 MDV,Maldives,inflation,2023,2.90372427754586
@@ -5787,6 +6446,22 @@ MDV,Maldives,political_stability,2013,-0.009658
 MDV,Maldives,political_stability,2012,-0.3213688
 MDV,Maldives,political_stability,2011,-0.275569
 MDV,Maldives,political_stability,2010,-0.1413882
+MDV,Maldives,government_effectiveness,2025,-0.2410056
+MDV,Maldives,government_effectiveness,2024,-0.2447141
+MDV,Maldives,government_effectiveness,2023,-0.2448083
+MDV,Maldives,government_effectiveness,2022,-0.2449007
+MDV,Maldives,government_effectiveness,2021,0.1356451
+MDV,Maldives,government_effectiveness,2020,-0.1048777
+MDV,Maldives,government_effectiveness,2019,0.0065936
+MDV,Maldives,government_effectiveness,2018,-0.3086472
+MDV,Maldives,government_effectiveness,2017,-0.3095511
+MDV,Maldives,government_effectiveness,2016,-0.0695113
+MDV,Maldives,government_effectiveness,2015,-0.2423806
+MDV,Maldives,government_effectiveness,2014,-0.1820109
+MDV,Maldives,government_effectiveness,2013,-0.1132236
+MDV,Maldives,government_effectiveness,2012,-0.0532849
+MDV,Maldives,government_effectiveness,2011,-0.1130507
+MDV,Maldives,government_effectiveness,2010,-0.0220513
 MDV,Maldives,rule_of_law,2025,-0.010952
 MDV,Maldives,rule_of_law,2024,0.1160556
 MDV,Maldives,rule_of_law,2023,0.1200256
@@ -5819,22 +6494,56 @@ MDV,Maldives,regulatory_quality,2013,-0.3105702
 MDV,Maldives,regulatory_quality,2012,-0.2859814
 MDV,Maldives,regulatory_quality,2011,-0.273362
 MDV,Maldives,regulatory_quality,2010,-0.2037174
-MDV,Maldives,exports_pct_gdp,2024,78.214216540835
-MDV,Maldives,exports_pct_gdp,2023,74.0437692661116
-MDV,Maldives,exports_pct_gdp,2022,82.6708555603035
-MDV,Maldives,exports_pct_gdp,2021,76.0989851624572
-MDV,Maldives,exports_pct_gdp,2020,48.2411996300086
+MDV,Maldives,control_of_corruption,2025,-0.333851
+MDV,Maldives,control_of_corruption,2024,-0.3582129
+MDV,Maldives,control_of_corruption,2023,-0.2617632
+MDV,Maldives,control_of_corruption,2022,-0.2624325
+MDV,Maldives,control_of_corruption,2021,-0.1557279
+MDV,Maldives,control_of_corruption,2020,-0.1658386
+MDV,Maldives,control_of_corruption,2019,-0.5141371
+MDV,Maldives,control_of_corruption,2018,-0.8877482
+MDV,Maldives,control_of_corruption,2017,-0.8639494
+MDV,Maldives,control_of_corruption,2016,-0.7610346
+MDV,Maldives,control_of_corruption,2015,-0.5852191
+MDV,Maldives,control_of_corruption,2014,-0.5737302
+MDV,Maldives,control_of_corruption,2013,-0.7598772
+MDV,Maldives,control_of_corruption,2012,-0.7065938
+MDV,Maldives,control_of_corruption,2011,-0.5382375
+MDV,Maldives,control_of_corruption,2010,-0.5514743
+MDV,Maldives,fdi_net_inflows_pct_gdp,2025,11.0701691926303
+MDV,Maldives,fdi_net_inflows_pct_gdp,2024,11.449071351331
+MDV,Maldives,fdi_net_inflows_pct_gdp,2023,11.583530291924
+MDV,Maldives,fdi_net_inflows_pct_gdp,2022,11.8454662775286
+MDV,Maldives,fdi_net_inflows_pct_gdp,2021,12.238665987932
+MDV,Maldives,fdi_net_inflows_pct_gdp,2020,11.8706880719155
+MDV,Maldives,fdi_net_inflows_pct_gdp,2019,16.7834728448357
+MDV,Maldives,fdi_net_inflows_pct_gdp,2018,10.6517647807373
+MDV,Maldives,fdi_net_inflows_pct_gdp,2017,9.50514529202919
+MDV,Maldives,fdi_net_inflows_pct_gdp,2016,10.3547618700189
+MDV,Maldives,fdi_net_inflows_pct_gdp,2015,7.21577938190819
+MDV,Maldives,fdi_net_inflows_pct_gdp,2014,9.01659145068896
+MDV,Maldives,fdi_net_inflows_pct_gdp,2013,10.9503892160384
+MDV,Maldives,fdi_net_inflows_pct_gdp,2012,7.89895747225905
+MDV,Maldives,fdi_net_inflows_pct_gdp,2011,15.2659407539778
+MDV,Maldives,fdi_net_inflows_pct_gdp,2010,8.36376433060736
+MDV,Maldives,exports_pct_gdp,2025,80.6454325548331
+MDV,Maldives,exports_pct_gdp,2024,77.0362063778653
+MDV,Maldives,exports_pct_gdp,2023,74.0545361816452
+MDV,Maldives,exports_pct_gdp,2022,82.6708555287491
+MDV,Maldives,exports_pct_gdp,2021,76.0989851826493
+MDV,Maldives,exports_pct_gdp,2020,48.2411995551246
 MDV,Maldives,exports_pct_gdp,2019,65.5134179400092
 MDV,Maldives,exports_pct_gdp,2018,66.4483006480268
 MDV,Maldives,exports_pct_gdp,2017,69.0594484485378
 MDV,Maldives,exports_pct_gdp,2016,71.6136331301194
 MDV,Maldives,exports_pct_gdp,2015,76.4277887724561
 MDV,Maldives,exports_pct_gdp,2014,91.2941274036136
-MDV,Maldives,imports_pct_gdp,2024,78.2597392001761
-MDV,Maldives,imports_pct_gdp,2023,75.3062069113229
-MDV,Maldives,imports_pct_gdp,2022,79.5725773733522
-MDV,Maldives,imports_pct_gdp,2021,66.5083115338037
-MDV,Maldives,imports_pct_gdp,2020,66.1207032743183
+MDV,Maldives,imports_pct_gdp,2025,68.3749548962626
+MDV,Maldives,imports_pct_gdp,2024,76.0060506706767
+MDV,Maldives,imports_pct_gdp,2023,75.3171573784792
+MDV,Maldives,imports_pct_gdp,2022,79.5725773564557
+MDV,Maldives,imports_pct_gdp,2021,66.5083115759558
+MDV,Maldives,imports_pct_gdp,2020,66.1207032890499
 MDV,Maldives,imports_pct_gdp,2019,71.6118129351757
 MDV,Maldives,imports_pct_gdp,2018,76.0428278985911
 MDV,Maldives,imports_pct_gdp,2017,72.8526621264145
@@ -5857,9 +6566,9 @@ MDV,Maldives,official_exchange_rate_lcu_usd,2013,15.366710030284
 MDV,Maldives,official_exchange_rate_lcu_usd,2012,15.3648353163596
 MDV,Maldives,official_exchange_rate_lcu_usd,2011,14.6020084036964
 MDV,Maldives,official_exchange_rate_lcu_usd,2010,12.8
-MDV,Maldives,gdp_current_usd,2025,7741066860.6337
-MDV,Maldives,gdp_current_usd,2024,7061608267.25451
-MDV,Maldives,gdp_current_usd,2023,6621008703.95743
+MDV,Maldives,gdp_current_usd,2025,7742275184.53776
+MDV,Maldives,gdp_current_usd,2024,7041654461.86995
+MDV,Maldives,gdp_current_usd,2023,6620045911.58741
 MDV,Maldives,gdp_current_usd,2022,6177123352.26211
 MDV,Maldives,gdp_current_usd,2021,5252457369.55218
 MDV,Maldives,gdp_current_usd,2020,3712604583.36665
@@ -5873,9 +6582,9 @@ MDV,Maldives,gdp_current_usd,2013,3295009237.50107
 MDV,Maldives,gdp_current_usd,2012,2886163997.20531
 MDV,Maldives,gdp_current_usd,2011,2774350240.04918
 MDV,Maldives,gdp_current_usd,2010,2588176054.6875
-MDV,Maldives,gdp_per_capita_usd,2025,14614.7208116541
-MDV,Maldives,gdp_per_capita_usd,2024,13379.3513577224
-MDV,Maldives,gdp_per_capita_usd,2023,12587.6126038651
+MDV,Maldives,gdp_per_capita_usd,2025,14617.002062653
+MDV,Maldives,gdp_per_capita_usd,2024,13341.5456677067
+MDV,Maldives,gdp_per_capita_usd,2023,12585.7821792405
 MDV,Maldives,gdp_per_capita_usd,2022,11786.0191492983
 MDV,Maldives,gdp_per_capita_usd,2021,10176.143882547
 MDV,Maldives,gdp_per_capita_usd,2020,7393.8886543933
@@ -5905,6 +6614,22 @@ MDV,Maldives,total_reserves_usd,2013,368315038.589918
 MDV,Maldives,total_reserves_usd,2012,304506181.012497
 MDV,Maldives,total_reserves_usd,2011,334913163.216004
 MDV,Maldives,total_reserves_usd,2010,350103579.326899
+MDV,Maldives,unemployment_rate,2025,4.514
+MDV,Maldives,unemployment_rate,2024,4.278
+MDV,Maldives,unemployment_rate,2023,4.019
+MDV,Maldives,unemployment_rate,2022,4.303
+MDV,Maldives,unemployment_rate,2021,5.016
+MDV,Maldives,unemployment_rate,2020,5.42
+MDV,Maldives,unemployment_rate,2019,4.562
+MDV,Maldives,unemployment_rate,2018,4.962
+MDV,Maldives,unemployment_rate,2017,5.377
+MDV,Maldives,unemployment_rate,2016,5.771
+MDV,Maldives,unemployment_rate,2015,6.611
+MDV,Maldives,unemployment_rate,2014,7.461
+MDV,Maldives,unemployment_rate,2013,8.295
+MDV,Maldives,unemployment_rate,2012,9.134
+MDV,Maldives,unemployment_rate,2011,10.043
+MDV,Maldives,unemployment_rate,2010,10.875
 MDV,Maldives,youth_unemployment_rate,2025,15.694
 MDV,Maldives,youth_unemployment_rate,2024,14.809
 MDV,Maldives,youth_unemployment_rate,2023,14.124
@@ -5921,6 +6646,8 @@ MDV,Maldives,youth_unemployment_rate,2013,19.636
 MDV,Maldives,youth_unemployment_rate,2012,20.815
 MDV,Maldives,youth_unemployment_rate,2011,22.11
 MDV,Maldives,youth_unemployment_rate,2010,23.344
+MDV,Maldives,gini_index,2019,29.3
+MDV,Maldives,gini_index,2016,31.3
 NPL,Nepal,debt_to_gdp,2021,39.9222686422289
 NPL,Nepal,debt_to_gdp,2020,39.0485631284493
 NPL,Nepal,debt_to_gdp,2019,31.7771473472895
@@ -5941,14 +6668,30 @@ NPL,Nepal,current_account_pct_gdp,2013,5.23137372695533
 NPL,Nepal,current_account_pct_gdp,2012,2.66070688066426
 NPL,Nepal,current_account_pct_gdp,2011,1.33775079697372
 NPL,Nepal,current_account_pct_gdp,2010,-0.797465992929109
+NPL,Nepal,reserves_months_imports,2025,15.5192743908398
+NPL,Nepal,reserves_months_imports,2024,12.971142055714
+NPL,Nepal,reserves_months_imports,2023,10.4169326092974
+NPL,Nepal,reserves_months_imports,2022,7.11844228100776
+NPL,Nepal,reserves_months_imports,2021,6.7229827208626
+NPL,Nepal,reserves_months_imports,2020,12.4797850993123
+NPL,Nepal,reserves_months_imports,2019,7.45868343240893
+NPL,Nepal,reserves_months_imports,2018,6.61464333893594
+NPL,Nepal,reserves_months_imports,2017,9.35380252386612
+NPL,Nepal,reserves_months_imports,2016,10.2885647962682
+NPL,Nepal,reserves_months_imports,2015,12.5337607363716
+NPL,Nepal,reserves_months_imports,2014,8.43501141324674
+NPL,Nepal,reserves_months_imports,2013,8.56836277441353
+NPL,Nepal,reserves_months_imports,2012,7.6089263430932
+NPL,Nepal,reserves_months_imports,2011,6.74453820987915
+NPL,Nepal,reserves_months_imports,2010,6.01052214363673
 NPL,Nepal,gdp_growth,2025,4.43073194983359
 NPL,Nepal,gdp_growth,2024,3.67787459697703
 NPL,Nepal,gdp_growth,2023,1.98254843461849
 NPL,Nepal,gdp_growth,2022,5.6313145568451
 NPL,Nepal,gdp_growth,2021,4.838149614115
 NPL,Nepal,gdp_growth,2020,-2.3696206292072
-NPL,Nepal,gdp_growth,2019,6.65705543110468
-NPL,Nepal,gdp_growth,2018,7.62237610397933
+NPL,Nepal,gdp_growth,2019,6.65705543110467
+NPL,Nepal,gdp_growth,2018,7.62237610397935
 NPL,Nepal,gdp_growth,2017,8.97727935643466
 NPL,Nepal,gdp_growth,2016,0.433113719381524
 NPL,Nepal,gdp_growth,2015,3.97605327162971
@@ -5957,15 +6700,6 @@ NPL,Nepal,gdp_growth,2013,3.52515317129149
 NPL,Nepal,gdp_growth,2012,4.67014192446953
 NPL,Nepal,gdp_growth,2011,3.42180870116162
 NPL,Nepal,gdp_growth,2010,4.81641464694573
-NPL,Nepal,inflation,2025,2.65334269811436
-NPL,Nepal,inflation,2024,4.68509654265769
-NPL,Nepal,inflation,2023,7.11587261530826
-NPL,Nepal,inflation,2022,7.6702057938028
-NPL,Nepal,inflation,2021,4.12676744440695
-NPL,Nepal,inflation,2020,5.05635826238499
-NPL,Nepal,inflation,2019,5.56616035243722
-NPL,Nepal,inflation,2018,4.40659410175714
-NPL,Nepal,inflation,2017,2.7770399830021
 NPL,Nepal,inflation,2016,8.7903433200464
 NPL,Nepal,inflation,2015,7.86890895590891
 NPL,Nepal,inflation,2014,8.36415469659562
@@ -6117,6 +6851,22 @@ NPL,Nepal,official_exchange_rate_lcu_usd,2013,93.0843938075485
 NPL,Nepal,official_exchange_rate_lcu_usd,2012,85.2257559923835
 NPL,Nepal,official_exchange_rate_lcu_usd,2011,74.0199999999999
 NPL,Nepal,official_exchange_rate_lcu_usd,2010,73.2623590158046
+NPL,Nepal,gdp_current_usd,2025,45489810283.1132
+NPL,Nepal,gdp_current_usd,2024,43298911699.9284
+NPL,Nepal,gdp_current_usd,2023,41049329851.0546
+NPL,Nepal,gdp_current_usd,2022,41182939519.8161
+NPL,Nepal,gdp_current_usd,2021,36924841394.2605
+NPL,Nepal,gdp_current_usd,2020,33433659301.2466
+NPL,Nepal,gdp_current_usd,2019,34186180699.0255
+NPL,Nepal,gdp_current_usd,2018,33111525237.149
+NPL,Nepal,gdp_current_usd,2017,28971588940.364
+NPL,Nepal,gdp_current_usd,2016,24524109483.5293
+NPL,Nepal,gdp_current_usd,2015,24360801286.7638
+NPL,Nepal,gdp_current_usd,2014,22731612922.1906
+NPL,Nepal,gdp_current_usd,2013,22162204924.5726
+NPL,Nepal,gdp_current_usd,2012,21703100877.1309
+NPL,Nepal,gdp_current_usd,2011,21573872420.7008
+NPL,Nepal,gdp_current_usd,2010,16002656434.4746
 NPL,Nepal,gdp_per_capita_usd,2025,1535.87781246307
 NPL,Nepal,gdp_per_capita_usd,2024,1460.28237984149
 NPL,Nepal,gdp_per_capita_usd,2023,1382.38300895424
@@ -6183,7 +6933,23 @@ NPL,Nepal,youth_unemployment_rate,2011,19.294
 NPL,Nepal,youth_unemployment_rate,2010,19.207
 NPL,Nepal,gini_index,2022,30.0
 NPL,Nepal,gini_index,2010,32.8
-PAK,Pakistan,reserves_months_imports,2025,3.75530612459722
+PAK,Pakistan,current_account_pct_gdp,2025,-0.0657160566222572
+PAK,Pakistan,current_account_pct_gdp,2024,0.124565620188549
+PAK,Pakistan,current_account_pct_gdp,2023,-0.308355593888155
+PAK,Pakistan,current_account_pct_gdp,2022,-3.25315147442061
+PAK,Pakistan,current_account_pct_gdp,2021,-3.52097860640938
+PAK,Pakistan,current_account_pct_gdp,2020,-0.216650637871501
+PAK,Pakistan,current_account_pct_gdp,2019,-2.66677325730292
+PAK,Pakistan,current_account_pct_gdp,2018,-5.29556175645778
+PAK,Pakistan,current_account_pct_gdp,2017,-4.76985760466006
+PAK,Pakistan,current_account_pct_gdp,2016,-2.29279660651385
+PAK,Pakistan,current_account_pct_gdp,2015,-0.934446742353906
+PAK,Pakistan,current_account_pct_gdp,2014,-1.34787339235798
+PAK,Pakistan,current_account_pct_gdp,2013,-1.70727876868057
+PAK,Pakistan,current_account_pct_gdp,2012,-0.936399348037174
+PAK,Pakistan,current_account_pct_gdp,2011,-0.957124213324854
+PAK,Pakistan,current_account_pct_gdp,2010,-0.688324235118166
+PAK,Pakistan,reserves_months_imports,2025,3.76338455250686
 PAK,Pakistan,reserves_months_imports,2024,2.84569889190225
 PAK,Pakistan,reserves_months_imports,2023,2.50011507119077
 PAK,Pakistan,reserves_months_imports,2022,1.44062158684771
@@ -6199,11 +6965,11 @@ PAK,Pakistan,reserves_months_imports,2013,1.71197854264599
 PAK,Pakistan,reserves_months_imports,2012,3.10654658664887
 PAK,Pakistan,reserves_months_imports,2011,4.15696352930239
 PAK,Pakistan,reserves_months_imports,2010,4.71850424926721
-PAK,Pakistan,gdp_growth,2025,3.69842668749033
-PAK,Pakistan,gdp_growth,2024,3.08176295579301
-PAK,Pakistan,gdp_growth,2023,-0.414935997088406
-PAK,Pakistan,gdp_growth,2022,4.7781068690358
-PAK,Pakistan,gdp_growth,2021,6.51388575852702
+PAK,Pakistan,gdp_growth,2025,3.74360407556371
+PAK,Pakistan,gdp_growth,2024,3.05592556737891
+PAK,Pakistan,gdp_growth,2023,-0.52806800063064
+PAK,Pakistan,gdp_growth,2022,4.84013924040798
+PAK,Pakistan,gdp_growth,2021,6.57873941041036
 PAK,Pakistan,gdp_growth,2020,-1.27408744338709
 PAK,Pakistan,gdp_growth,2019,2.49763692943365
 PAK,Pakistan,gdp_growth,2018,6.15170261099519
@@ -6215,6 +6981,38 @@ PAK,Pakistan,gdp_growth,2013,4.36686504978387
 PAK,Pakistan,gdp_growth,2012,3.02758391088629
 PAK,Pakistan,gdp_growth,2011,2.68011685421705
 PAK,Pakistan,gdp_growth,2010,1.50171752152883
+PAK,Pakistan,inflation,2025,3.54555214890892
+PAK,Pakistan,inflation,2024,12.6325318530451
+PAK,Pakistan,inflation,2023,30.7681280657005
+PAK,Pakistan,inflation,2022,19.8738599646655
+PAK,Pakistan,inflation,2021,9.49641577285205
+PAK,Pakistan,inflation,2020,9.74011619320125
+PAK,Pakistan,inflation,2019,10.5780305672024
+PAK,Pakistan,inflation,2018,5.07805725868916
+PAK,Pakistan,inflation,2017,4.08537368032608
+PAK,Pakistan,inflation,2016,3.7651191635658
+PAK,Pakistan,inflation,2015,2.52932817254228
+PAK,Pakistan,inflation,2014,7.18938402847027
+PAK,Pakistan,inflation,2013,7.69215611899564
+PAK,Pakistan,inflation,2012,9.68235186055683
+PAK,Pakistan,inflation,2011,11.9160927116277
+PAK,Pakistan,inflation,2010,12.9388705634889
+PAK,Pakistan,political_stability,2025,-1.9507331
+PAK,Pakistan,political_stability,2024,-2.0007321
+PAK,Pakistan,political_stability,2023,-1.9466079
+PAK,Pakistan,political_stability,2022,-1.7775908
+PAK,Pakistan,political_stability,2021,-1.6623272
+PAK,Pakistan,political_stability,2020,-1.6006673
+PAK,Pakistan,political_stability,2019,-1.9534042
+PAK,Pakistan,political_stability,2018,-2.0030811
+PAK,Pakistan,political_stability,2017,-2.2221179
+PAK,Pakistan,political_stability,2016,-2.3371756
+PAK,Pakistan,political_stability,2015,-2.4388483
+PAK,Pakistan,political_stability,2014,-2.4643732
+PAK,Pakistan,political_stability,2013,-2.6677461
+PAK,Pakistan,political_stability,2012,-2.6735963
+PAK,Pakistan,political_stability,2011,-2.7014186
+PAK,Pakistan,political_stability,2010,-2.4570397
 PAK,Pakistan,government_effectiveness,2025,-0.6059794
 PAK,Pakistan,government_effectiveness,2024,-0.536968
 PAK,Pakistan,government_effectiveness,2023,-0.6175111
@@ -6279,11 +7077,11 @@ PAK,Pakistan,control_of_corruption,2013,-1.1287039
 PAK,Pakistan,control_of_corruption,2012,-1.2437876
 PAK,Pakistan,control_of_corruption,2011,-1.219585
 PAK,Pakistan,control_of_corruption,2010,-1.2021517
-PAK,Pakistan,fdi_net_inflows_pct_gdp,2025,0.454693640126553
-PAK,Pakistan,fdi_net_inflows_pct_gdp,2024,0.716885239403099
-PAK,Pakistan,fdi_net_inflows_pct_gdp,2023,0.608281270820624
-PAK,Pakistan,fdi_net_inflows_pct_gdp,2022,0.389980753542853
-PAK,Pakistan,fdi_net_inflows_pct_gdp,2021,0.616039439073827
+PAK,Pakistan,fdi_net_inflows_pct_gdp,2025,0.453467515930835
+PAK,Pakistan,fdi_net_inflows_pct_gdp,2024,0.715003710300154
+PAK,Pakistan,fdi_net_inflows_pct_gdp,2023,0.607740173109904
+PAK,Pakistan,fdi_net_inflows_pct_gdp,2022,0.389330860936543
+PAK,Pakistan,fdi_net_inflows_pct_gdp,2021,0.615442142073914
 PAK,Pakistan,fdi_net_inflows_pct_gdp,2020,0.684695289874347
 PAK,Pakistan,fdi_net_inflows_pct_gdp,2019,0.696146480411465
 PAK,Pakistan,fdi_net_inflows_pct_gdp,2018,0.487745750658143
@@ -6295,11 +7093,11 @@ PAK,Pakistan,fdi_net_inflows_pct_gdp,2013,0.515353849332245
 PAK,Pakistan,fdi_net_inflows_pct_gdp,2012,0.343453048660945
 PAK,Pakistan,fdi_net_inflows_pct_gdp,2011,0.575055145839944
 PAK,Pakistan,fdi_net_inflows_pct_gdp,2010,1.02791108080423
-PAK,Pakistan,exports_pct_gdp,2025,9.98520671042165
-PAK,Pakistan,exports_pct_gdp,2024,10.3855031331012
-PAK,Pakistan,exports_pct_gdp,2023,10.4939587511564
-PAK,Pakistan,exports_pct_gdp,2022,10.5405902721041
-PAK,Pakistan,exports_pct_gdp,2021,9.05159988878188
+PAK,Pakistan,exports_pct_gdp,2025,9.97926247133213
+PAK,Pakistan,exports_pct_gdp,2024,10.3582454559729
+PAK,Pakistan,exports_pct_gdp,2023,10.4846238311025
+PAK,Pakistan,exports_pct_gdp,2022,10.5230246573353
+PAK,Pakistan,exports_pct_gdp,2021,9.04282367558015
 PAK,Pakistan,exports_pct_gdp,2020,9.29855944234725
 PAK,Pakistan,exports_pct_gdp,2019,9.3908635386027
 PAK,Pakistan,exports_pct_gdp,2018,8.58179960556073
@@ -6311,11 +7109,11 @@ PAK,Pakistan,exports_pct_gdp,2013,12.1774992040696
 PAK,Pakistan,exports_pct_gdp,2012,11.8739641473238
 PAK,Pakistan,exports_pct_gdp,2011,13.4825548617217
 PAK,Pakistan,exports_pct_gdp,2010,12.6372245592948
-PAK,Pakistan,imports_pct_gdp,2025,17.2083306683448
-PAK,Pakistan,imports_pct_gdp,2024,17.1798277774783
-PAK,Pakistan,imports_pct_gdp,2023,17.9737337958273
-PAK,Pakistan,imports_pct_gdp,2022,22.4907632059279
-PAK,Pakistan,imports_pct_gdp,2021,17.9788205237729
+PAK,Pakistan,imports_pct_gdp,2025,17.2358348841798
+PAK,Pakistan,imports_pct_gdp,2024,17.134737790727
+PAK,Pakistan,imports_pct_gdp,2023,17.9577452282841
+PAK,Pakistan,imports_pct_gdp,2022,22.4532829441842
+PAK,Pakistan,imports_pct_gdp,2021,17.9613886924976
 PAK,Pakistan,imports_pct_gdp,2020,17.4177212905341
 PAK,Pakistan,imports_pct_gdp,2019,19.5147134481005
 PAK,Pakistan,imports_pct_gdp,2018,19.044257474073
@@ -6343,11 +7141,27 @@ PAK,Pakistan,official_exchange_rate_lcu_usd,2013,101.628899206349
 PAK,Pakistan,official_exchange_rate_lcu_usd,2012,93.3951972222222
 PAK,Pakistan,official_exchange_rate_lcu_usd,2011,86.3433833333333
 PAK,Pakistan,official_exchange_rate_lcu_usd,2010,85.1938163257575
-PAK,Pakistan,gdp_per_capita_usd,2025,1595.90912252837
-PAK,Pakistan,gdp_per_capita_usd,2024,1479.47755241191
-PAK,Pakistan,gdp_per_capita_usd,2023,1360.32417758419
-PAK,Pakistan,gdp_per_capita_usd,2022,1538.3228133171
-PAK,Pakistan,gdp_per_capita_usd,2021,1455.31922370186
+PAK,Pakistan,gdp_current_usd,2025,408629049469.252
+PAK,Pakistan,gdp_current_usd,2024,372725338569.397
+PAK,Pakistan,gdp_current_usd,2023,336986115220.927
+PAK,Pakistan,gdp_current_usd,2022,375516083282.771
+PAK,Pakistan,gdp_current_usd,2021,348854888741.458
+PAK,Pakistan,gdp_current_usd,2020,300425609817.981
+PAK,Pakistan,gdp_current_usd,2019,320909472770.669
+PAK,Pakistan,gdp_current_usd,2018,356128166704.921
+PAK,Pakistan,gdp_current_usd,2017,339205534861.1
+PAK,Pakistan,gdp_current_usd,2016,313630000130.435
+PAK,Pakistan,gdp_current_usd,2015,299963590534.773
+PAK,Pakistan,gdp_current_usd,2014,271390474857.632
+PAK,Pakistan,gdp_current_usd,2013,258657231672.412
+PAK,Pakistan,gdp_current_usd,2012,250106966104.704
+PAK,Pakistan,gdp_current_usd,2011,230586581059.665
+PAK,Pakistan,gdp_current_usd,2010,196709621849.586
+PAK,Pakistan,gdp_per_capita_usd,2025,1601.08832989048
+PAK,Pakistan,gdp_per_capita_usd,2024,1483.37079105098
+PAK,Pakistan,gdp_per_capita_usd,2023,1361.53533381657
+PAK,Pakistan,gdp_per_capita_usd,2022,1540.89066683913
+PAK,Pakistan,gdp_per_capita_usd,2021,1456.7316356035
 PAK,Pakistan,gdp_per_capita_usd,2020,1278.39735206896
 PAK,Pakistan,gdp_per_capita_usd,2019,1390.41690981745
 PAK,Pakistan,gdp_per_capita_usd,2018,1569.33814626355
@@ -6419,10 +7233,10 @@ LKA,Sri Lanka,debt_to_gdp,2013,68.353616559854
 LKA,Sri Lanka,debt_to_gdp,2012,66.747235367261
 LKA,Sri Lanka,debt_to_gdp,2011,68.5257394060365
 LKA,Sri Lanka,debt_to_gdp,2010,69.2530251841062
-LKA,Sri Lanka,current_account_pct_gdp,2025,1.57989637194729
-LKA,Sri Lanka,current_account_pct_gdp,2024,1.21195613729145
-LKA,Sri Lanka,current_account_pct_gdp,2023,1.71159541534781
-LKA,Sri Lanka,current_account_pct_gdp,2022,-1.95359411068217
+LKA,Sri Lanka,current_account_pct_gdp,2025,1.57989636948768
+LKA,Sri Lanka,current_account_pct_gdp,2024,1.21195613729335
+LKA,Sri Lanka,current_account_pct_gdp,2023,1.71159541534649
+LKA,Sri Lanka,current_account_pct_gdp,2022,-1.95359411068404
 LKA,Sri Lanka,current_account_pct_gdp,2021,-3.70866603299244
 LKA,Sri Lanka,current_account_pct_gdp,2020,-1.40761495020571
 LKA,Sri Lanka,current_account_pct_gdp,2019,-2.07126631647204
@@ -6450,6 +7264,22 @@ LKA,Sri Lanka,reserves_months_imports,2013,3.84760389405601
 LKA,Sri Lanka,reserves_months_imports,2012,3.68897815263595
 LKA,Sri Lanka,reserves_months_imports,2011,3.46079601554795
 LKA,Sri Lanka,reserves_months_imports,2010,5.34354431776971
+LKA,Sri Lanka,gdp_growth,2025,4.95343391159982
+LKA,Sri Lanka,gdp_growth,2024,4.9924161433166
+LKA,Sri Lanka,gdp_growth,2023,-2.02892966875291
+LKA,Sri Lanka,gdp_growth,2022,-7.34919311137971
+LKA,Sri Lanka,gdp_growth,2021,4.2074764950026
+LKA,Sri Lanka,gdp_growth,2020,-4.62451503712715
+LKA,Sri Lanka,gdp_growth,2019,-0.220483886824823
+LKA,Sri Lanka,gdp_growth,2018,2.31008425504933
+LKA,Sri Lanka,gdp_growth,2017,6.46068127080994
+LKA,Sri Lanka,gdp_growth,2016,5.05362488993089
+LKA,Sri Lanka,gdp_growth,2015,4.20595547501601
+LKA,Sri Lanka,gdp_growth,2014,6.37797889684965
+LKA,Sri Lanka,gdp_growth,2013,4.0517463303875
+LKA,Sri Lanka,gdp_growth,2012,8.6321813769906
+LKA,Sri Lanka,gdp_growth,2011,8.66948301160571
+LKA,Sri Lanka,gdp_growth,2010,8.01596737040464
 LKA,Sri Lanka,inflation,2025,-4.76386036960982
 LKA,Sri Lanka,inflation,2024,-0.42936004906973
 LKA,Sri Lanka,inflation,2023,16.5411742279831
@@ -6482,6 +7312,22 @@ LKA,Sri Lanka,political_stability,2013,-0.8393824
 LKA,Sri Lanka,political_stability,2012,-0.9376308
 LKA,Sri Lanka,political_stability,2011,-0.7483842
 LKA,Sri Lanka,political_stability,2010,-0.7831169
+LKA,Sri Lanka,government_effectiveness,2025,-0.128554
+LKA,Sri Lanka,government_effectiveness,2024,-0.2398394
+LKA,Sri Lanka,government_effectiveness,2023,-0.2656658
+LKA,Sri Lanka,government_effectiveness,2022,-0.4156215
+LKA,Sri Lanka,government_effectiveness,2021,-0.1566018
+LKA,Sri Lanka,government_effectiveness,2020,-0.0522604
+LKA,Sri Lanka,government_effectiveness,2019,0.0277236
+LKA,Sri Lanka,government_effectiveness,2018,-0.0100755
+LKA,Sri Lanka,government_effectiveness,2017,0.0807506
+LKA,Sri Lanka,government_effectiveness,2016,0.0940735
+LKA,Sri Lanka,government_effectiveness,2015,0.1918506
+LKA,Sri Lanka,government_effectiveness,2014,0.1743908
+LKA,Sri Lanka,government_effectiveness,2013,-0.0849538
+LKA,Sri Lanka,government_effectiveness,2012,-0.1115063
+LKA,Sri Lanka,government_effectiveness,2011,-0.069179
+LKA,Sri Lanka,government_effectiveness,2010,-0.0885833
 LKA,Sri Lanka,rule_of_law,2025,-0.207336
 LKA,Sri Lanka,rule_of_law,2024,-0.2844558
 LKA,Sri Lanka,rule_of_law,2023,-0.3276704
@@ -6530,10 +7376,10 @@ LKA,Sri Lanka,control_of_corruption,2013,-0.3127763
 LKA,Sri Lanka,control_of_corruption,2012,-0.3096357
 LKA,Sri Lanka,control_of_corruption,2011,-0.2468095
 LKA,Sri Lanka,control_of_corruption,2010,-0.2601128
-LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2025,0.959277643876202
-LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2024,0.76216622248177
-LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2023,0.848017076796717
-LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2022,1.19249322162632
+LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2025,0.959277642382784
+LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2024,0.762166222482963
+LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2023,0.848017076796061
+LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2022,1.19249322162746
 LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2021,0.668825708548416
 LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2020,0.514700553944402
 LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2019,0.835367460265196
@@ -6546,10 +7392,10 @@ LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2013,1.21148000059153
 LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2012,1.33591734742632
 LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2011,1.41088360151362
 LKA,Sri Lanka,fdi_net_inflows_pct_gdp,2010,0.814446067583227
-LKA,Sri Lanka,exports_pct_gdp,2025,18.9673796128721
-LKA,Sri Lanka,exports_pct_gdp,2024,19.7559774138192
-LKA,Sri Lanka,exports_pct_gdp,2023,20.5995283672112
-LKA,Sri Lanka,exports_pct_gdp,2022,21.5595624612904
+LKA,Sri Lanka,exports_pct_gdp,2025,18.9673796128412
+LKA,Sri Lanka,exports_pct_gdp,2024,19.7559774138244
+LKA,Sri Lanka,exports_pct_gdp,2023,20.5995283671433
+LKA,Sri Lanka,exports_pct_gdp,2022,21.5595624614909
 LKA,Sri Lanka,exports_pct_gdp,2021,16.9214215897796
 LKA,Sri Lanka,exports_pct_gdp,2020,15.4576399170356
 LKA,Sri Lanka,exports_pct_gdp,2019,21.8235309246323
@@ -6557,6 +7403,17 @@ LKA,Sri Lanka,exports_pct_gdp,2018,21.4462486145463
 LKA,Sri Lanka,exports_pct_gdp,2017,20.2242000359935
 LKA,Sri Lanka,exports_pct_gdp,2016,19.824036042668
 LKA,Sri Lanka,exports_pct_gdp,2015,19.893383820467
+LKA,Sri Lanka,imports_pct_gdp,2025,22.8416230397219
+LKA,Sri Lanka,imports_pct_gdp,2024,22.3636324194052
+LKA,Sri Lanka,imports_pct_gdp,2023,22.7481397521818
+LKA,Sri Lanka,imports_pct_gdp,2022,25.1230455566446
+LKA,Sri Lanka,imports_pct_gdp,2021,24.3074247397182
+LKA,Sri Lanka,imports_pct_gdp,2020,21.6314789397836
+LKA,Sri Lanka,imports_pct_gdp,2019,27.6019929606444
+LKA,Sri Lanka,imports_pct_gdp,2018,28.3631481374973
+LKA,Sri Lanka,imports_pct_gdp,2017,26.9162097641559
+LKA,Sri Lanka,imports_pct_gdp,2016,26.6475009824081
+LKA,Sri Lanka,imports_pct_gdp,2015,27.0245869884029
 LKA,Sri Lanka,official_exchange_rate_lcu_usd,2025,300.851958333333
 LKA,Sri Lanka,official_exchange_rate_lcu_usd,2024,302.116066666666
 LKA,Sri Lanka,official_exchange_rate_lcu_usd,2023,327.506533333333
@@ -6573,10 +7430,10 @@ LKA,Sri Lanka,official_exchange_rate_lcu_usd,2013,129.069030932887
 LKA,Sri Lanka,official_exchange_rate_lcu_usd,2012,127.60335350681
 LKA,Sri Lanka,official_exchange_rate_lcu_usd,2011,110.565207851396
 LKA,Sri Lanka,official_exchange_rate_lcu_usd,2010,113.064480448821
-LKA,Sri Lanka,gdp_current_usd,2025,108825231671.196
-LKA,Sri Lanka,gdp_current_usd,2024,99616111265.7633
-LKA,Sri Lanka,gdp_current_usd,2023,84080307355.5983
-LKA,Sri Lanka,gdp_current_usd,2022,74143020303.663
+LKA,Sri Lanka,gdp_current_usd,2025,108825231840.617
+LKA,Sri Lanka,gdp_current_usd,2024,99616111265.6074
+LKA,Sri Lanka,gdp_current_usd,2023,84080307355.6633
+LKA,Sri Lanka,gdp_current_usd,2022,74143020303.5922
 LKA,Sri Lanka,gdp_current_usd,2021,88556699052.2008
 LKA,Sri Lanka,gdp_current_usd,2020,84335574372.2997
 LKA,Sri Lanka,gdp_current_usd,2019,88998706177.9986
@@ -6589,10 +7446,10 @@ LKA,Sri Lanka,gdp_current_usd,2013,76976204074.978
 LKA,Sri Lanka,gdp_current_usd,2012,70447216891.3366
 LKA,Sri Lanka,gdp_current_usd,2011,67753285882.299
 LKA,Sri Lanka,gdp_current_usd,2010,58636049581.1712
-LKA,Sri Lanka,gdp_per_capita_usd,2025,5002.07904353724
-LKA,Sri Lanka,gdp_per_capita_usd,2024,4545.36006870612
-LKA,Sri Lanka,gdp_per_capita_usd,2023,3815.41531767474
-LKA,Sri Lanka,gdp_per_capita_usd,2022,3342.63650438046
+LKA,Sri Lanka,gdp_per_capita_usd,2025,5002.07905132456
+LKA,Sri Lanka,gdp_per_capita_usd,2024,4545.360068699
+LKA,Sri Lanka,gdp_per_capita_usd,2023,3815.41531767769
+LKA,Sri Lanka,gdp_per_capita_usd,2022,3342.63650437727
 LKA,Sri Lanka,gdp_per_capita_usd,2021,3996.96240531688
 LKA,Sri Lanka,gdp_per_capita_usd,2020,3847.60136741182
 LKA,Sri Lanka,gdp_per_capita_usd,2019,4081.94772178134
@@ -6620,6 +7477,22 @@ LKA,Sri Lanka,total_reserves_usd,2013,7500000871.53902
 LKA,Sri Lanka,total_reserves_usd,2012,7106460348.66884
 LKA,Sri Lanka,total_reserves_usd,2011,6739196545.08981
 LKA,Sri Lanka,total_reserves_usd,2010,7195358507.0
+LKA,Sri Lanka,unemployment_rate,2025,4.005
+LKA,Sri Lanka,unemployment_rate,2024,4.239
+LKA,Sri Lanka,unemployment_rate,2023,4.528
+LKA,Sri Lanka,unemployment_rate,2022,4.528
+LKA,Sri Lanka,unemployment_rate,2021,4.981
+LKA,Sri Lanka,unemployment_rate,2020,5.364
+LKA,Sri Lanka,unemployment_rate,2019,4.67
+LKA,Sri Lanka,unemployment_rate,2018,4.318
+LKA,Sri Lanka,unemployment_rate,2017,4.046
+LKA,Sri Lanka,unemployment_rate,2016,4.242
+LKA,Sri Lanka,unemployment_rate,2015,4.519
+LKA,Sri Lanka,unemployment_rate,2014,4.157
+LKA,Sri Lanka,unemployment_rate,2013,4.186
+LKA,Sri Lanka,unemployment_rate,2012,3.88
+LKA,Sri Lanka,unemployment_rate,2011,4.118
+LKA,Sri Lanka,unemployment_rate,2010,4.784
 LKA,Sri Lanka,youth_unemployment_rate,2025,18.578
 LKA,Sri Lanka,youth_unemployment_rate,2024,19.062
 LKA,Sri Lanka,youth_unemployment_rate,2023,20.342
@@ -6655,8 +7528,8 @@ TUR,Turkey,debt_to_gdp,2013,31.7836465280795
 TUR,Turkey,debt_to_gdp,2012,37.6997174684634
 TUR,Turkey,debt_to_gdp,2011,39.9693425323809
 TUR,Turkey,debt_to_gdp,2010,45.1797411840038
-TUR,Turkey,current_account_pct_gdp,2025,-1.89933817058389
-TUR,Turkey,current_account_pct_gdp,2024,-0.958485187243091
+TUR,Turkey,current_account_pct_gdp,2025,-1.89274225009628
+TUR,Turkey,current_account_pct_gdp,2024,-0.956581185006749
 TUR,Turkey,current_account_pct_gdp,2023,-3.66451360136676
 TUR,Turkey,current_account_pct_gdp,2022,-5.03921035996332
 TUR,Turkey,current_account_pct_gdp,2021,-0.841490012048298
@@ -6687,8 +7560,8 @@ TUR,Turkey,reserves_months_imports,2013,5.46467548164703
 TUR,Turkey,reserves_months_imports,2012,5.52884305144565
 TUR,Turkey,reserves_months_imports,2011,4.01504832644044
 TUR,Turkey,reserves_months_imports,2010,4.98149669912826
-TUR,Turkey,gdp_growth,2025,3.60462514082589
-TUR,Turkey,gdp_growth,2024,3.3276230893799
+TUR,Turkey,gdp_growth,2025,3.73749951566431
+TUR,Turkey,gdp_growth,2024,3.47567786486624
 TUR,Turkey,gdp_growth,2023,5.04512369812289
 TUR,Turkey,gdp_growth,2022,5.44122511322401
 TUR,Turkey,gdp_growth,2021,11.811094450607
@@ -6831,8 +7704,8 @@ TUR,Turkey,exports_pct_gdp,2013,24.403259811358
 TUR,Turkey,exports_pct_gdp,2012,24.9658181147838
 TUR,Turkey,exports_pct_gdp,2011,23.4903574412774
 TUR,Turkey,exports_pct_gdp,2010,21.5899457839207
-TUR,Turkey,imports_pct_gdp,2025,25.0849063722672
-TUR,Turkey,imports_pct_gdp,2024,27.0305829100406
+TUR,Turkey,imports_pct_gdp,2025,25.0004332812059
+TUR,Turkey,imports_pct_gdp,2024,27.1380051435305
 TUR,Turkey,imports_pct_gdp,2023,33.7696157928943
 TUR,Turkey,imports_pct_gdp,2022,41.7570614839925
 TUR,Turkey,imports_pct_gdp,2021,34.5552643235919
@@ -6997,6 +7870,19 @@ SDN,Sudan,gdp_growth,2013,1.95514463302422
 SDN,Sudan,gdp_growth,2012,-17.0046884048945
 SDN,Sudan,gdp_growth,2011,-3.21353209253371
 SDN,Sudan,gdp_growth,2010,3.85824195230107
+SDN,Sudan,inflation,2022,138.80846024176
+SDN,Sudan,inflation,2021,359.093040778998
+SDN,Sudan,inflation,2020,163.257782355457
+SDN,Sudan,inflation,2019,50.9940515002964
+SDN,Sudan,inflation,2018,63.2925073455887
+SDN,Sudan,inflation,2017,32.3516260968436
+SDN,Sudan,inflation,2016,17.7502538311959
+SDN,Sudan,inflation,2015,16.9095706050977
+SDN,Sudan,inflation,2014,36.9066427863595
+SDN,Sudan,inflation,2013,36.5223449139154
+SDN,Sudan,inflation,2012,35.5590574147024
+SDN,Sudan,inflation,2011,18.0966171221351
+SDN,Sudan,inflation,2010,12.9776663898014
 SDN,Sudan,political_stability,2025,-2.0692829
 SDN,Sudan,political_stability,2024,-2.0344983
 SDN,Sudan,political_stability,2023,-2.0682158
@@ -7077,6 +7963,22 @@ SDN,Sudan,control_of_corruption,2013,-1.5309647
 SDN,Sudan,control_of_corruption,2012,-1.5718298
 SDN,Sudan,control_of_corruption,2011,-1.4653904
 SDN,Sudan,control_of_corruption,2010,-1.4767397
+SDN,Sudan,fdi_net_inflows_pct_gdp,2025,3.15777394630005e-06
+SDN,Sudan,fdi_net_inflows_pct_gdp,2024,9.46748040723424e-06
+SDN,Sudan,fdi_net_inflows_pct_gdp,2023,1.37399372870934
+SDN,Sudan,fdi_net_inflows_pct_gdp,2022,1.11000421594226
+SDN,Sudan,fdi_net_inflows_pct_gdp,2021,1.52754029838982
+SDN,Sudan,fdi_net_inflows_pct_gdp,2020,2.65193447042229
+SDN,Sudan,fdi_net_inflows_pct_gdp,2019,2.55226968828806
+SDN,Sudan,fdi_net_inflows_pct_gdp,2018,3.51269523880448
+SDN,Sudan,fdi_net_inflows_pct_gdp,2017,2.58043876395005
+SDN,Sudan,fdi_net_inflows_pct_gdp,2016,2.49532759301928
+SDN,Sudan,fdi_net_inflows_pct_gdp,2015,3.34135261447755
+SDN,Sudan,fdi_net_inflows_pct_gdp,2014,2.52698516017576
+SDN,Sudan,fdi_net_inflows_pct_gdp,2013,3.92312074519106
+SDN,Sudan,fdi_net_inflows_pct_gdp,2012,6.14212434699966
+SDN,Sudan,fdi_net_inflows_pct_gdp,2011,3.15234852962882
+SDN,Sudan,fdi_net_inflows_pct_gdp,2010,3.50004539535844
 SDN,Sudan,exports_pct_gdp,2025,1.10304202692064
 SDN,Sudan,exports_pct_gdp,2024,0.720930190156301
 SDN,Sudan,exports_pct_gdp,2023,1.10810859308483
@@ -7390,7 +8292,7 @@ SSD,South Sudan,youth_unemployment_rate,2012,19.907
 SSD,South Sudan,youth_unemployment_rate,2011,19.605
 SSD,South Sudan,youth_unemployment_rate,2010,19.401
 SSD,South Sudan,gini_index,2016,44.0
-ETH,Ethiopia,debt_to_gdp,2019,31.4488445666124
+ETH,Ethiopia,debt_to_gdp,2019,31.4488445669584
 ETH,Ethiopia,debt_to_gdp,2018,32.5332245901733
 ETH,Ethiopia,debt_to_gdp,2017,30.0951138170263
 ETH,Ethiopia,debt_to_gdp,2016,29.0056817322355
@@ -7443,6 +8345,38 @@ ETH,Ethiopia,gdp_growth,2013,10.5822700502552
 ETH,Ethiopia,gdp_growth,2012,8.64781163513926
 ETH,Ethiopia,gdp_growth,2011,11.1782962297008
 ETH,Ethiopia,gdp_growth,2010,12.5505383347633
+ETH,Ethiopia,inflation,2025,13.2296432836808
+ETH,Ethiopia,inflation,2024,21.037746057771
+ETH,Ethiopia,inflation,2023,30.2188278135278
+ETH,Ethiopia,inflation,2022,33.8898797100898
+ETH,Ethiopia,inflation,2021,26.8395221557722
+ETH,Ethiopia,inflation,2020,20.3563468559061
+ETH,Ethiopia,inflation,2019,15.8096321719344
+ETH,Ethiopia,inflation,2018,13.8330356586661
+ETH,Ethiopia,inflation,2017,10.6871150284238
+ETH,Ethiopia,inflation,2016,6.62813337230924
+ETH,Ethiopia,inflation,2015,9.56889955968623
+ETH,Ethiopia,inflation,2014,6.89001951597191
+ETH,Ethiopia,inflation,2013,7.46402192944517
+ETH,Ethiopia,inflation,2012,23.600417677317
+ETH,Ethiopia,inflation,2011,33.2499598823344
+ETH,Ethiopia,inflation,2010,8.14926402965082
+ETH,Ethiopia,political_stability,2025,-1.8541502
+ETH,Ethiopia,political_stability,2024,-1.8381671
+ETH,Ethiopia,political_stability,2023,-1.8676145
+ETH,Ethiopia,political_stability,2022,-1.8558897
+ETH,Ethiopia,political_stability,2021,-1.9894166
+ETH,Ethiopia,political_stability,2020,-1.5886579
+ETH,Ethiopia,political_stability,2019,-1.1841631
+ETH,Ethiopia,political_stability,2018,-1.2097319
+ETH,Ethiopia,political_stability,2017,-1.5144128
+ETH,Ethiopia,political_stability,2016,-1.4445206
+ETH,Ethiopia,political_stability,2015,-1.2651586
+ETH,Ethiopia,political_stability,2014,-1.1741419
+ETH,Ethiopia,political_stability,2013,-1.3652661
+ETH,Ethiopia,political_stability,2012,-1.5764065
+ETH,Ethiopia,political_stability,2011,-1.4980403
+ETH,Ethiopia,political_stability,2010,-1.5517847
 ETH,Ethiopia,government_effectiveness,2025,-0.6157847
 ETH,Ethiopia,government_effectiveness,2024,-0.6946115
 ETH,Ethiopia,government_effectiveness,2023,-0.6746613
@@ -7507,13 +8441,13 @@ ETH,Ethiopia,control_of_corruption,2013,-0.5658734
 ETH,Ethiopia,control_of_corruption,2012,-0.6097112
 ETH,Ethiopia,control_of_corruption,2011,-0.6037083
 ETH,Ethiopia,control_of_corruption,2010,-0.700356
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2025,3.00394992132766
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2024,2.68582028017543
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2023,2.40146315356828
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2022,2.98033315911234
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2021,3.90520609775086
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2020,2.4279259279615
-ETH,Ethiopia,fdi_net_inflows_pct_gdp,2019,2.77536541538477
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2025,3.00394991554321
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2024,2.68582028016447
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2023,2.40146315358044
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2022,2.9803331590978
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2021,3.90520609771909
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2020,2.42792592797614
+ETH,Ethiopia,fdi_net_inflows_pct_gdp,2019,2.77536541541531
 ETH,Ethiopia,fdi_net_inflows_pct_gdp,2018,4.03228222144798
 ETH,Ethiopia,fdi_net_inflows_pct_gdp,2017,5.26039764214773
 ETH,Ethiopia,fdi_net_inflows_pct_gdp,2016,6.0502150951561
@@ -7568,13 +8502,13 @@ ETH,Ethiopia,official_exchange_rate_lcu_usd,2013,18.6266289575478
 ETH,Ethiopia,official_exchange_rate_lcu_usd,2012,17.7047613782674
 ETH,Ethiopia,official_exchange_rate_lcu_usd,2011,16.8992257595275
 ETH,Ethiopia,official_exchange_rate_lcu_usd,2010,14.4095898080065
-ETH,Ethiopia,gdp_current_usd,2025,126358758448.356
-ETH,Ethiopia,gdp_current_usd,2024,149740297952.375
-ETH,Ethiopia,gdp_current_usd,2023,135874093203.18
-ETH,Ethiopia,gdp_current_usd,2022,123140304665.399
-ETH,Ethiopia,gdp_current_usd,2021,109070960370.972
-ETH,Ethiopia,gdp_current_usd,2020,98676811061.9985
-ETH,Ethiopia,gdp_current_usd,2019,91834517113.6386
+ETH,Ethiopia,gdp_current_usd,2025,126358758691.674
+ETH,Ethiopia,gdp_current_usd,2024,149740297952.986
+ETH,Ethiopia,gdp_current_usd,2023,135874093202.492
+ETH,Ethiopia,gdp_current_usd,2022,123140304666.0
+ETH,Ethiopia,gdp_current_usd,2021,109070960371.859
+ETH,Ethiopia,gdp_current_usd,2020,98676811061.4035
+ETH,Ethiopia,gdp_current_usd,2019,91834517112.628
 ETH,Ethiopia,gdp_current_usd,2018,83337901071.9697
 ETH,Ethiopia,gdp_current_usd,2017,76366081766.6667
 ETH,Ethiopia,gdp_current_usd,2016,68475871209.607
@@ -7584,13 +8518,13 @@ ETH,Ethiopia,gdp_current_usd,2013,47648276605.0123
 ETH,Ethiopia,gdp_current_usd,2012,43310721414.0829
 ETH,Ethiopia,gdp_current_usd,2011,31952763089.33
 ETH,Ethiopia,gdp_current_usd,2010,29933790334.3418
-ETH,Ethiopia,gdp_per_capita_usd,2025,932.729352775179
-ETH,Ethiopia,gdp_per_capita_usd,2024,1133.88279681256
-ETH,Ethiopia,gdp_per_capita_usd,2023,1055.81091593061
-ETH,Ethiopia,gdp_per_capita_usd,2022,982.103161502198
-ETH,Ethiopia,gdp_per_capita_usd,2021,893.009835441784
-ETH,Ethiopia,gdp_per_capita_usd,2020,829.790982552951
-ETH,Ethiopia,gdp_per_capita_usd,2019,793.473247218996
+ETH,Ethiopia,gdp_per_capita_usd,2025,932.729354571255
+ETH,Ethiopia,gdp_per_capita_usd,2024,1133.88279681719
+ETH,Ethiopia,gdp_per_capita_usd,2023,1055.81091592527
+ETH,Ethiopia,gdp_per_capita_usd,2022,982.103161506992
+ETH,Ethiopia,gdp_per_capita_usd,2021,893.00983544905
+ETH,Ethiopia,gdp_per_capita_usd,2020,829.790982547947
+ETH,Ethiopia,gdp_per_capita_usd,2019,793.473247210264
 ETH,Ethiopia,gdp_per_capita_usd,2018,739.702022272086
 ETH,Ethiopia,gdp_per_capita_usd,2017,696.348429076216
 ETH,Ethiopia,gdp_per_capita_usd,2016,641.651523286233
@@ -7653,22 +8587,22 @@ ETH,Ethiopia,gini_index,2010,33.2
 SOM,Somalia,debt_to_gdp,2024,345062.793087949
 SOM,Somalia,debt_to_gdp,2022,1152868.42993107
 SOM,Somalia,debt_to_gdp,2021,1220628.25016928
-SOM,Somalia,gdp_growth,2025,2.99114404482197
-SOM,Somalia,gdp_growth,2024,4.11139335779471
-SOM,Somalia,gdp_growth,2023,4.17524257571303
-SOM,Somalia,gdp_growth,2022,2.71821202053759
-SOM,Somalia,gdp_growth,2021,3.44719850031242
-SOM,Somalia,gdp_growth,2020,-2.76455696202532
-SOM,Somalia,gdp_growth,2019,2.80033312513012
-SOM,Somalia,gdp_growth,2018,2.05431507261069
-SOM,Somalia,gdp_growth,2017,14.7357956045195
-SOM,Somalia,gdp_growth,2016,7.03487260042162
-SOM,Somalia,gdp_growth,2015,10.4621881235147
-SOM,Somalia,gdp_growth,2014,8.97800590574617
-SOM,Somalia,gdp_growth,2013,10.9592986164311
-SOM,Somalia,gdp_growth,2012,6.69435192556698
-SOM,Somalia,gdp_growth,2011,6.69435192567755
-SOM,Somalia,gdp_growth,2010,6.69435192550543
+SOM,Somalia,gdp_growth,2025,3.0813328556073
+SOM,Somalia,gdp_growth,2024,4.03503867300346
+SOM,Somalia,gdp_growth,2023,4.17435200465974
+SOM,Somalia,gdp_growth,2022,2.80439121756486
+SOM,Somalia,gdp_growth,2021,3.50170436938333
+SOM,Somalia,gdp_growth,2020,-2.67417311752287
+SOM,Somalia,gdp_growth,2019,2.80074410913601
+SOM,Somalia,gdp_growth,2018,2.11059518784297
+SOM,Somalia,gdp_growth,2017,14.7354401259232
+SOM,Somalia,gdp_growth,2016,7.05119896305897
+SOM,Somalia,gdp_growth,2015,10.4509663564782
+SOM,Somalia,gdp_growth,2014,8.97035881435258
+SOM,Somalia,gdp_growth,2013,10.8694006461786
+SOM,Somalia,gdp_growth,2012,6.6943519255797
+SOM,Somalia,gdp_growth,2011,6.69435192561414
+SOM,Somalia,gdp_growth,2010,6.69435192557073
 SOM,Somalia,political_stability,2025,-2.1678755
 SOM,Somalia,political_stability,2024,-2.2605446
 SOM,Somalia,political_stability,2023,-2.1695778
@@ -7749,50 +8683,50 @@ SOM,Somalia,control_of_corruption,2013,-1.6498656
 SOM,Somalia,control_of_corruption,2012,-1.6534208
 SOM,Somalia,control_of_corruption,2011,-1.6660647
 SOM,Somalia,control_of_corruption,2010,-1.6893334
-SOM,Somalia,fdi_net_inflows_pct_gdp,2025,6.41775424759099
-SOM,Somalia,fdi_net_inflows_pct_gdp,2024,6.39257959388318
-SOM,Somalia,fdi_net_inflows_pct_gdp,2023,6.17357181967512
-SOM,Somalia,fdi_net_inflows_pct_gdp,2022,6.23346074683917
-SOM,Somalia,fdi_net_inflows_pct_gdp,2021,6.33765685964357
-SOM,Somalia,fdi_net_inflows_pct_gdp,2020,6.18915159944367
-SOM,Somalia,fdi_net_inflows_pct_gdp,2019,5.16404805914972
-SOM,Somalia,fdi_net_inflows_pct_gdp,2018,5.18226851263813
-SOM,Somalia,fdi_net_inflows_pct_gdp,2017,4.84156553446397
-SOM,Somalia,fdi_net_inflows_pct_gdp,2016,4.9896102178043
-SOM,Somalia,fdi_net_inflows_pct_gdp,2015,4.92510820324606
-SOM,Somalia,fdi_net_inflows_pct_gdp,2014,4.55624629490798
-SOM,Somalia,fdi_net_inflows_pct_gdp,2013,5.09591217775954
+SOM,Somalia,fdi_net_inflows_pct_gdp,2025,6.30194952395345
+SOM,Somalia,fdi_net_inflows_pct_gdp,2024,6.19533527696793
+SOM,Somalia,fdi_net_inflows_pct_gdp,2023,5.97773261465053
+SOM,Somalia,fdi_net_inflows_pct_gdp,2022,6.17415784875255
+SOM,Somalia,fdi_net_inflows_pct_gdp,2021,6.28004179728318
+SOM,Somalia,fdi_net_inflows_pct_gdp,2020,6.13440551407237
+SOM,Somalia,fdi_net_inflows_pct_gdp,2019,5.1243838129084
+SOM,Somalia,fdi_net_inflows_pct_gdp,2018,5.19216085517944
+SOM,Somalia,fdi_net_inflows_pct_gdp,2017,4.86486486486486
+SOM,Somalia,fdi_net_inflows_pct_gdp,2016,5.17647058823529
+SOM,Somalia,fdi_net_inflows_pct_gdp,2015,5.14780835881753
+SOM,Somalia,fdi_net_inflows_pct_gdp,2014,4.79691233229186
+SOM,Somalia,fdi_net_inflows_pct_gdp,2013,5.09579300809797
 SOM,Somalia,fdi_net_inflows_pct_gdp,2012,2.45906325256211
 SOM,Somalia,fdi_net_inflows_pct_gdp,2011,3.50997923598382
 SOM,Somalia,fdi_net_inflows_pct_gdp,2010,4.16696585149836
-SOM,Somalia,exports_pct_gdp,2025,29.2484917491797
-SOM,Somalia,exports_pct_gdp,2024,31.2108297819002
-SOM,Somalia,exports_pct_gdp,2023,21.9383099105676
-SOM,Somalia,exports_pct_gdp,2022,17.6810741938645
-SOM,Somalia,exports_pct_gdp,2021,16.1552251397237
-SOM,Somalia,exports_pct_gdp,2020,13.6532220676866
-SOM,Somalia,exports_pct_gdp,2019,13.0660813308688
-SOM,Somalia,exports_pct_gdp,2018,14.2131334942208
-SOM,Somalia,exports_pct_gdp,2017,13.0465010418362
-SOM,Somalia,exports_pct_gdp,2016,16.1359579394828
-SOM,Somalia,exports_pct_gdp,2015,16.8715688310983
-SOM,Somalia,exports_pct_gdp,2014,19.1628937165159
-SOM,Somalia,exports_pct_gdp,2013,18.6178689226979
-SOM,Somalia,exports_pct_gdp,2012,19.5524000374862
-SOM,Somalia,imports_pct_gdp,2025,98.8149470599555
-SOM,Somalia,imports_pct_gdp,2024,99.1142308013704
-SOM,Somalia,imports_pct_gdp,2023,81.1826975725497
-SOM,Somalia,imports_pct_gdp,2022,73.0765461138881
-SOM,Somalia,imports_pct_gdp,2021,62.9442159654118
-SOM,Somalia,imports_pct_gdp,2020,62.0421882243857
-SOM,Somalia,imports_pct_gdp,2019,57.231977818854
-SOM,Somalia,imports_pct_gdp,2018,59.6087895338499
-SOM,Somalia,imports_pct_gdp,2017,55.6291480514478
-SOM,Somalia,imports_pct_gdp,2016,58.225604612142
-SOM,Somalia,imports_pct_gdp,2015,59.6077634074256
-SOM,Somalia,imports_pct_gdp,2014,62.5381477394163
-SOM,Somalia,imports_pct_gdp,2013,64.7231302031399
-SOM,Somalia,imports_pct_gdp,2012,69.0212460407427
+SOM,Somalia,exports_pct_gdp,2025,20.3188756233943
+SOM,Somalia,exports_pct_gdp,2024,20.5053449951409
+SOM,Somalia,exports_pct_gdp,2023,17.5311478306972
+SOM,Somalia,exports_pct_gdp,2022,17.5128628288516
+SOM,Somalia,exports_pct_gdp,2021,16.0083594566353
+SOM,Somalia,exports_pct_gdp,2020,13.5324526134406
+SOM,Somalia,exports_pct_gdp,2019,12.9657228017884
+SOM,Somalia,exports_pct_gdp,2018,14.2402646983965
+SOM,Somalia,exports_pct_gdp,2017,12.9070533948583
+SOM,Somalia,exports_pct_gdp,2016,16.3921568627451
+SOM,Somalia,exports_pct_gdp,2015,17.2612979952429
+SOM,Somalia,exports_pct_gdp,2014,19.6838816394045
+SOM,Somalia,exports_pct_gdp,2013,18.625320955955
+SOM,Somalia,exports_pct_gdp,2012,19.5524000374861
+SOM,Somalia,imports_pct_gdp,2025,74.686413782681
+SOM,Somalia,imports_pct_gdp,2024,73.8905085843861
+SOM,Somalia,imports_pct_gdp,2023,72.8903419634179
+SOM,Somalia,imports_pct_gdp,2022,72.381322201728
+SOM,Somalia,imports_pct_gdp,2021,62.3719958202717
+SOM,Somalia,imports_pct_gdp,2020,61.4933946008041
+SOM,Somalia,imports_pct_gdp,2019,56.7923879399289
+SOM,Somalia,imports_pct_gdp,2018,59.5316874522779
+SOM,Somalia,imports_pct_gdp,2017,55.0823994726434
+SOM,Somalia,imports_pct_gdp,2016,58.9176470588235
+SOM,Somalia,imports_pct_gdp,2015,60.6184165817193
+SOM,Somalia,imports_pct_gdp,2014,64.0139680205845
+SOM,Somalia,imports_pct_gdp,2013,64.7244716571203
+SOM,Somalia,imports_pct_gdp,2012,69.0212460407426
 SOM,Somalia,official_exchange_rate_lcu_usd,2017,23097.9873219373
 SOM,Somalia,official_exchange_rate_lcu_usd,2016,23061.7843138651
 SOM,Somalia,official_exchange_rate_lcu_usd,2015,22254.2356837607
@@ -7801,35 +8735,35 @@ SOM,Somalia,official_exchange_rate_lcu_usd,2013,19283.7999504521
 SOM,Somalia,official_exchange_rate_lcu_usd,2012,22516.0002967711
 SOM,Somalia,official_exchange_rate_lcu_usd,2011,29966.8354404084
 SOM,Somalia,official_exchange_rate_lcu_usd,2010,31269.6625712251
-SOM,Somalia,gdp_current_usd,2025,12995200000.2658
-SOM,Somalia,gdp_current_usd,2024,11967000000.0
-SOM,Somalia,gdp_current_usd,2023,10958000000.0
-SOM,Somalia,gdp_current_usd,2022,10203000000.0
-SOM,Somalia,gdp_current_usd,2021,9483000000.0
-SOM,Somalia,gdp_current_usd,2020,8628000000.0
-SOM,Somalia,gdp_current_usd,2019,8656000000.0
-SOM,Somalia,gdp_current_usd,2018,7873000000.0
-SOM,Somalia,gdp_current_usd,2017,7621501710.0012
-SOM,Somalia,gdp_current_usd,2016,6613743069.99912
-SOM,Somalia,gdp_current_usd,2015,6152149099.99942
-SOM,Somalia,gdp_current_usd,2014,5728399719.99958
-SOM,Somalia,gdp_current_usd,2013,5062881600.00104
+SOM,Somalia,gdp_current_usd,2025,13234000000.0
+SOM,Somalia,gdp_current_usd,2024,12348000000.0
+SOM,Somalia,gdp_current_usd,2023,11317000000.0
+SOM,Somalia,gdp_current_usd,2022,10301000000.0
+SOM,Somalia,gdp_current_usd,2021,9570000000.0
+SOM,Somalia,gdp_current_usd,2020,8705000000.0
+SOM,Somalia,gdp_current_usd,2019,8723000000.0
+SOM,Somalia,gdp_current_usd,2018,7858000000.0
+SOM,Somalia,gdp_current_usd,2017,7585000000.0
+SOM,Somalia,gdp_current_usd,2016,6375000000.0
+SOM,Somalia,gdp_current_usd,2015,5886000000.0
+SOM,Somalia,gdp_current_usd,2014,5441000000.0
+SOM,Somalia,gdp_current_usd,2013,5063000000.0
 SOM,Somalia,gdp_current_usd,2012,4364670159.99578
 SOM,Somalia,gdp_current_usd,2011,2906000096.93249
 SOM,Somalia,gdp_current_usd,2010,2687807003.73935
-SOM,Somalia,gdp_per_capita_usd,2025,661.173877723116
-SOM,Somalia,gdp_per_capita_usd,2024,629.538899449007
-SOM,Somalia,gdp_per_capita_usd,2023,596.885985135589
-SOM,Somalia,gdp_per_capita_usd,2022,573.141165798229
-SOM,Somalia,gdp_per_capita_usd,2021,549.056994756254
-SOM,Somalia,gdp_per_capita_usd,2020,518.16113333875
-SOM,Somalia,gdp_per_capita_usd,2019,539.954816211694
-SOM,Somalia,gdp_per_capita_usd,2018,509.497273804534
-SOM,Somalia,gdp_per_capita_usd,2017,510.939952317726
-SOM,Somalia,gdp_per_capita_usd,2016,460.928490585175
-SOM,Somalia,gdp_per_capita_usd,2015,445.583080073396
-SOM,Somalia,gdp_per_capita_usd,2014,429.431656725102
-SOM,Somalia,gdp_per_capita_usd,2013,393.398703952979
+SOM,Somalia,gdp_per_capita_usd,2025,673.323619306265
+SOM,Somalia,gdp_per_capita_usd,2024,649.581877696695
+SOM,Somalia,gdp_per_capita_usd,2023,616.440837176443
+SOM,Somalia,gdp_per_capita_usd,2022,578.646197087872
+SOM,Somalia,gdp_per_capita_usd,2021,554.094214891632
+SOM,Somalia,gdp_per_capita_usd,2020,522.785427180554
+SOM,Somalia,gdp_per_capita_usd,2019,544.134226180061
+SOM,Somalia,gdp_per_capita_usd,2018,508.526556275375
+SOM,Somalia,gdp_per_capita_usd,2017,508.492904127333
+SOM,Somalia,gdp_per_capita_usd,2016,444.289881899038
+SOM,Somalia,gdp_per_capita_usd,2015,426.306639628135
+SOM,Somalia,gdp_per_capita_usd,2014,407.886627758136
+SOM,Somalia,gdp_per_capita_usd,2013,393.407903932323
 SOM,Somalia,gdp_per_capita_usd,2012,350.261946720512
 SOM,Somalia,gdp_per_capita_usd,2011,235.325945610434
 SOM,Somalia,gdp_per_capita_usd,2010,219.202453852397
@@ -7865,24 +8799,26 @@ SOM,Somalia,youth_unemployment_rate,2013,33.655
 SOM,Somalia,youth_unemployment_rate,2012,33.826
 SOM,Somalia,youth_unemployment_rate,2011,33.743
 SOM,Somalia,youth_unemployment_rate,2010,33.644
-DJI,Djibouti,current_account_pct_gdp,2024,14.6941756648345
-DJI,Djibouti,current_account_pct_gdp,2023,18.5034837806032
-DJI,Djibouti,current_account_pct_gdp,2022,18.418217152052
-DJI,Djibouti,current_account_pct_gdp,2021,-6.63481531701169
-DJI,Djibouti,current_account_pct_gdp,2020,11.6521171854969
-DJI,Djibouti,current_account_pct_gdp,2019,18.2584391861665
-DJI,Djibouti,current_account_pct_gdp,2018,14.711779905443
-DJI,Djibouti,current_account_pct_gdp,2017,-4.79510874009852
-DJI,Djibouti,current_account_pct_gdp,2016,-1.00034788975653
-DJI,Djibouti,current_account_pct_gdp,2015,29.4599511791353
+DJI,Djibouti,current_account_pct_gdp,2025,14.574273283026
+DJI,Djibouti,current_account_pct_gdp,2024,15.2290512885495
+DJI,Djibouti,current_account_pct_gdp,2023,17.4326034321631
+DJI,Djibouti,current_account_pct_gdp,2022,25.0005161373853
+DJI,Djibouti,current_account_pct_gdp,2021,-6.63481825825784
+DJI,Djibouti,current_account_pct_gdp,2020,11.5168291226851
+DJI,Djibouti,current_account_pct_gdp,2019,18.2584314897059
+DJI,Djibouti,current_account_pct_gdp,2018,14.7817470966779
+DJI,Djibouti,current_account_pct_gdp,2017,-4.80133539609936
+DJI,Djibouti,current_account_pct_gdp,2016,-1.02094349755868
+DJI,Djibouti,current_account_pct_gdp,2015,29.5037298076636
 DJI,Djibouti,current_account_pct_gdp,2014,23.8932174835351
 DJI,Djibouti,current_account_pct_gdp,2013,-30.7512096888003
 DJI,Djibouti,current_account_pct_gdp,2012,-10.9311673573902
 DJI,Djibouti,current_account_pct_gdp,2011,-13.8678242864019
 DJI,Djibouti,current_account_pct_gdp,2010,4.47357137871551
-DJI,Djibouti,reserves_months_imports,2024,0.850017224988692
+DJI,Djibouti,reserves_months_imports,2025,1.48750128339171
+DJI,Djibouti,reserves_months_imports,2024,0.849941203433093
 DJI,Djibouti,reserves_months_imports,2023,1.10411747889346
-DJI,Djibouti,reserves_months_imports,2022,1.34430440635494
+DJI,Djibouti,reserves_months_imports,2022,1.3383987131031
 DJI,Djibouti,reserves_months_imports,2021,1.25571117105207
 DJI,Djibouti,reserves_months_imports,2020,2.29585382544443
 DJI,Djibouti,reserves_months_imports,2019,1.21983600051018
@@ -7895,17 +8831,17 @@ DJI,Djibouti,reserves_months_imports,2013,1.28168987137256
 DJI,Djibouti,reserves_months_imports,2012,4.01859282386055
 DJI,Djibouti,reserves_months_imports,2011,4.17092204640401
 DJI,Djibouti,reserves_months_imports,2010,5.87691030696574
-DJI,Djibouti,gdp_growth,2025,6.4954610524268
-DJI,Djibouti,gdp_growth,2024,6.98048467276334
-DJI,Djibouti,gdp_growth,2023,6.80733529403308
-DJI,Djibouti,gdp_growth,2022,5.16653702854374
-DJI,Djibouti,gdp_growth,2021,4.40715667561153
-DJI,Djibouti,gdp_growth,2020,1.2021151728969
-DJI,Djibouti,gdp_growth,2019,5.54508081154978
-DJI,Djibouti,gdp_growth,2018,4.77433934943193
-DJI,Djibouti,gdp_growth,2017,5.458091517212
-DJI,Djibouti,gdp_growth,2016,7.1234323372872
-DJI,Djibouti,gdp_growth,2015,7.30898563450799
+DJI,Djibouti,gdp_growth,2025,4.85145925540245
+DJI,Djibouti,gdp_growth,2024,6.98049472010787
+DJI,Djibouti,gdp_growth,2023,6.80728257726545
+DJI,Djibouti,gdp_growth,2022,5.1667398091688
+DJI,Djibouti,gdp_growth,2021,4.4072359753893
+DJI,Djibouti,gdp_growth,2020,1.20210436942354
+DJI,Djibouti,gdp_growth,2019,5.54515235511504
+DJI,Djibouti,gdp_growth,2018,4.77431617620083
+DJI,Djibouti,gdp_growth,2017,5.45814080138803
+DJI,Djibouti,gdp_growth,2016,7.12346534519045
+DJI,Djibouti,gdp_growth,2015,7.30893389819629
 DJI,Djibouti,gdp_growth,2014,7.19298728463697
 DJI,Djibouti,inflation,2025,-0.31373179953348
 DJI,Djibouti,inflation,2024,2.1120116728497
@@ -8003,47 +8939,47 @@ DJI,Djibouti,control_of_corruption,2013,-0.6218926
 DJI,Djibouti,control_of_corruption,2012,-0.5487698
 DJI,Djibouti,control_of_corruption,2011,-0.5269463
 DJI,Djibouti,control_of_corruption,2010,-0.527533
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2025,3.22283021928311
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2024,1.63337101411676
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2025,-0.749218326438922
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2024,1.63337125715571
 DJI,Djibouti,fdi_net_inflows_pct_gdp,2023,3.51446231641349
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2022,5.24930012962196
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2021,4.91482788768696
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2020,5.03254315668511
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2019,5.66550441566635
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2018,5.83497725047345
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2017,5.97013597143086
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2016,6.1420623506391
-DJI,Djibouti,fdi_net_inflows_pct_gdp,2015,5.93271216592944
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2022,5.35683943419742
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2021,4.91483006645426
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2020,4.97411231498948
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2019,5.66550202749226
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2018,5.86272759555472
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2017,5.97788845109028
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2016,6.26851786533103
+DJI,Djibouti,fdi_net_inflows_pct_gdp,2015,5.94152840600053
 DJI,Djibouti,fdi_net_inflows_pct_gdp,2014,6.88983261287099
 DJI,Djibouti,fdi_net_inflows_pct_gdp,2013,13.9893763417185
 DJI,Djibouti,fdi_net_inflows_pct_gdp,2012,8.1261509172004
 DJI,Djibouti,fdi_net_inflows_pct_gdp,2011,6.37538483893525
 DJI,Djibouti,fdi_net_inflows_pct_gdp,2010,3.23415329697175
-DJI,Djibouti,exports_pct_gdp,2025,110.493588636595
-DJI,Djibouti,exports_pct_gdp,2024,126.415267144255
+DJI,Djibouti,exports_pct_gdp,2025,123.557152976177
+DJI,Djibouti,exports_pct_gdp,2024,126.415285954332
 DJI,Djibouti,exports_pct_gdp,2023,150.741322598259
 DJI,Djibouti,exports_pct_gdp,2022,159.250735528808
-DJI,Djibouti,exports_pct_gdp,2021,142.728193974095
-DJI,Djibouti,exports_pct_gdp,2020,117.134854035476
-DJI,Djibouti,exports_pct_gdp,2019,166.717864481384
-DJI,Djibouti,exports_pct_gdp,2018,156.619986522272
-DJI,Djibouti,exports_pct_gdp,2017,150.098361470494
-DJI,Djibouti,exports_pct_gdp,2016,103.764025112093
-DJI,Djibouti,exports_pct_gdp,2015,145.421307480105
-DJI,Djibouti,exports_pct_gdp,2014,157.949327841603
+DJI,Djibouti,exports_pct_gdp,2021,142.727925555292
+DJI,Djibouti,exports_pct_gdp,2020,115.774848189506
+DJI,Djibouti,exports_pct_gdp,2019,166.717794204979
+DJI,Djibouti,exports_pct_gdp,2018,157.364849524482
+DJI,Djibouti,exports_pct_gdp,2017,150.293270681905
+DJI,Djibouti,exports_pct_gdp,2016,105.900365066488
+DJI,Djibouti,exports_pct_gdp,2015,145.637409175643
+DJI,Djibouti,exports_pct_gdp,2014,157.949241614173
 DJI,Djibouti,exports_pct_gdp,2013,156.414102493532
-DJI,Djibouti,imports_pct_gdp,2025,95.8024545556204
-DJI,Djibouti,imports_pct_gdp,2024,114.822195954032
+DJI,Djibouti,imports_pct_gdp,2025,115.178742676403
+DJI,Djibouti,imports_pct_gdp,2024,114.822213039107
 DJI,Djibouti,imports_pct_gdp,2023,135.160721202385
 DJI,Djibouti,imports_pct_gdp,2022,143.034673702738
-DJI,Djibouti,imports_pct_gdp,2021,120.749534759797
-DJI,Djibouti,imports_pct_gdp,2020,108.610017288247
-DJI,Djibouti,imports_pct_gdp,2019,154.221365882795
-DJI,Djibouti,imports_pct_gdp,2018,143.778914001572
-DJI,Djibouti,imports_pct_gdp,2017,155.869604932974
-DJI,Djibouti,imports_pct_gdp,2016,109.307973495828
-DJI,Djibouti,imports_pct_gdp,2015,122.942148774525
-DJI,Djibouti,imports_pct_gdp,2014,140.615207979648
+DJI,Djibouti,imports_pct_gdp,2021,120.749754134113
+DJI,Djibouti,imports_pct_gdp,2020,107.40594647851
+DJI,Djibouti,imports_pct_gdp,2019,154.2211187094
+DJI,Djibouti,imports_pct_gdp,2018,144.462706638232
+DJI,Djibouti,imports_pct_gdp,2017,156.072008353524
+DJI,Djibouti,imports_pct_gdp,2016,111.558234277451
+DJI,Djibouti,imports_pct_gdp,2015,123.124822767569
+DJI,Djibouti,imports_pct_gdp,2014,140.615323802622
 DJI,Djibouti,imports_pct_gdp,2013,191.30621456487
 DJI,Djibouti,official_exchange_rate_lcu_usd,2025,177.721
 DJI,Djibouti,official_exchange_rate_lcu_usd,2024,177.721
@@ -8061,33 +8997,33 @@ DJI,Djibouti,official_exchange_rate_lcu_usd,2013,177.721
 DJI,Djibouti,official_exchange_rate_lcu_usd,2012,177.721
 DJI,Djibouti,official_exchange_rate_lcu_usd,2011,177.721
 DJI,Djibouti,official_exchange_rate_lcu_usd,2010,177.721
-DJI,Djibouti,gdp_current_usd,2025,4624533092.31886
-DJI,Djibouti,gdp_current_usd,2024,4152145939.98458
+DJI,Djibouti,gdp_current_usd,2025,4489378395.35001
+DJI,Djibouti,gdp_current_usd,2024,4152145322.16227
 DJI,Djibouti,gdp_current_usd,2023,3898447007.38798
 DJI,Djibouti,gdp_current_usd,2022,3562814908.76149
-DJI,Djibouti,gdp_current_usd,2021,3392796953.08939
-DJI,Djibouti,gdp_current_usd,2020,3144136196.6228
-DJI,Djibouti,gdp_current_usd,2019,3088851450.30694
-DJI,Djibouti,gdp_current_usd,2018,2913464658.08768
-DJI,Djibouti,gdp_current_usd,2017,2762581334.22612
-DJI,Djibouti,gdp_current_usd,2016,2604955228.70117
-DJI,Djibouti,gdp_current_usd,2015,2424391785.43897
+DJI,Djibouti,gdp_current_usd,2021,3392795449.04654
+DJI,Djibouti,gdp_current_usd,2020,3181070329.33643
+DJI,Djibouti,gdp_current_usd,2019,3088852752.34778
+DJI,Djibouti,gdp_current_usd,2018,2899674208.45032
+DJI,Djibouti,gdp_current_usd,2017,2758998655.1955
+DJI,Djibouti,gdp_current_usd,2016,2552405174.40257
+DJI,Djibouti,gdp_current_usd,2015,2420794391.20869
 DJI,Djibouti,gdp_current_usd,2014,2220637966.25047
 DJI,Djibouti,gdp_current_usd,2013,2044440443.16654
 DJI,Djibouti,gdp_current_usd,2012,1353632941.5207
 DJI,Djibouti,gdp_current_usd,2011,1239144501.77525
 DJI,Djibouti,gdp_current_usd,2010,1128611700.3618
-DJI,Djibouti,gdp_per_capita_usd,2025,3905.604954681
-DJI,Djibouti,gdp_per_capita_usd,2024,3552.72335079222
+DJI,Djibouti,gdp_per_capita_usd,2025,3791.46135497216
+DJI,Djibouti,gdp_per_capita_usd,2024,3552.72282216153
 DJI,Djibouti,gdp_per_capita_usd,2023,3381.29779710722
 DJI,Djibouti,gdp_per_capita_usd,2022,3133.25779772463
-DJI,Djibouti,gdp_per_capita_usd,2021,3025.91126413549
-DJI,Djibouti,gdp_per_capita_usd,2020,2844.88810647853
-DJI,Djibouti,gdp_per_capita_usd,2019,2837.16902340932
-DJI,Djibouti,gdp_per_capita_usd,2018,2718.08338799203
-DJI,Djibouti,gdp_per_capita_usd,2017,2618.95521147369
-DJI,Djibouti,gdp_per_capita_usd,2016,2510.4300076241
-DJI,Djibouti,gdp_per_capita_usd,2015,2376.12554719873
+DJI,Djibouti,gdp_per_capita_usd,2021,3025.90992273479
+DJI,Djibouti,gdp_per_capita_usd,2020,2878.30697522633
+DJI,Djibouti,gdp_per_capita_usd,2019,2837.17021935869
+DJI,Djibouti,gdp_per_capita_usd,2018,2705.21774640336
+DJI,Djibouti,gdp_per_capita_usd,2017,2615.55879530233
+DJI,Djibouti,gdp_per_capita_usd,2016,2459.78682122306
+DJI,Djibouti,gdp_per_capita_usd,2015,2372.59977203926
 DJI,Djibouti,gdp_per_capita_usd,2014,2214.62084142432
 DJI,Djibouti,gdp_per_capita_usd,2013,2075.94498424748
 DJI,Djibouti,gdp_per_capita_usd,2012,1400.19357858954
@@ -8228,6 +9164,8 @@ ERI,Eritrea,control_of_corruption,2011,-0.7529714
 ERI,Eritrea,control_of_corruption,2010,-0.7211919
 ERI,Eritrea,fdi_net_inflows_pct_gdp,2011,0.303892303082893
 ERI,Eritrea,fdi_net_inflows_pct_gdp,2010,0.362776027771413
+ERI,Eritrea,exports_pct_gdp,2011,18.1548372567671
+ERI,Eritrea,exports_pct_gdp,2010,6.37837659786896
 ERI,Eritrea,imports_pct_gdp,2011,29.2389528621013
 ERI,Eritrea,imports_pct_gdp,2010,31.0930888587001
 ERI,Eritrea,official_exchange_rate_lcu_usd,2025,15.075
