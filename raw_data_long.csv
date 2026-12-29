@@ -1,4 +1,36 @@
 country_code,country,indicator,year,value
+DZA,Algeria,current_account_pct_gdp,2025,-8.80983882122852
+DZA,Algeria,current_account_pct_gdp,2024,-1.08149213030868
+DZA,Algeria,current_account_pct_gdp,2023,2.61474537095623
+DZA,Algeria,current_account_pct_gdp,2022,8.62297009518779
+DZA,Algeria,current_account_pct_gdp,2021,-2.42326388144805
+DZA,Algeria,current_account_pct_gdp,2020,-11.0309095376358
+DZA,Algeria,current_account_pct_gdp,2019,-8.76373598794007
+DZA,Algeria,current_account_pct_gdp,2018,-8.68941296193565
+DZA,Algeria,current_account_pct_gdp,2017,-11.6217683736912
+DZA,Algeria,current_account_pct_gdp,2016,-14.4962877563746
+DZA,Algeria,current_account_pct_gdp,2015,-14.4205446442815
+DZA,Algeria,current_account_pct_gdp,2014,-3.8772158836163
+DZA,Algeria,current_account_pct_gdp,2013,0.517147116303438
+DZA,Algeria,current_account_pct_gdp,2012,5.32371106942359
+DZA,Algeria,current_account_pct_gdp,2011,8.09495300569717
+DZA,Algeria,current_account_pct_gdp,2010,6.8736192928034
+DZA,Algeria,reserves_months_imports,2025,11.6210963574709
+DZA,Algeria,reserves_months_imports,2024,16.5353742968697
+DZA,Algeria,reserves_months_imports,2023,17.0515871121068
+DZA,Algeria,reserves_months_imports,2022,16.336474497122
+DZA,Algeria,reserves_months_imports,2021,13.7665681887564
+DZA,Algeria,reserves_months_imports,2020,15.4414562891347
+DZA,Algeria,reserves_months_imports,2019,14.4665752336272
+DZA,Algeria,reserves_months_imports,2018,15.926933826264
+DZA,Algeria,reserves_months_imports,2017,19.3716083235172
+DZA,Algeria,reserves_months_imports,2016,22.5792566104523
+DZA,Algeria,reserves_months_imports,2015,25.8569065523584
+DZA,Algeria,reserves_months_imports,2014,28.1922504423475
+DZA,Algeria,reserves_months_imports,2013,32.7812904978346
+DZA,Algeria,reserves_months_imports,2012,34.3073971199894
+DZA,Algeria,reserves_months_imports,2011,34.8238177143753
+DZA,Algeria,reserves_months_imports,2010,36.7819414773253
 DZA,Algeria,gdp_growth,2025,3.81554371887785
 DZA,Algeria,gdp_growth,2024,3.69999999907979
 DZA,Algeria,gdp_growth,2023,4.10000000005964
@@ -4127,6 +4159,22 @@ SAU,Saudi Arabia,imports_pct_gdp,2013,29.8789849870989
 SAU,Saudi Arabia,imports_pct_gdp,2012,28.6208309025235
 SAU,Saudi Arabia,imports_pct_gdp,2011,29.0860881073216
 SAU,Saudi Arabia,imports_pct_gdp,2010,32.9799704964413
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2025,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2024,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2023,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2022,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2021,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2020,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2019,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2018,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2017,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2016,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2015,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2014,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2013,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2012,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2011,3.75
+SAU,Saudi Arabia,official_exchange_rate_lcu_usd,2010,3.75
 SAU,Saudi Arabia,gdp_current_usd,2025,1273554666666.67
 SAU,Saudi Arabia,gdp_current_usd,2024,1254140800000.0
 SAU,Saudi Arabia,gdp_current_usd,2023,1218584800000.0
@@ -6297,6 +6345,22 @@ IND,India,unemployment_rate,2013,7.678
 IND,India,unemployment_rate,2012,7.645
 IND,India,unemployment_rate,2011,7.609
 IND,India,unemployment_rate,2010,7.631
+IND,India,youth_unemployment_rate,2025,16.022
+IND,India,youth_unemployment_rate,2024,15.746
+IND,India,youth_unemployment_rate,2023,15.595
+IND,India,youth_unemployment_rate,2022,17.732
+IND,India,youth_unemployment_rate,2021,20.824
+IND,India,youth_unemployment_rate,2020,24.666
+IND,India,youth_unemployment_rate,2019,22.947
+IND,India,youth_unemployment_rate,2018,26.003
+IND,India,youth_unemployment_rate,2017,25.591
+IND,India,youth_unemployment_rate,2016,25.23
+IND,India,youth_unemployment_rate,2015,24.959
+IND,India,youth_unemployment_rate,2014,24.709
+IND,India,youth_unemployment_rate,2013,24.473
+IND,India,youth_unemployment_rate,2012,24.135
+IND,India,youth_unemployment_rate,2011,23.641
+IND,India,youth_unemployment_rate,2010,23.299
 IND,India,gini_index,2023,23.0
 IND,India,gini_index,2022,25.5
 IND,India,gini_index,2011,28.8
@@ -9533,6 +9597,21 @@ QAT,Qatar,currency_depreciation_pct,2022,0.0
 QAT,Qatar,currency_depreciation_pct,2023,0.0
 QAT,Qatar,currency_depreciation_pct,2024,0.0
 QAT,Qatar,currency_depreciation_pct,2025,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2011,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2012,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2013,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2014,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2015,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2016,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2017,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2018,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2019,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2020,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2021,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2022,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2023,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2024,0.0
+SAU,Saudi Arabia,currency_depreciation_pct,2025,0.0
 SDN,Sudan,currency_depreciation_pct,2011,15.638272233731609
 SDN,Sudan,currency_depreciation_pct,2012,33.98830129943518
 SDN,Sudan,currency_depreciation_pct,2013,33.1322703293456
