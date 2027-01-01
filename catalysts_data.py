@@ -32,7 +32,7 @@ Each entry: {
 }
 """
 
-LAST_REVIEWED = "2026-10-01"
+LAST_REVIEWED = "2027-01-01"
 
 UPCOMING_CATALYSTS = {
     'MAR': [{
@@ -58,46 +58,64 @@ UPCOMING_CATALYSTS = {
     'ISR': [{
         'date': '2026-10-27',
         'category': 'Election',
-        'event': 'General election',
+        'event': 'General election -- held; Netanyahu lost his governing majority',
         'detail': (
-            "Netanyahu's coalition itself set October 27, 2026 -- the last legally possible date -- "
-            "as Israel's next election, after United Torah Judaism's mid-2025 exit over the "
-            "draft-conscription law left the coalition fragile. Pre-election polling points to a "
-            "prolonged stalemate, with opposition parties still refusing to sit with Netanyahu."
+            "Israel's election was held as scheduled on October 27, 2026. Netanyahu's Likud-led "
+            "bloc won 53 seats -- short of the 61 needed for a majority -- while the opposition and "
+            "Arab parties together reached roughly 65. Per Wikipedia and CNN reporting, Gadi Eisenkot "
+            "was given the mandate to form a government, which passed a Knesset confidence vote on "
+            "December 10, 2026, ending Netanyahu's premiership and returning his bloc to opposition. "
+            "Some secondary details in the available sources were inconsistent, so this should be "
+            "treated as the best-available account rather than fully reconciled against primary "
+            "Knesset records."
         ),
         'sources': [
             ("Haaretz — Netanyahu Coalition Announces Israel's 2026 Election Will Take Place on October 27", 'https://www.haaretz.com/israel-news/elections/2026-07-12/ty-article/.premium/israels-2026-election-will-take-place-on-october-27-netanyahu-coalition-says/0000019f-56aa-d9b4-abdf-dfebadd60000'),
+            ('CNN — The final Israeli election results are in. Netanyahu hasn\'t won', 'https://www.cnn.com/2026/10/28/middleeast/netanyahu-israel-election-intl'),
+            ('Wikipedia — 2026 Israeli legislative election', 'https://en.wikipedia.org/wiki/2026_Israeli_legislative_election'),
         ],
     }],
     'SSD': [{
-        'date': '2026-12-22',
+        'date': '2027-02-11 (postponed again from 2026-12-22)',
         'category': 'Election',
-        'event': 'First general election since independence',
+        'event': 'First general election since independence -- postponed a sixth time',
         'detail': (
-            "South Sudan's National Elections Commission officially set December 22, 2026 as the "
-            "date for the country's first general election since 2011 independence, after five prior "
-            "postponements (2018, 2021, 2023, 2024, and an earlier 2026 target). First Vice President "
-            "Riek Machar remains suspended and on trial, and Second VP Benjamin Bol Mel was dismissed "
-            "in November 2025 -- both signal continued elite instability heading into the vote."
+            "South Sudan's National Elections Commission postponed the vote a sixth time, moving it "
+            "from December 22, 2026 to February 11, 2027 (decision reported November 14, 2026); a "
+            "45-day campaign period is set to run December 27, 2026 to February 9, 2027. Voter "
+            "registration passed 2.86 million by December 1, 2026 but was still underway. Riek "
+            "Machar's opposition faction reportedly rejects the vote while a rival, Juba-based wing "
+            "of his own party supports it -- continuing the elite instability flagged in prior "
+            "reviews, now compounded by a split within the opposition itself over whether to "
+            "participate at all."
         ),
         'sources': [
             ('Wikipedia — 2026 South Sudanese general election', 'https://en.wikipedia.org/wiki/2026_South_Sudanese_general_election'),
+            ('Wikipedia — 2026 in South Sudan', 'https://en.wikipedia.org/wiki/2026_in_South_Sudan'),
+            ('Rio Times — South Sudan Voter Count Reaches 2.86 Million', 'https://www.riotimesonline.com/south-sudan-voter-registration-2-86-million-nec/'),
         ],
     }],
     'EGY': [{
-        'date': '2026-12-15',
+        'date': '2026-11-18 (staff-level deal) / Dec 2026 (Board approval reported)',
         'category': 'IMF Review',
-        'event': 'EFF/RSF arrangement scheduled expiration — eighth/final review due',
+        'event': "EFF/RSF arrangement's eighth/final review -- completed, program concluded",
         'detail': (
-            "Egypt's 46-month, $8bn Extended Fund Facility (approved December 2022) was formally "
-            "extended through December 15, 2026 when the IMF Executive Board completed the fifth and "
-            "sixth combined reviews in February 2026. The seventh review was completed July 30, 2026 "
-            "(unlocking ~$1.8bn); an eighth/closing review is expected before the program's scheduled "
-            "expiration, timing not yet announced as of this review."
+            "Egypt's Extended Fund Facility reached its scheduled conclusion. The IMF and Egypt "
+            "reached a staff-level agreement on the eighth and final EFF review plus the third RSF "
+            "review on November 18, 2026, and reporting from late November/December 2026 describes "
+            "IMF Executive Board approval unlocking roughly $2.3bn (about $1.5bn under the EFF, "
+            "$800m under the RSF) -- taking both arrangements to their full agreed size (SDR 6,111.69m "
+            "EFF / SDR 1,000m RSF per some outlets). At a December 10 briefing, IMF spokesperson Julie "
+            "Kozack said whether Egypt seeks a successor program is for Cairo to decide; no new "
+            "program had been announced as of this review. Available sources did not give an exact "
+            "Board approval date, so that detail should be verified against an IMF press release if "
+            "precision is needed."
         ),
         'sources': [
             ('IMF — Executive Board Completes the Fifth and Sixth Reviews (Feb 26, 2026)', 'https://www.imf.org/en/news/articles/2026/02/26/pr-26064-egypt-imf-completes-5th-and-6th-revs-under-ext-arrange-under-eff-and-1st-rev-under-rsa'),
             ('IMF — Executive Board Completes the Seventh Review (Jul 30, 2026)', 'https://www.imf.org/en/news/articles/2026/07/30/pr26271-egypt-imf-completes-the-7th-review-under-eff-and-2nd-review-under-the-rsf'),
+            ('Forbes Middle East — Egypt Secures $2.3B As It Completes Final IMF Reviews', 'https://www.forbesmiddleeast.com/industry/economy/egypt-unlocks-$23b-as-imf-completes-final-loan-reviews'),
+            ('Mirage News — IMF Reaches Staff-Level Deal on Egypt\'s Eighth Review', 'https://www.miragenews.com/imf-reaches-staff-level-deal-on-egypts-eighth-1779745/'),
         ],
     }],
     'JOR': [{
@@ -116,23 +134,23 @@ UPCOMING_CATALYSTS = {
         ],
     }],
     'PAK': [{
-        'date': '2026-09-23 (mission held; Board approval date TBA)',
+        'date': '2026-12-11',
         'category': 'IMF Review',
-        'event': 'Fourth EFF review / third RSF review mission -- held, Board approval pending',
+        'event': 'Fourth EFF review / third RSF review -- completed, Board approved $1.2bn',
         'detail': (
-            "An IMF mission led by Iva Petrova visited Pakistan from September 23, 2026 through the "
-            "first week of October, covering the fourth review of the $7bn Extended Fund Facility, "
-            "the third review of the $1.4bn Resilience and Sustainability Facility, and an Article IV "
-            "consultation for the period through June 30, 2026. Talks covered proposed Sovereign "
-            "Wealth Fund law amendments and governance/anti-corruption commitments. If the reviews are "
-            "approved, Pakistan would gain access to roughly $1bn under the EFF and $200m under the "
-            "RSF, but IMF Executive Board approval and exact disbursement timing were not yet "
-            "confirmed as of this review."
+            "The IMF mission that visited Pakistan September 23-October 7, 2026 led to a staff-level "
+            "agreement (announced October 8), and the IMF Executive Board approved the fourth EFF "
+            "review and third RSF review on December 11, 2026, disbursing about $1.2bn (~$1bn under "
+            "the EFF, ~$205m under the RSF) and bringing total program disbursements to roughly $6bn. "
+            "The Board also concluded the 2026 Article IV consultation and approved a waiver for "
+            "non-observance of the end-June 2026 performance criterion on new tax returns. Both the "
+            "37-month, $7bn EFF and the 28-month, $1.4bn RSF are scheduled to conclude by September "
+            "2027."
         ),
         'sources': [
-            ('ProPakistani — IMF Mission to Visit Pakistan This Month for Biannual Review', 'https://propakistani.pk/2026/09/11/imf-mission-to-visit-pakistan-this-month-for-biannual-review/'),
-            ('Business Recorder — Aurangzeb kicks off talks with IMF mission', 'https://www.brecorder.com/news/40441769/aurangzeb-kicks-off-talks-with-imf-mission'),
-            ('The Nation — Pakistan, IMF begin talks on fourth EFF review', 'https://www.nation.com.pk/29-Sep-2026/pakistan-imf-begin-talks-fourth-eff-review'),
+            ('Dawn — IMF\'s Executive Board approves $1.2 billion financing for Pakistan\'s reform programme', 'https://www.dawn.com/news/1998725'),
+            ('Geo News — Pakistan secures $1.2bn IMF funding as executive board clears two loan reviews', 'https://www.geo.tv/latest/694775-pakistan-secures-12bn-imf-funding-as-executive-board-clears-two-loan-reviews'),
+            ('ProPakistani — IMF reaches staff-level agreement with Pakistan on 4th EFF review, unlocking $1.2 billion loan', 'https://propakistani.pk/2026/10/08/imf-reaches-staff-level-agreement-with-pakistan-on-4th-eff-review-unlocking-1-2-billion-loan/'),
         ],
     }],
     'LKA': [{
